@@ -1,0 +1,3 @@
+[submodule "ttgammagamma"]
+	path = ttgammagamma
+	url = https://gitlab.cern.ch/aghosal/ttgamma-ntuple-production.git
