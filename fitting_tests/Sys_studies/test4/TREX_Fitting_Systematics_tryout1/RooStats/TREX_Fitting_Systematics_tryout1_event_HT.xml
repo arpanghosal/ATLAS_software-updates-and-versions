@@ -1,0 +1,48 @@
+<!--
+This xml file created automatically on: 
+2022-12-11
+-->
+<!DOCTYPE Channel  SYSTEM 'HistFactorySchema.dtd'>  
+
+  <Channel Name="event_HT" InputFile="" >
+
+    <Data HistoName="" InputFile="" HistoPath=""  /> 
+
+    <StatErrorConfig RelErrorThreshold="0" ConstraintType="Poisson" /> 
+
+    <Sample Name="tty_nominal1"  HistoPath=""  HistoName="event_HT_tty_nominal1_regBin"  InputFile="TREX_Fitting_Systematics_tryout1/Histograms/TREX_Fitting_Systematics_tryout1_event_HT_histos.root"  NormalizeByTheory="True" >
+      <StatError Activate="True"  InputFile=""  HistoName=""  HistoPath=""  /> 
+      <OverallSys Name="lumi"  High="1.017"  Low="0.983"   /> 
+      <OverallSys Name="EG_RESOLUTION_ALL"  High="0.996054"  Low="1.00395"   /> 
+      <NormFactor Name="SigXsecOverSM"  Val="1"  High="5"  Low="-5"  Const="False"   /> 
+      <HistoSys Name="EG_RESOLUTION_ALL"  HistoFileLow="TREX_Fitting_Systematics_tryout1/Histograms/TREX_Fitting_Systematics_tryout1_event_HT_histos.root"  HistoNameLow="event_HT_tty_nominal1_EG_RESOLUTION_ALL_Shape_Down_regBin"  HistoPathLow=""  HistoFileHigh="TREX_Fitting_Systematics_tryout1/Histograms/TREX_Fitting_Systematics_tryout1_event_HT_histos.root"  HistoNameHigh="event_HT_tty_nominal1_EG_RESOLUTION_ALL_Shape_Up_regBin"  HistoPathHigh=""   /> 
+    </Sample>
+
+
+    <Sample Name="tty_nominal1.1"  HistoPath=""  HistoName="event_HT_tty_nominal1.1_regBin"  InputFile="TREX_Fitting_Systematics_tryout1/Histograms/TREX_Fitting_Systematics_tryout1_event_HT_histos.root"  NormalizeByTheory="True" >
+      <StatError Activate="True"  InputFile=""  HistoName=""  HistoPath=""  /> 
+      <OverallSys Name="lumi"  High="1.017"  Low="0.983"   /> 
+      <OverallSys Name="EG_RESOLUTION_ALL"  High="1.00428"  Low="0.99572"   /> 
+      <NormFactor Name="SigXsecOverSM"  Val="1"  High="5"  Low="-5"  Const="False"   /> 
+      <HistoSys Name="EG_RESOLUTION_ALL"  HistoFileLow="TREX_Fitting_Systematics_tryout1/Histograms/TREX_Fitting_Systematics_tryout1_event_HT_histos.root"  HistoNameLow="event_HT_tty_nominal1.1_EG_RESOLUTION_ALL_Shape_Down_regBin"  HistoPathLow=""  HistoFileHigh="TREX_Fitting_Systematics_tryout1/Histograms/TREX_Fitting_Systematics_tryout1_event_HT_histos.root"  HistoNameHigh="event_HT_tty_nominal1.1_EG_RESOLUTION_ALL_Shape_Up_regBin"  HistoPathHigh=""   /> 
+    </Sample>
+
+
+    <Sample Name="Hfakes3"  HistoPath=""  HistoName="event_HT_Hfakes3_regBin"  InputFile="TREX_Fitting_Systematics_tryout1/Histograms/TREX_Fitting_Systematics_tryout1_event_HT_histos.root"  NormalizeByTheory="True" >
+      <StatError Activate="True"  InputFile=""  HistoName=""  HistoPath=""  /> 
+      <OverallSys Name="lumi"  High="1.017"  Low="0.983"   /> 
+      <OverallSys Name="EG_RESOLUTION_ALL"  High="1"  Low="1"   /> 
+      <HistoSys Name="EG_RESOLUTION_ALL"  HistoFileLow="TREX_Fitting_Systematics_tryout1/Histograms/TREX_Fitting_Systematics_tryout1_event_HT_histos.root"  HistoNameLow="event_HT_Hfakes3_EG_RESOLUTION_ALL_Shape_Down_regBin"  HistoPathLow=""  HistoFileHigh="TREX_Fitting_Systematics_tryout1/Histograms/TREX_Fitting_Systematics_tryout1_event_HT_histos.root"  HistoNameHigh="event_HT_Hfakes3_EG_RESOLUTION_ALL_Shape_Up_regBin"  HistoPathHigh=""   /> 
+    </Sample>
+
+
+    <Sample Name="Hfakes3.1"  HistoPath=""  HistoName="event_HT_Hfakes3.1_regBin"  InputFile="TREX_Fitting_Systematics_tryout1/Histograms/TREX_Fitting_Systematics_tryout1_event_HT_histos.root"  NormalizeByTheory="True" >
+      <StatError Activate="True"  InputFile=""  HistoName=""  HistoPath=""  /> 
+      <OverallSys Name="lumi"  High="1.017"  Low="0.983"   /> 
+      <OverallSys Name="EG_RESOLUTION_ALL"  High="1.00877"  Low="0.991232"   /> 
+      <HistoSys Name="EG_RESOLUTION_ALL"  HistoFileLow="TREX_Fitting_Systematics_tryout1/Histograms/TREX_Fitting_Systematics_tryout1_event_HT_histos.root"  HistoNameLow="event_HT_Hfakes3.1_EG_RESOLUTION_ALL_Shape_Down_regBin"  HistoPathLow=""  HistoFileHigh="TREX_Fitting_Systematics_tryout1/Histograms/TREX_Fitting_Systematics_tryout1_event_HT_histos.root"  HistoNameHigh="event_HT_Hfakes3.1_EG_RESOLUTION_ALL_Shape_Up_regBin"  HistoPathHigh=""   /> 
+    </Sample>
+
+
+
+  </Channel>  

@@ -1,0 +1,35 @@
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma#gamma (nominal)
+      Yield: 154.59165343276024
+      Error: 2.9132515867900945
+    - Sample: h-fake0
+      Yield: 5.6865786593203973
+      Error: 0.13342053318981068
+    - Sample: h-fake1
+      Yield: 9.3772691601219531
+      Error: 0.18455087728921343
+    - Sample: h-fake01
+      Yield: 1.7160264222728314
+      Error: 0.029177591102127393
+    - Sample: e-fake0
+      Yield: 17.82216568059193
+      Error: 0.33973108375854022
+    - Sample: e-fake1
+      Yield: 13.849754475356548
+      Error: 0.29699377651227837
+    - Sample: e-fake01
+      Yield: 0.2996031618296785
+      Error: 0.0052066559076034864
+    - Sample: combined-fakeEH
+      Yield: 0.62530447411957324
+      Error: 0.011336272314457167
+    - Sample: combined-fakeHE
+      Yield: 0.49856059211282139
+      Error: 0.0084755303090987017
+    - Sample: "Other #gamma"
+      Yield: 6.7297215807858919
+      Error: 0.11902564775945848
+    - Sample: Total
+      Yield: 211.19663763927184
+      Error: 4.0017020871760227

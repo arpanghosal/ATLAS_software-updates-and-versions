@@ -1,0 +1,76 @@
+- Region: 4 j, 2 b
+  Samples:
+    - Sample: "#it{t#bar{t}}H"
+      Yield: 0
+      Error: 0
+    - Sample: "#it{t#bar{t}} + jets"
+      Yield: 1571.2748595373416
+      Error: 49.915945439853935
+    - Sample: "#it{W}/#it{Z} + jets"
+      Yield: 23.790276393051105
+      Error: 12.699658101315126
+    - Sample: Single Top
+      Yield: 104.16230746877964
+      Error: 13.83366784767729
+    - Sample: Total
+      Yield: 1699.2274433991722
+      Error: 44.59098096504799
+    - Data: Data 2015
+      Yield: 1702
+- Region: 5 j, 3 b
+  Samples:
+    - Sample: "#it{t#bar{t}}H"
+      Yield: -1.5896106299945152
+      Error: 4.2043892451794216
+    - Sample: "#it{t#bar{t}} + jets"
+      Yield: 130.97485362483323
+      Error: 11.375221835842776
+    - Sample: "#it{W}/#it{Z} + jets"
+      Yield: 0
+      Error: 0
+    - Sample: Single Top
+      Yield: 5.3025806679959739
+      Error: 0.96564530705633456
+    - Sample: Total
+      Yield: 134.68782366283469
+      Error: 10.059933055377851
+    - Data: Data 2015
+      Yield: 132
+- Region: "#geq 6 j, #geq 4 b"
+  Samples:
+    - Sample: "#it{t#bar{t}}H"
+      Yield: -2.3787151719431563
+      Error: 6.3239646835664747
+    - Sample: "#it{t#bar{t}} + jets"
+      Yield: 15.813651903173756
+      Error: 4.779526194724621
+    - Sample: "#it{W}/#it{Z} + jets"
+      Yield: 0
+      Error: 0
+    - Sample: Single Top
+      Yield: 0.38646955959472784
+      Error: 0.11352937090659121
+    - Sample: Total
+      Yield: 13.82140629082533
+      Error: 4.0640024517420557
+    - Data: Data 2015
+      Yield: 14
+- Region: 5 j, 3 b
+  Samples:
+    - Sample: "#it{t#bar{t}}H"
+      Yield: 0
+      Error: 0
+    - Sample: "#it{t#bar{t}} + jets"
+      Yield: 130.97485362483314
+      Error: 11.375221835842755
+    - Sample: "#it{W}/#it{Z} + jets"
+      Yield: 0
+      Error: 0
+    - Sample: Single Top
+      Yield: 5.3025806679959704
+      Error: 0.96564530705633311
+    - Sample: Total
+      Yield: 136.2774342928291
+      Error: 11.60667269497795
+    - Data: Data 2015
+      Yield: 132

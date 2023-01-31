@@ -1,0 +1,4 @@
+ |       | t#bar{t}#gamma#gamma (nominal)      | t#bar{t}#gamma#gamma (nominal)      | h-fake      | h-fake      | e-fake      | e-fake      | combined-fake      | combined-fake      | Other #gamma      | Other #gamma |
+ | Signal Strength | 0.094677 / -0.094677 | 0.094677 / -0.094677 | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 |
+ | Dummy | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 |
+ | Luminosity | 0.017 / -0.017 | 0.017 / -0.017 | 0.017 / -0.017 | 0.017 / -0.017 | 0.017 / -0.017 | 0.017 / -0.017 | 0.017 / -0.017 | 0.017 / -0.017 | 0.017 / -0.017 | 0.017 / -0.017 |

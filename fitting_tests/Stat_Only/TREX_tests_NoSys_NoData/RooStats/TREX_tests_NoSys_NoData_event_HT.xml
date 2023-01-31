@@ -1,0 +1,116 @@
+<!--
+This xml file created automatically on: 
+2022-9-29
+-->
+<!DOCTYPE Channel  SYSTEM 'HistFactorySchema.dtd'>  
+
+  <Channel Name="event_HT" InputFile="" >
+
+    <Data HistoName="" InputFile="" HistoPath=""  /> 
+
+    <StatErrorConfig RelErrorThreshold="0" ConstraintType="Poisson" /> 
+
+    <Sample Name="tty_nominal1"  HistoPath=""  HistoName="event_HT_tty_nominal1_regBin"  InputFile="TREX_tests_NoSys_NoData/Histograms/TREX_tests_NoSys_NoData_event_HT_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="Dummy"  High="1"  Low="1"   /> 
+      <NormFactor Name="SigXsecOverSM"  Val="1"  High="5"  Low="-5"  Const="False"   /> 
+    </Sample>
+
+
+    <Sample Name="tty_nominal1.1"  HistoPath=""  HistoName="event_HT_tty_nominal1.1_regBin"  InputFile="TREX_tests_NoSys_NoData/Histograms/TREX_tests_NoSys_NoData_event_HT_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="Dummy"  High="1"  Low="1"   /> 
+      <NormFactor Name="SigXsecOverSM"  Val="1"  High="5"  Low="-5"  Const="False"   /> 
+    </Sample>
+
+
+    <Sample Name="Hfakes1"  HistoPath=""  HistoName="event_HT_Hfakes1_regBin"  InputFile="TREX_tests_NoSys_NoData/Histograms/TREX_tests_NoSys_NoData_event_HT_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="Dummy"  High="1"  Low="1"   /> 
+    </Sample>
+
+
+    <Sample Name="Hfakes1.1"  HistoPath=""  HistoName="event_HT_Hfakes1.1_regBin"  InputFile="TREX_tests_NoSys_NoData/Histograms/TREX_tests_NoSys_NoData_event_HT_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="Dummy"  High="1"  Low="1"   /> 
+    </Sample>
+
+
+    <Sample Name="Hfakes2"  HistoPath=""  HistoName="event_HT_Hfakes2_regBin"  InputFile="TREX_tests_NoSys_NoData/Histograms/TREX_tests_NoSys_NoData_event_HT_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="Dummy"  High="1"  Low="1"   /> 
+    </Sample>
+
+
+    <Sample Name="Hfakes2.1"  HistoPath=""  HistoName="event_HT_Hfakes2.1_regBin"  InputFile="TREX_tests_NoSys_NoData/Histograms/TREX_tests_NoSys_NoData_event_HT_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="Dummy"  High="1"  Low="1"   /> 
+    </Sample>
+
+
+    <Sample Name="Hfakes3"  HistoPath=""  HistoName="event_HT_Hfakes3_regBin"  InputFile="TREX_tests_NoSys_NoData/Histograms/TREX_tests_NoSys_NoData_event_HT_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="Dummy"  High="1"  Low="1"   /> 
+    </Sample>
+
+
+    <Sample Name="Hfakes3.1"  HistoPath=""  HistoName="event_HT_Hfakes3.1_regBin"  InputFile="TREX_tests_NoSys_NoData/Histograms/TREX_tests_NoSys_NoData_event_HT_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="Dummy"  High="1"  Low="1"   /> 
+    </Sample>
+
+
+    <Sample Name="Efakes1"  HistoPath=""  HistoName="event_HT_Efakes1_regBin"  InputFile="TREX_tests_NoSys_NoData/Histograms/TREX_tests_NoSys_NoData_event_HT_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="Dummy"  High="1"  Low="1"   /> 
+    </Sample>
+
+
+    <Sample Name="Efakes1.1"  HistoPath=""  HistoName="event_HT_Efakes1.1_regBin"  InputFile="TREX_tests_NoSys_NoData/Histograms/TREX_tests_NoSys_NoData_event_HT_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="Dummy"  High="1"  Low="1"   /> 
+    </Sample>
+
+
+    <Sample Name="Efakes2"  HistoPath=""  HistoName="event_HT_Efakes2_regBin"  InputFile="TREX_tests_NoSys_NoData/Histograms/TREX_tests_NoSys_NoData_event_HT_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="Dummy"  High="1"  Low="1"   /> 
+    </Sample>
+
+
+    <Sample Name="Efakes2.1"  HistoPath=""  HistoName="event_HT_Efakes2.1_regBin"  InputFile="TREX_tests_NoSys_NoData/Histograms/TREX_tests_NoSys_NoData_event_HT_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="Dummy"  High="1"  Low="1"   /> 
+    </Sample>
+
+
+    <Sample Name="Efakes3"  HistoPath=""  HistoName="event_HT_Efakes3_regBin"  InputFile="TREX_tests_NoSys_NoData/Histograms/TREX_tests_NoSys_NoData_event_HT_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="Dummy"  High="1"  Low="1"   /> 
+    </Sample>
+
+
+    <Sample Name="Efakes3.1"  HistoPath=""  HistoName="event_HT_Efakes3.1_regBin"  InputFile="TREX_tests_NoSys_NoData/Histograms/TREX_tests_NoSys_NoData_event_HT_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="Dummy"  High="1"  Low="1"   /> 
+    </Sample>
+
+
+    <Sample Name="Combinedfakes1"  HistoPath=""  HistoName="event_HT_Combinedfakes1_regBin"  InputFile="TREX_tests_NoSys_NoData/Histograms/TREX_tests_NoSys_NoData_event_HT_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="Dummy"  High="1"  Low="1"   /> 
+    </Sample>
+
+
+    <Sample Name="Combinedfakes1.1"  HistoPath=""  HistoName="event_HT_Combinedfakes1.1_regBin"  InputFile="TREX_tests_NoSys_NoData/Histograms/TREX_tests_NoSys_NoData_event_HT_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="Dummy"  High="1"  Low="1"   /> 
+    </Sample>
+
+
+    <Sample Name="Combinedfakes2"  HistoPath=""  HistoName="event_HT_Combinedfakes2_regBin"  InputFile="TREX_tests_NoSys_NoData/Histograms/TREX_tests_NoSys_NoData_event_HT_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="Dummy"  High="1"  Low="1"   /> 
+    </Sample>
+
+
+    <Sample Name="Combinedfakes2.1"  HistoPath=""  HistoName="event_HT_Combinedfakes2.1_regBin"  InputFile="TREX_tests_NoSys_NoData/Histograms/TREX_tests_NoSys_NoData_event_HT_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="Dummy"  High="1"  Low="1"   /> 
+    </Sample>
+
+
+    <Sample Name="Prompt_y1"  HistoPath=""  HistoName="event_HT_Prompt_y1_regBin"  InputFile="TREX_tests_NoSys_NoData/Histograms/TREX_tests_NoSys_NoData_event_HT_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="Dummy"  High="1"  Low="1"   /> 
+    </Sample>
+
+
+    <Sample Name="Prompt_y1.1"  HistoPath=""  HistoName="event_HT_Prompt_y1.1_regBin"  InputFile="TREX_tests_NoSys_NoData/Histograms/TREX_tests_NoSys_NoData_event_HT_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="Dummy"  High="1"  Low="1"   /> 
+    </Sample>
+
+
+
+  </Channel>  

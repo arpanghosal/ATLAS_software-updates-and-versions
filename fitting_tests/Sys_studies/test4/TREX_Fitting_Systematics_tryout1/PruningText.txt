@@ -1,0 +1,16 @@
+-------///////                 ///////-------
+-------/////// IN PRUNING PLOT ///////-------
+-------///////                 ///////-------
+In Region : event_HT
+ -> In Sample : tty_nominal1
+ --->>  lumi      is norm only
+ --->>  EG_RESOLUTION_ALL      is kept
+ -> In Sample : tty_nominal1.1
+ --->>  lumi      is norm only
+ --->>  EG_RESOLUTION_ALL      is kept
+ -> In Sample : Hfakes3
+ --->>  lumi      is norm only
+ --->>  EG_RESOLUTION_ALL      is kept
+ -> In Sample : Hfakes3.1
+ --->>  lumi      is norm only
+ --->>  EG_RESOLUTION_ALL      is kept

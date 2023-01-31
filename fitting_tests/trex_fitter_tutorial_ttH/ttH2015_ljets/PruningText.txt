@@ -1,0 +1,459 @@
+-------///////                 ///////-------
+-------/////// IN PRUNING PLOT ///////-------
+-------///////                 ///////-------
+In Region : ljets_HThad_4j2b
+ -> In Sample : ttH
+ -> In Sample : ttbar
+ --->>  wzjXsec      is not present
+ --->>  stXsec      is not present
+ --->>  ttXsec      is norm only
+ --->>  Lumi      is norm only
+ --->>  ttHXsec      is not present
+ --->>  LepSF_EL_Trigger      is norm only
+ --->>  LepSF_EL_Reco      is dropped
+ --->>  LepSF_EL_ID      is norm only
+ --->>  LepSF_EL_Isol      is dropped
+ --->>  LepSF_MU_Trigger_STAT      is kept
+ --->>  LepSF_MU_Trigger_SYST      is norm only
+ --->>  LepSF_MU_ID_STAT      is dropped
+ --->>  LepSF_MU_ID_SYST      is dropped
+ --->>  LepSF_MU_Isol      is dropped
+ --->>  BTag_B_NP1      is kept
+ --->>  BTag_B_NP2      is kept
+ --->>  BTag_B_NP3      is kept
+ --->>  BTag_B_NP4      is shape only
+ --->>  BTag_B_NP5      is dropped
+ --->>  BTag_B_NP6      is dropped
+ --->>  BTag_C_NP1      is dropped
+ --->>  BTag_C_NP2      is dropped
+ --->>  BTag_C_NP3      is dropped
+ --->>  BTag_C_NP4      is dropped
+ --->>  BTag_Light_NP1      is dropped
+ --->>  BTag_Light_NP2      is dropped
+ --->>  BTag_Light_NP3      is dropped
+ --->>  BTag_Light_NP4      is dropped
+ --->>  BTag_Light_NP5      is dropped
+ --->>  BTag_Light_NP6      is dropped
+ --->>  BTag_Light_NP7      is dropped
+ --->>  BTag_Light_NP8      is dropped
+ --->>  BTag_Light_NP9      is dropped
+ --->>  BTag_Light_NP10      is dropped
+ --->>  BTag_Light_NP11      is dropped
+ --->>  BTag_Light_NP12      is dropped
+ --->>  BTag_Extrapolation      is shape only
+ --->>  BTag_ExtrapolationFromCharm      is shape only
+ --->>  JES_Scenario1_NP1      is kept
+ --->>  JES_Scenario1_NP2      is shape only
+ --->>  JES_Scenario1_NP3      is shape only
+ --->>  JER      is kept
+ --->>  EG_Resolution      is dropped
+ --->>  EG_Scale      is dropped
+ --->>  Muons_ID      is dropped
+ --->>  Muons_MS      is dropped
+ --->>  Muons_Scale      is dropped
+ --->>  tt_Rad_HiLow      is norm only
+ --->>  tt_Shower      is kept
+ -> In Sample : wzjets
+ --->>  wzjXsec      is norm only
+ --->>  stXsec      is not present
+ --->>  ttXsec      is not present
+ --->>  Lumi      is norm only
+ --->>  ttHXsec      is not present
+ --->>  LepSF_EL_Trigger      is not present
+ --->>  LepSF_EL_Reco      is not present
+ --->>  LepSF_EL_ID      is not present
+ --->>  LepSF_EL_Isol      is not present
+ --->>  LepSF_MU_Trigger_STAT      is not present
+ --->>  LepSF_MU_Trigger_SYST      is not present
+ --->>  LepSF_MU_ID_STAT      is not present
+ --->>  LepSF_MU_ID_SYST      is not present
+ --->>  LepSF_MU_Isol      is not present
+ --->>  BTag_B_NP1      is norm only
+ --->>  BTag_B_NP2      is norm only
+ --->>  BTag_B_NP3      is dropped
+ --->>  BTag_B_NP4      is dropped
+ --->>  BTag_B_NP5      is dropped
+ --->>  BTag_B_NP6      is dropped
+ --->>  BTag_C_NP1      is norm only
+ --->>  BTag_C_NP2      is dropped
+ --->>  BTag_C_NP3      is dropped
+ --->>  BTag_C_NP4      is norm only
+ --->>  BTag_Light_NP1      is norm only
+ --->>  BTag_Light_NP2      is norm only
+ --->>  BTag_Light_NP3      is norm only
+ --->>  BTag_Light_NP4      is dropped
+ --->>  BTag_Light_NP5      is norm only
+ --->>  BTag_Light_NP6      is norm only
+ --->>  BTag_Light_NP7      is dropped
+ --->>  BTag_Light_NP8      is norm only
+ --->>  BTag_Light_NP9      is dropped
+ --->>  BTag_Light_NP10      is dropped
+ --->>  BTag_Light_NP11      is dropped
+ --->>  BTag_Light_NP12      is dropped
+ --->>  BTag_Extrapolation      is not present
+ --->>  BTag_ExtrapolationFromCharm      is not present
+ --->>  JES_Scenario1_NP1      is norm only
+ --->>  JES_Scenario1_NP2      is norm only
+ --->>  JES_Scenario1_NP3      is norm only
+ --->>  JER      is not present
+ --->>  EG_Resolution      is not present
+ --->>  EG_Scale      is not present
+ --->>  Muons_ID      is not present
+ --->>  Muons_MS      is not present
+ --->>  Muons_Scale      is not present
+ --->>  tt_Rad_HiLow      is not present
+ --->>  tt_Shower      is not present
+ -> In Sample : singleTop
+ --->>  wzjXsec      is not present
+ --->>  stXsec      is norm only
+ --->>  ttXsec      is not present
+ --->>  Lumi      is norm only
+ --->>  ttHXsec      is not present
+ --->>  LepSF_EL_Trigger      is not present
+ --->>  LepSF_EL_Reco      is not present
+ --->>  LepSF_EL_ID      is not present
+ --->>  LepSF_EL_Isol      is not present
+ --->>  LepSF_MU_Trigger_STAT      is not present
+ --->>  LepSF_MU_Trigger_SYST      is not present
+ --->>  LepSF_MU_ID_STAT      is not present
+ --->>  LepSF_MU_ID_SYST      is not present
+ --->>  LepSF_MU_Isol      is not present
+ --->>  BTag_B_NP1      is norm only
+ --->>  BTag_B_NP2      is kept
+ --->>  BTag_B_NP3      is norm only
+ --->>  BTag_B_NP4      is shape only
+ --->>  BTag_B_NP5      is dropped
+ --->>  BTag_B_NP6      is dropped
+ --->>  BTag_C_NP1      is kept
+ --->>  BTag_C_NP2      is dropped
+ --->>  BTag_C_NP3      is dropped
+ --->>  BTag_C_NP4      is dropped
+ --->>  BTag_Light_NP1      is norm only
+ --->>  BTag_Light_NP2      is dropped
+ --->>  BTag_Light_NP3      is dropped
+ --->>  BTag_Light_NP4      is dropped
+ --->>  BTag_Light_NP5      is dropped
+ --->>  BTag_Light_NP6      is dropped
+ --->>  BTag_Light_NP7      is dropped
+ --->>  BTag_Light_NP8      is dropped
+ --->>  BTag_Light_NP9      is dropped
+ --->>  BTag_Light_NP10      is dropped
+ --->>  BTag_Light_NP11      is dropped
+ --->>  BTag_Light_NP12      is dropped
+ --->>  BTag_Extrapolation      is not present
+ --->>  BTag_ExtrapolationFromCharm      is not present
+ --->>  JES_Scenario1_NP1      is kept
+ --->>  JES_Scenario1_NP2      is kept
+ --->>  JES_Scenario1_NP3      is kept
+ --->>  JER      is not present
+ --->>  EG_Resolution      is not present
+ --->>  EG_Scale      is not present
+ --->>  Muons_ID      is not present
+ --->>  Muons_MS      is not present
+ --->>  Muons_Scale      is not present
+ --->>  tt_Rad_HiLow      is not present
+ --->>  tt_Shower      is not present
+In Region : ljets_HThad_5j3b
+ -> In Sample : ttH
+ --->>  wzjXsec      is not present
+ --->>  stXsec      is not present
+ --->>  ttXsec      is not present
+ --->>  Lumi      is norm only
+ --->>  ttHXsec      is norm only
+ --->>  LepSF_EL_Trigger      is not present
+ --->>  LepSF_EL_Reco      is not present
+ --->>  LepSF_EL_ID      is not present
+ --->>  LepSF_EL_Isol      is not present
+ --->>  LepSF_MU_Trigger_STAT      is not present
+ --->>  LepSF_MU_Trigger_SYST      is not present
+ --->>  LepSF_MU_ID_STAT      is not present
+ --->>  LepSF_MU_ID_SYST      is not present
+ --->>  LepSF_MU_Isol      is not present
+ --->>  BTag_B_NP1      is kept
+ --->>  BTag_B_NP2      is kept
+ --->>  BTag_B_NP3      is kept
+ --->>  BTag_B_NP4      is dropped
+ --->>  BTag_B_NP5      is dropped
+ --->>  BTag_B_NP6      is dropped
+ --->>  BTag_C_NP1      is norm only
+ --->>  BTag_C_NP2      is dropped
+ --->>  BTag_C_NP3      is dropped
+ --->>  BTag_C_NP4      is dropped
+ --->>  BTag_Light_NP1      is dropped
+ --->>  BTag_Light_NP2      is dropped
+ --->>  BTag_Light_NP3      is dropped
+ --->>  BTag_Light_NP4      is dropped
+ --->>  BTag_Light_NP5      is dropped
+ --->>  BTag_Light_NP6      is dropped
+ --->>  BTag_Light_NP7      is dropped
+ --->>  BTag_Light_NP8      is dropped
+ --->>  BTag_Light_NP9      is dropped
+ --->>  BTag_Light_NP10      is dropped
+ --->>  BTag_Light_NP11      is dropped
+ --->>  BTag_Light_NP12      is dropped
+ --->>  BTag_Extrapolation      is not present
+ --->>  BTag_ExtrapolationFromCharm      is not present
+ --->>  JES_Scenario1_NP1      is kept
+ --->>  JES_Scenario1_NP2      is kept
+ --->>  JES_Scenario1_NP3      is kept
+ --->>  JER      is not present
+ --->>  EG_Resolution      is not present
+ --->>  EG_Scale      is not present
+ --->>  Muons_ID      is not present
+ --->>  Muons_MS      is not present
+ --->>  Muons_Scale      is not present
+ --->>  tt_Rad_HiLow      is not present
+ --->>  tt_Shower      is not present
+ -> In Sample : ttbar
+ --->>  wzjXsec      is not present
+ --->>  stXsec      is not present
+ --->>  ttXsec      is norm only
+ --->>  Lumi      is norm only
+ --->>  ttHXsec      is not present
+ --->>  LepSF_EL_Trigger      is norm only
+ --->>  LepSF_EL_Reco      is dropped
+ --->>  LepSF_EL_ID      is norm only
+ --->>  LepSF_EL_Isol      is dropped
+ --->>  LepSF_MU_Trigger_STAT      is norm only
+ --->>  LepSF_MU_Trigger_SYST      is norm only
+ --->>  LepSF_MU_ID_STAT      is dropped
+ --->>  LepSF_MU_ID_SYST      is dropped
+ --->>  LepSF_MU_Isol      is dropped
+ --->>  BTag_B_NP1      is norm only
+ --->>  BTag_B_NP2      is kept
+ --->>  BTag_B_NP3      is norm only
+ --->>  BTag_B_NP4      is shape only
+ --->>  BTag_B_NP5      is dropped
+ --->>  BTag_B_NP6      is dropped
+ --->>  BTag_C_NP1      is kept
+ --->>  BTag_C_NP2      is shape only
+ --->>  BTag_C_NP3      is kept
+ --->>  BTag_C_NP4      is shape only
+ --->>  BTag_Light_NP1      is kept
+ --->>  BTag_Light_NP2      is dropped
+ --->>  BTag_Light_NP3      is dropped
+ --->>  BTag_Light_NP4      is dropped
+ --->>  BTag_Light_NP5      is dropped
+ --->>  BTag_Light_NP6      is dropped
+ --->>  BTag_Light_NP7      is dropped
+ --->>  BTag_Light_NP8      is dropped
+ --->>  BTag_Light_NP9      is dropped
+ --->>  BTag_Light_NP10      is dropped
+ --->>  BTag_Light_NP11      is dropped
+ --->>  BTag_Light_NP12      is dropped
+ --->>  BTag_Extrapolation      is dropped
+ --->>  BTag_ExtrapolationFromCharm      is dropped
+ --->>  JES_Scenario1_NP1      is kept
+ --->>  JES_Scenario1_NP2      is kept
+ --->>  JES_Scenario1_NP3      is kept
+ --->>  JER      is shape only
+ --->>  EG_Resolution      is dropped
+ --->>  EG_Scale      is dropped
+ --->>  Muons_ID      is dropped
+ --->>  Muons_MS      is dropped
+ --->>  Muons_Scale      is dropped
+ --->>  tt_Rad_HiLow      is kept
+ --->>  tt_Shower      is kept
+ -> In Sample : wzjets
+ -> In Sample : singleTop
+ --->>  wzjXsec      is not present
+ --->>  stXsec      is norm only
+ --->>  ttXsec      is not present
+ --->>  Lumi      is norm only
+ --->>  ttHXsec      is not present
+ --->>  LepSF_EL_Trigger      is not present
+ --->>  LepSF_EL_Reco      is not present
+ --->>  LepSF_EL_ID      is not present
+ --->>  LepSF_EL_Isol      is not present
+ --->>  LepSF_MU_Trigger_STAT      is not present
+ --->>  LepSF_MU_Trigger_SYST      is not present
+ --->>  LepSF_MU_ID_STAT      is not present
+ --->>  LepSF_MU_ID_SYST      is not present
+ --->>  LepSF_MU_Isol      is not present
+ --->>  BTag_B_NP1      is norm only
+ --->>  BTag_B_NP2      is norm only
+ --->>  BTag_B_NP3      is norm only
+ --->>  BTag_B_NP4      is dropped
+ --->>  BTag_B_NP5      is dropped
+ --->>  BTag_B_NP6      is dropped
+ --->>  BTag_C_NP1      is norm only
+ --->>  BTag_C_NP2      is norm only
+ --->>  BTag_C_NP3      is norm only
+ --->>  BTag_C_NP4      is dropped
+ --->>  BTag_Light_NP1      is norm only
+ --->>  BTag_Light_NP2      is dropped
+ --->>  BTag_Light_NP3      is norm only
+ --->>  BTag_Light_NP4      is dropped
+ --->>  BTag_Light_NP5      is dropped
+ --->>  BTag_Light_NP6      is dropped
+ --->>  BTag_Light_NP7      is dropped
+ --->>  BTag_Light_NP8      is dropped
+ --->>  BTag_Light_NP9      is dropped
+ --->>  BTag_Light_NP10      is dropped
+ --->>  BTag_Light_NP11      is dropped
+ --->>  BTag_Light_NP12      is dropped
+ --->>  BTag_Extrapolation      is not present
+ --->>  BTag_ExtrapolationFromCharm      is not present
+ --->>  JES_Scenario1_NP1      is norm only
+ --->>  JES_Scenario1_NP2      is norm only
+ --->>  JES_Scenario1_NP3      is norm only
+ --->>  JER      is not present
+ --->>  EG_Resolution      is not present
+ --->>  EG_Scale      is not present
+ --->>  Muons_ID      is not present
+ --->>  Muons_MS      is not present
+ --->>  Muons_Scale      is not present
+ --->>  tt_Rad_HiLow      is not present
+ --->>  tt_Shower      is not present
+In Region : ljets_HThad_ge6jge4b
+ -> In Sample : ttH
+ --->>  wzjXsec      is not present
+ --->>  stXsec      is not present
+ --->>  ttXsec      is not present
+ --->>  Lumi      is norm only
+ --->>  ttHXsec      is norm only
+ --->>  LepSF_EL_Trigger      is not present
+ --->>  LepSF_EL_Reco      is not present
+ --->>  LepSF_EL_ID      is not present
+ --->>  LepSF_EL_Isol      is not present
+ --->>  LepSF_MU_Trigger_STAT      is not present
+ --->>  LepSF_MU_Trigger_SYST      is not present
+ --->>  LepSF_MU_ID_STAT      is not present
+ --->>  LepSF_MU_ID_SYST      is not present
+ --->>  LepSF_MU_Isol      is not present
+ --->>  BTag_B_NP1      is kept
+ --->>  BTag_B_NP2      is kept
+ --->>  BTag_B_NP3      is norm only
+ --->>  BTag_B_NP4      is kept
+ --->>  BTag_B_NP5      is shape only
+ --->>  BTag_B_NP6      is dropped
+ --->>  BTag_C_NP1      is kept
+ --->>  BTag_C_NP2      is dropped
+ --->>  BTag_C_NP3      is dropped
+ --->>  BTag_C_NP4      is dropped
+ --->>  BTag_Light_NP1      is norm only
+ --->>  BTag_Light_NP2      is dropped
+ --->>  BTag_Light_NP3      is dropped
+ --->>  BTag_Light_NP4      is dropped
+ --->>  BTag_Light_NP5      is dropped
+ --->>  BTag_Light_NP6      is dropped
+ --->>  BTag_Light_NP7      is dropped
+ --->>  BTag_Light_NP8      is dropped
+ --->>  BTag_Light_NP9      is dropped
+ --->>  BTag_Light_NP10      is dropped
+ --->>  BTag_Light_NP11      is dropped
+ --->>  BTag_Light_NP12      is dropped
+ --->>  BTag_Extrapolation      is not present
+ --->>  BTag_ExtrapolationFromCharm      is not present
+ --->>  JES_Scenario1_NP1      is kept
+ --->>  JES_Scenario1_NP2      is kept
+ --->>  JES_Scenario1_NP3      is kept
+ --->>  JER      is not present
+ --->>  EG_Resolution      is not present
+ --->>  EG_Scale      is not present
+ --->>  Muons_ID      is not present
+ --->>  Muons_MS      is not present
+ --->>  Muons_Scale      is not present
+ --->>  tt_Rad_HiLow      is not present
+ --->>  tt_Shower      is not present
+ -> In Sample : ttbar
+ --->>  wzjXsec      is not present
+ --->>  stXsec      is not present
+ --->>  ttXsec      is norm only
+ --->>  Lumi      is norm only
+ --->>  ttHXsec      is not present
+ --->>  LepSF_EL_Trigger      is norm only
+ --->>  LepSF_EL_Reco      is dropped
+ --->>  LepSF_EL_ID      is norm only
+ --->>  LepSF_EL_Isol      is dropped
+ --->>  LepSF_MU_Trigger_STAT      is norm only
+ --->>  LepSF_MU_Trigger_SYST      is norm only
+ --->>  LepSF_MU_ID_STAT      is dropped
+ --->>  LepSF_MU_ID_SYST      is dropped
+ --->>  LepSF_MU_Isol      is dropped
+ --->>  BTag_B_NP1      is norm only
+ --->>  BTag_B_NP2      is norm only
+ --->>  BTag_B_NP3      is norm only
+ --->>  BTag_B_NP4      is norm only
+ --->>  BTag_B_NP5      is dropped
+ --->>  BTag_B_NP6      is dropped
+ --->>  BTag_C_NP1      is norm only
+ --->>  BTag_C_NP2      is norm only
+ --->>  BTag_C_NP3      is norm only
+ --->>  BTag_C_NP4      is norm only
+ --->>  BTag_Light_NP1      is norm only
+ --->>  BTag_Light_NP2      is norm only
+ --->>  BTag_Light_NP3      is norm only
+ --->>  BTag_Light_NP4      is dropped
+ --->>  BTag_Light_NP5      is dropped
+ --->>  BTag_Light_NP6      is dropped
+ --->>  BTag_Light_NP7      is dropped
+ --->>  BTag_Light_NP8      is dropped
+ --->>  BTag_Light_NP9      is dropped
+ --->>  BTag_Light_NP10      is dropped
+ --->>  BTag_Light_NP11      is dropped
+ --->>  BTag_Light_NP12      is dropped
+ --->>  BTag_Extrapolation      is norm only
+ --->>  BTag_ExtrapolationFromCharm      is norm only
+ --->>  JES_Scenario1_NP1      is norm only
+ --->>  JES_Scenario1_NP2      is norm only
+ --->>  JES_Scenario1_NP3      is norm only
+ --->>  JER      is norm only
+ --->>  EG_Resolution      is dropped
+ --->>  EG_Scale      is dropped
+ --->>  Muons_ID      is norm only
+ --->>  Muons_MS      is dropped
+ --->>  Muons_Scale      is dropped
+ --->>  tt_Rad_HiLow      is norm only
+ --->>  tt_Shower      is norm only
+ -> In Sample : wzjets
+ -> In Sample : singleTop
+ --->>  wzjXsec      is not present
+ --->>  stXsec      is norm only
+ --->>  ttXsec      is not present
+ --->>  Lumi      is norm only
+ --->>  ttHXsec      is not present
+ --->>  LepSF_EL_Trigger      is not present
+ --->>  LepSF_EL_Reco      is not present
+ --->>  LepSF_EL_ID      is not present
+ --->>  LepSF_EL_Isol      is not present
+ --->>  LepSF_MU_Trigger_STAT      is not present
+ --->>  LepSF_MU_Trigger_SYST      is not present
+ --->>  LepSF_MU_ID_STAT      is not present
+ --->>  LepSF_MU_ID_SYST      is not present
+ --->>  LepSF_MU_Isol      is not present
+ --->>  BTag_B_NP1      is norm only
+ --->>  BTag_B_NP2      is norm only
+ --->>  BTag_B_NP3      is norm only
+ --->>  BTag_B_NP4      is norm only
+ --->>  BTag_B_NP5      is dropped
+ --->>  BTag_B_NP6      is dropped
+ --->>  BTag_C_NP1      is norm only
+ --->>  BTag_C_NP2      is dropped
+ --->>  BTag_C_NP3      is norm only
+ --->>  BTag_C_NP4      is dropped
+ --->>  BTag_Light_NP1      is norm only
+ --->>  BTag_Light_NP2      is norm only
+ --->>  BTag_Light_NP3      is norm only
+ --->>  BTag_Light_NP4      is norm only
+ --->>  BTag_Light_NP5      is norm only
+ --->>  BTag_Light_NP6      is dropped
+ --->>  BTag_Light_NP7      is dropped
+ --->>  BTag_Light_NP8      is dropped
+ --->>  BTag_Light_NP9      is dropped
+ --->>  BTag_Light_NP10      is dropped
+ --->>  BTag_Light_NP11      is dropped
+ --->>  BTag_Light_NP12      is dropped
+ --->>  BTag_Extrapolation      is not present
+ --->>  BTag_ExtrapolationFromCharm      is not present
+ --->>  JES_Scenario1_NP1      is norm only
+ --->>  JES_Scenario1_NP2      is norm only
+ --->>  JES_Scenario1_NP3      is norm only
+ --->>  JER      is not present
+ --->>  EG_Resolution      is not present
+ --->>  EG_Scale      is not present
+ --->>  Muons_ID      is not present
+ --->>  Muons_MS      is not present
+ --->>  Muons_Scale      is not present
+ --->>  tt_Rad_HiLow      is not present
+ --->>  tt_Shower      is not present

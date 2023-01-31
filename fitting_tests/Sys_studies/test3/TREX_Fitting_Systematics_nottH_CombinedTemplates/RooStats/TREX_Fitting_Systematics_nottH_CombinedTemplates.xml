@@ -1,0 +1,17 @@
+<!--
+This xml file created automatically on: 
+2022-11-24
+-->
+<!DOCTYPE Combination  SYSTEM 'HistFactorySchema.dtd'>
+
+<Combination OutputFilePrefix="TREX_Fitting_Systematics_nottH_CombinedTemplates/RooStats/TREX_Fitting_Systematics_nottH_CombinedTemplates" >
+
+
+  <Input>./TREX_Fitting_Systematics_nottH_CombinedTemplates/RooStats//TREX_Fitting_Systematics_nottH_CombinedTemplates_event_HT.xml</Input>
+
+  <Measurement Name="TREX_Fitting_Systematics_nottH_CombinedTemplates" Lumi="1" LumiRelErr="0.1" ExportOnly="True"  >
+    <POI>SigXsecOverSM</POI>  
+    <ParamSetting Const="True">Lumi</ParamSetting>
+  </Measurement> 
+
+</Combination>

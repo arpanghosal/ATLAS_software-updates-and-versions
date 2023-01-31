@@ -1,0 +1,4 @@
+ |       |  | 
+ | t#bar{t}#gamma#gamma (nominal) | 154.592 pm 4.56335 | 
+ | Other #gamma | 6.72972 pm 0.877717 | 
+ | Total | 211.197 pm 5.70679 | 

@@ -1,0 +1,11 @@
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma#gamma (nominal)
+      Yield: 154.59165343276024
+      Error: 9.0888811697355383
+    - Sample: "Other #gamma"
+      Yield: 6.7297215807858919
+      Error: 0.94081287994231244
+    - Sample: Total
+      Yield: 211.19662463927182
+      Error: 9.9871048796757993

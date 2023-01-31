@@ -1,0 +1,17 @@
+<!--
+This xml file created automatically on: 
+2022-9-29
+-->
+<!DOCTYPE Combination  SYSTEM 'HistFactorySchema.dtd'>
+
+<Combination OutputFilePrefix="TREX_tests_with_individualSF_ttH/RooStats/TREX_tests_with_individualSF_ttH" >
+
+
+  <Input>./TREX_tests_with_individualSF_ttH/RooStats//TREX_tests_with_individualSF_ttH_event_HT.xml</Input>
+
+  <Measurement Name="TREX_tests_with_individualSF_ttH" Lumi="1" LumiRelErr="0.1" ExportOnly="True"  >
+    <POI>SigXsecOverSM</POI>  
+    <ParamSetting Const="True">Lumi</ParamSetting>
+  </Measurement> 
+
+</Combination>

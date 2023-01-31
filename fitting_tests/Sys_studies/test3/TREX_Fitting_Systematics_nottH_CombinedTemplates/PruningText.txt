@@ -1,0 +1,124 @@
+-------///////                 ///////-------
+-------/////// IN PRUNING PLOT ///////-------
+-------///////                 ///////-------
+In Region : event_HT
+ -> In Sample : tty_nominal1
+ --->>  lumi      is norm only
+ --->>  EG_RESOLUTION_ALL      is kept
+ --->>  EG_SCALE_AF2      is kept
+ --->>  EG_SCALE_ALL      is kept
+ --->>  JET_BJES_Response      is kept
+ --->>  JET_EffectiveNP_Detector1      is kept
+ --->>  JET_EffectiveNP_Detector2      is kept
+ --->>  JET_EffectiveNP_Mixed1      is kept
+ --->>  JET_EffectiveNP_Mixed2      is kept
+ --->>  JET_EffectiveNP_Mixed3      is kept
+ --->>  JET_EffectiveNP_Modelling1      is kept
+ -> In Sample : tty_nominal1.1
+ --->>  lumi      is norm only
+ --->>  EG_RESOLUTION_ALL      is kept
+ --->>  EG_SCALE_AF2      is kept
+ --->>  EG_SCALE_ALL      is kept
+ --->>  JET_BJES_Response      is kept
+ --->>  JET_EffectiveNP_Detector1      is kept
+ --->>  JET_EffectiveNP_Detector2      is kept
+ --->>  JET_EffectiveNP_Mixed1      is kept
+ --->>  JET_EffectiveNP_Mixed2      is kept
+ --->>  JET_EffectiveNP_Mixed3      is kept
+ --->>  JET_EffectiveNP_Modelling1      is kept
+ -> In Sample : Hfakes3
+ --->>  lumi      is norm only
+ --->>  EG_RESOLUTION_ALL      is kept
+ --->>  EG_SCALE_AF2      is kept
+ --->>  EG_SCALE_ALL      is kept
+ --->>  JET_BJES_Response      is kept
+ --->>  JET_EffectiveNP_Detector1      is kept
+ --->>  JET_EffectiveNP_Detector2      is kept
+ --->>  JET_EffectiveNP_Mixed1      is kept
+ --->>  JET_EffectiveNP_Mixed2      is kept
+ --->>  JET_EffectiveNP_Mixed3      is kept
+ --->>  JET_EffectiveNP_Modelling1      is kept
+ -> In Sample : Hfakes3.1
+ --->>  lumi      is norm only
+ --->>  EG_RESOLUTION_ALL      is kept
+ --->>  EG_SCALE_AF2      is kept
+ --->>  EG_SCALE_ALL      is kept
+ --->>  JET_BJES_Response      is kept
+ --->>  JET_EffectiveNP_Detector1      is kept
+ --->>  JET_EffectiveNP_Detector2      is kept
+ --->>  JET_EffectiveNP_Mixed1      is kept
+ --->>  JET_EffectiveNP_Mixed2      is kept
+ --->>  JET_EffectiveNP_Mixed3      is kept
+ --->>  JET_EffectiveNP_Modelling1      is kept
+ -> In Sample : Efakes3
+ --->>  lumi      is norm only
+ --->>  EG_RESOLUTION_ALL      is kept
+ --->>  EG_SCALE_AF2      is kept
+ --->>  EG_SCALE_ALL      is kept
+ --->>  JET_BJES_Response      is kept
+ --->>  JET_EffectiveNP_Detector1      is kept
+ --->>  JET_EffectiveNP_Detector2      is kept
+ --->>  JET_EffectiveNP_Mixed1      is kept
+ --->>  JET_EffectiveNP_Mixed2      is kept
+ --->>  JET_EffectiveNP_Mixed3      is kept
+ --->>  JET_EffectiveNP_Modelling1      is kept
+ -> In Sample : Efakes3.1
+ --->>  lumi      is norm only
+ --->>  EG_RESOLUTION_ALL      is kept
+ --->>  EG_SCALE_AF2      is kept
+ --->>  EG_SCALE_ALL      is kept
+ --->>  JET_BJES_Response      is kept
+ --->>  JET_EffectiveNP_Detector1      is kept
+ --->>  JET_EffectiveNP_Detector2      is kept
+ --->>  JET_EffectiveNP_Mixed1      is kept
+ --->>  JET_EffectiveNP_Mixed2      is kept
+ --->>  JET_EffectiveNP_Mixed3      is kept
+ --->>  JET_EffectiveNP_Modelling1      is kept
+ -> In Sample : Combinedfakes2
+ --->>  lumi      is norm only
+ --->>  EG_RESOLUTION_ALL      is kept
+ --->>  EG_SCALE_AF2      is kept
+ --->>  EG_SCALE_ALL      is kept
+ --->>  JET_BJES_Response      is kept
+ --->>  JET_EffectiveNP_Detector1      is kept
+ --->>  JET_EffectiveNP_Detector2      is kept
+ --->>  JET_EffectiveNP_Mixed1      is kept
+ --->>  JET_EffectiveNP_Mixed2      is kept
+ --->>  JET_EffectiveNP_Mixed3      is kept
+ --->>  JET_EffectiveNP_Modelling1      is kept
+ -> In Sample : Combinedfakes2.1
+ --->>  lumi      is norm only
+ --->>  EG_RESOLUTION_ALL      is kept
+ --->>  EG_SCALE_AF2      is kept
+ --->>  EG_SCALE_ALL      is kept
+ --->>  JET_BJES_Response      is kept
+ --->>  JET_EffectiveNP_Detector1      is kept
+ --->>  JET_EffectiveNP_Detector2      is kept
+ --->>  JET_EffectiveNP_Mixed1      is kept
+ --->>  JET_EffectiveNP_Mixed2      is kept
+ --->>  JET_EffectiveNP_Mixed3      is kept
+ --->>  JET_EffectiveNP_Modelling1      is kept
+ -> In Sample : Prompt_y1
+ --->>  lumi      is norm only
+ --->>  EG_RESOLUTION_ALL      is kept
+ --->>  EG_SCALE_AF2      is kept
+ --->>  EG_SCALE_ALL      is kept
+ --->>  JET_BJES_Response      is kept
+ --->>  JET_EffectiveNP_Detector1      is kept
+ --->>  JET_EffectiveNP_Detector2      is kept
+ --->>  JET_EffectiveNP_Mixed1      is kept
+ --->>  JET_EffectiveNP_Mixed2      is kept
+ --->>  JET_EffectiveNP_Mixed3      is kept
+ --->>  JET_EffectiveNP_Modelling1      is kept
+ -> In Sample : Prompt_y1.1
+ --->>  lumi      is norm only
+ --->>  EG_RESOLUTION_ALL      is kept
+ --->>  EG_SCALE_AF2      is kept
+ --->>  EG_SCALE_ALL      is kept
+ --->>  JET_BJES_Response      is kept
+ --->>  JET_EffectiveNP_Detector1      is kept
+ --->>  JET_EffectiveNP_Detector2      is kept
+ --->>  JET_EffectiveNP_Mixed1      is kept
+ --->>  JET_EffectiveNP_Mixed2      is kept
+ --->>  JET_EffectiveNP_Mixed3      is kept
+ --->>  JET_EffectiveNP_Modelling1      is kept

@@ -1,0 +1,520 @@
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma#gamma
+      Yield: 12.236530671333137
+      Error: 0
+    - Sample: h-fake0
+      Yield: 3.005331735400564
+      Error: 0
+    - Sample: h-fake1
+      Yield: 2.1662750351530926
+      Error: 0
+    - Sample: h-fake01
+      Yield: 1.6679125637542431
+      Error: 0
+    - Sample: e-fake0
+      Yield: 0.97380350972672614
+      Error: 0
+    - Sample: e-fake1
+      Yield: 1.6707056724573894
+      Error: 0
+    - Sample: e-fake01
+      Yield: 0.32082079578036005
+      Error: 0
+    - Sample: combined-fakeEH
+      Yield: 0.14529841208500482
+      Error: 0
+    - Sample: combined-fakeHE
+      Yield: 0.0025885735061415222
+      Error: 0
+    - Sample: "Other #gamma"
+      Yield: 2.0000000000000002e-05
+      Error: 0
+    - Sample: "Other #gamma (tty)"
+      Yield: 44.110738732549621
+      Error: 0
+    - Sample: Total
+      Yield: 66.300025701746279
+      Error: 0
+    - Data: Data
+      Yield: 61
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma#gamma
+      Yield: 12.236530671333131
+      Error: 0
+    - Sample: h-fake0
+      Yield: 3.0053317354005644
+      Error: 0
+    - Sample: h-fake1
+      Yield: 2.1662750351530904
+      Error: 0
+    - Sample: h-fake01
+      Yield: 1.667912563754242
+      Error: 0
+    - Sample: e-fake0
+      Yield: 1.7814012266456514
+      Error: 0
+    - Sample: e-fake1
+      Yield: 1.6707056724573892
+      Error: 0
+    - Sample: e-fake01
+      Yield: 0.32082079578035999
+      Error: 0
+    - Sample: combined-fakeEH
+      Yield: 0.14529841208500482
+      Error: 0
+    - Sample: combined-fakeHE
+      Yield: 0.0025885735061415218
+      Error: 0
+    - Sample: "Other #gamma"
+      Yield: 2.0000000000000002e-05
+      Error: 0
+    - Sample: "Other #gamma (tty)"
+      Yield: 44.110738732549592
+      Error: 0
+    - Sample: Total
+      Yield: 67.107623418665185
+      Error: 0
+    - Data: Data
+      Yield: 61
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma#gamma
+      Yield: 12.236530671333147
+      Error: 0
+    - Sample: h-fake0
+      Yield: 3.005331735400564
+      Error: 0
+    - Sample: h-fake1
+      Yield: 2.1662750351530908
+      Error: 0
+    - Sample: h-fake01
+      Yield: 1.6679125637542416
+      Error: 0
+    - Sample: e-fake0
+      Yield: 1.2183112728158667
+      Error: 0
+    - Sample: e-fake1
+      Yield: 1.6707056724573888
+      Error: 0
+    - Sample: e-fake01
+      Yield: 0.32082079578035994
+      Error: 0
+    - Sample: combined-fakeEH
+      Yield: 0.14529841208500485
+      Error: 0
+    - Sample: combined-fakeHE
+      Yield: 0.0025885735061415218
+      Error: 0
+    - Sample: "Other #gamma"
+      Yield: 2.0000000000000002e-05
+      Error: 0
+    - Sample: "Other #gamma (tty)"
+      Yield: 44.110738732549592
+      Error: 0
+    - Sample: Total
+      Yield: 66.544533464835396
+      Error: 0
+    - Data: Data
+      Yield: 61
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma#gamma
+      Yield: 12.236530671333131
+      Error: 0
+    - Sample: h-fake0
+      Yield: 3.0053317354005644
+      Error: 0
+    - Sample: h-fake1
+      Yield: 2.1662750351530904
+      Error: 0
+    - Sample: h-fake01
+      Yield: 1.667912563754242
+      Error: 0
+    - Sample: e-fake0
+      Yield: 1.7814012266456514
+      Error: 0
+    - Sample: e-fake1
+      Yield: 1.6707056724573892
+      Error: 0
+    - Sample: e-fake01
+      Yield: 0.32082079578035999
+      Error: 0
+    - Sample: combined-fakeEH
+      Yield: 0.14529841208500482
+      Error: 0
+    - Sample: combined-fakeHE
+      Yield: 0.0025885735061415218
+      Error: 0
+    - Sample: "Other #gamma"
+      Yield: 2.0000000000000002e-05
+      Error: 0
+    - Sample: "Other #gamma (tty)"
+      Yield: 44.110738732549592
+      Error: 0
+    - Sample: Total
+      Yield: 67.107623418665185
+      Error: 0
+    - Data: Data
+      Yield: 61
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma#gamma
+      Yield: 12.236530671333135
+      Error: 0
+    - Sample: h-fake0
+      Yield: 3.0053317354005644
+      Error: 0
+    - Sample: h-fake1
+      Yield: 2.1662750351530904
+      Error: 0
+    - Sample: h-fake01
+      Yield: 1.6679125637542414
+      Error: 0
+    - Sample: e-fake0
+      Yield: 1.26947960028193
+      Error: 0
+    - Sample: e-fake1
+      Yield: 1.670705672457389
+      Error: 0
+    - Sample: e-fake01
+      Yield: 0.32082079578035994
+      Error: 0
+    - Sample: combined-fakeEH
+      Yield: 0.14529841208500485
+      Error: 0
+    - Sample: combined-fakeHE
+      Yield: 0.0025885735061415218
+      Error: 0
+    - Sample: "Other #gamma"
+      Yield: 2.0000000000000002e-05
+      Error: 0
+    - Sample: "Other #gamma (tty)"
+      Yield: 44.110738732549592
+      Error: 0
+    - Sample: Total
+      Yield: 66.595701792301455
+      Error: 0
+    - Data: Data
+      Yield: 61
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma#gamma
+      Yield: 5.8796608804481902
+      Error: 0
+    - Sample: h-fake0
+      Yield: 2.1837611163400328
+      Error: 0
+    - Sample: h-fake1
+      Yield: 0.58600596028061525
+      Error: 0
+    - Sample: h-fake01
+      Yield: 0.14185243544698617
+      Error: 0
+    - Sample: e-fake0
+      Yield: 0.71457776466950995
+      Error: 0
+    - Sample: e-fake1
+      Yield: 1.1961268297448753
+      Error: 0
+    - Sample: e-fake01
+      Yield: 0.05209282128608364
+      Error: 0
+    - Sample: combined-fakeEH
+      Yield: 0.050377038880715826
+      Error: 0
+    - Sample: combined-fakeHE
+      Yield: 0.0025885735061415213
+      Error: 0
+    - Sample: "Other #gamma"
+      Yield: 2.0000000000000002e-05
+      Error: 0
+    - Sample: "Other #gamma (tty)"
+      Yield: 22.670176941645142
+      Error: 0
+    - Sample: Total
+      Yield: 33.477240362248295
+      Error: 0
+    - Data: Data
+      Yield: 46
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma#gamma
+      Yield: 5.8796608804482036
+      Error: 0
+    - Sample: h-fake0
+      Yield: 2.1837611163400332
+      Error: 0
+    - Sample: h-fake1
+      Yield: 0.58600596028061525
+      Error: 0
+    - Sample: h-fake01
+      Yield: 0.14185243544698611
+      Error: 0
+    - Sample: e-fake0
+      Yield: 0.71457776466950929
+      Error: 0
+    - Sample: e-fake1
+      Yield: 1.1961268297448744
+      Error: 0
+    - Sample: e-fake01
+      Yield: 0.052092821286083647
+      Error: 0
+    - Sample: combined-fakeEH
+      Yield: 0.050377038880715812
+      Error: 0
+    - Sample: combined-fakeHE
+      Yield: 0.0025885735061415213
+      Error: 0
+    - Sample: "Other #gamma"
+      Yield: 2.0000000000000002e-05
+      Error: 0
+    - Sample: "Other #gamma (tty)"
+      Yield: 22.670176941645142
+      Error: 0
+    - Sample: Total
+      Yield: 33.477240362248303
+      Error: 0
+    - Data: Data
+      Yield: 46
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma#gamma
+      Yield: 6.5204391004480531
+      Error: 0
+    - Sample: h-fake0
+      Yield: 0.81764242444269353
+      Error: 0
+    - Sample: h-fake1
+      Yield: 1.5865223635375392
+      Error: 0
+    - Sample: h-fake01
+      Yield: 1.526080128307256
+      Error: 0
+    - Sample: e-fake0
+      Yield: 0.58221071726819218
+      Error: 0
+    - Sample: e-fake1
+      Yield: 0.45498517555914386
+      Error: 0
+    - Sample: e-fake01
+      Yield: 0.26974151878291375
+      Error: 0
+    - Sample: combined-fakeEH
+      Yield: 0.094941373204289012
+      Error: 0
+    - Sample: combined-fakeHE
+      Yield: 2.0000000000000002e-05
+      Error: 0
+    - Sample: "Other #gamma"
+      Yield: 2.0000000000000002e-05
+      Error: 0
+    - Sample: "Other #gamma (tty)"
+      Yield: 21.801935366859432
+      Error: 0
+    - Sample: Total
+      Yield: 33.654538168409509
+      Error: 0
+    - Data: Data
+      Yield: 15
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma#gamma
+      Yield: 6.5204391004480584
+      Error: 0
+    - Sample: h-fake0
+      Yield: 0.81764242444269353
+      Error: 0
+    - Sample: h-fake1
+      Yield: 1.5865223635375392
+      Error: 0
+    - Sample: h-fake01
+      Yield: 1.5260801283072551
+      Error: 0
+    - Sample: e-fake0
+      Yield: 0.2934704415161683
+      Error: 0
+    - Sample: e-fake1
+      Yield: 0.4549851755591437
+      Error: 0
+    - Sample: e-fake01
+      Yield: 0.26974151878291364
+      Error: 0
+    - Sample: combined-fakeEH
+      Yield: 0.094941373204289012
+      Error: 0
+    - Sample: combined-fakeHE
+      Yield: 2.0000000000000002e-05
+      Error: 0
+    - Sample: "Other #gamma"
+      Yield: 2.0000000000000002e-05
+      Error: 0
+    - Sample: "Other #gamma (tty)"
+      Yield: 21.801935366859425
+      Error: 0
+    - Sample: Total
+      Yield: 33.365797892657483
+      Error: 0
+    - Data: Data
+      Yield: 15
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma#gamma
+      Yield: 56.887382109139267
+      Error: 0
+    - Sample: h-fake0
+      Yield: 15.703091699906441
+      Error: 0
+    - Sample: h-fake1
+      Yield: 10.652463212724005
+      Error: 0
+    - Sample: h-fake01
+      Yield: 7.9074909281163848
+      Error: 0
+    - Sample: e-fake0
+      Yield: 3.0742111285176423
+      Error: 0
+    - Sample: e-fake1
+      Yield: 5.5601600236265183
+      Error: 0
+    - Sample: e-fake01
+      Yield: 1.3436380843239248
+      Error: 0
+    - Sample: combined-fakeEH
+      Yield: 0.68923164282849747
+      Error: 0
+    - Sample: combined-fakeHE
+      Yield: 0.00728444779268567
+      Error: 0
+    - Sample: "Other #gamma"
+      Yield: 2.4000000000000004e-05
+      Error: 0
+    - Sample: "Other #gamma (tty)"
+      Yield: 206.79707698119887
+      Error: 0
+    - Sample: Total
+      Yield: 308.62205425817433
+      Error: 0
+    - Data: Data
+      Yield: 300
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma#gamma
+      Yield: 19.440701693124023
+      Error: 0
+    - Sample: h-fake0
+      Yield: 5.0437141740140676
+      Error: 0
+    - Sample: h-fake1
+      Yield: 3.3996337316735001
+      Error: 0
+    - Sample: h-fake01
+      Yield: 1.88233462379945
+      Error: 0
+    - Sample: e-fake0
+      Yield: 0.7736401498571992
+      Error: 0
+    - Sample: e-fake1
+      Yield: 1.2394366076577479
+      Error: 0
+    - Sample: e-fake01
+      Yield: 0.36050369936694016
+      Error: 0
+    - Sample: combined-fakeEH
+      Yield: 0.15580966570159291
+      Error: 0
+    - Sample: combined-fakeHE
+      Yield: 0.0066890701282232507
+      Error: 0
+    - Sample: "Other #gamma"
+      Yield: 2.2000000000000003e-05
+      Error: 0
+    - Sample: "Other #gamma (tty)"
+      Yield: 69.869367124925091
+      Error: 0
+    - Sample: Total
+      Yield: 102.17185254024785
+      Error: 0
+    - Data: Data
+      Yield: 99
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma#gamma
+      Yield: 56.887382109139224
+      Error: 0
+    - Sample: h-fake0
+      Yield: 15.703091699906437
+      Error: 0
+    - Sample: h-fake1
+      Yield: 10.652463212724003
+      Error: 0
+    - Sample: h-fake01
+      Yield: 7.907490928116383
+      Error: 0
+    - Sample: e-fake0
+      Yield: 3.2391066889160562
+      Error: 0
+    - Sample: e-fake1
+      Yield: 5.5601600236265183
+      Error: 0
+    - Sample: e-fake01
+      Yield: 1.343638084323924
+      Error: 0
+    - Sample: combined-fakeEH
+      Yield: 0.68923164282849769
+      Error: 0
+    - Sample: combined-fakeHE
+      Yield: 0.007282447792685668
+      Error: 0
+    - Sample: "Other #gamma"
+      Yield: 2.0000000000000002e-05
+      Error: 0
+    - Sample: "Other #gamma (tty)"
+      Yield: 206.79707698119898
+      Error: 0
+    - Sample: Total
+      Yield: 308.78694381857269
+      Error: 0
+    - Data: Data
+      Yield: 300
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma#gamma
+      Yield: 12.236530671333139
+      Error: 0
+    - Sample: h-fake0
+      Yield: 3.0053317354005649
+      Error: 0
+    - Sample: h-fake1
+      Yield: 2.1662750351530904
+      Error: 0
+    - Sample: h-fake01
+      Yield: 1.6679125637542418
+      Error: 0
+    - Sample: e-fake0
+      Yield: 1.3953104422663511
+      Error: 0
+    - Sample: e-fake1
+      Yield: 1.6707056724573892
+      Error: 0
+    - Sample: e-fake01
+      Yield: 0.32082079578036005
+      Error: 0
+    - Sample: combined-fakeEH
+      Yield: 0.14529841208500477
+      Error: 0
+    - Sample: combined-fakeHE
+      Yield: 0.0025895735061415228
+      Error: 0
+    - Sample: "Other #gamma"
+      Yield: 2.2000000000000003e-05
+      Error: 0
+    - Sample: "Other #gamma (tty)"
+      Yield: 44.110738732549592
+      Error: 0
+    - Sample: Total
+      Yield: 66.721535634285885
+      Error: 0
+    - Data: Data
+      Yield: 61

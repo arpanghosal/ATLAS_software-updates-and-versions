@@ -1,0 +1,49 @@
+ |       | #it{t#bar{t}} + jets      | Single Top |
+ | #it{k}(#it{t#bar{t}}) | 0.198325 / -0.198325 | 0 / 0 |
+ | #it{t#bar{t}} cross-section | 0.0992558 / -0.0993264 | 0 / 0 |
+ | Luminosity | 0.0496209 / -0.0496393 | 0.0496209 / -0.0496393 |
+ | Electron trigger eff. | 0.0274372 / -0.0274422 | 0 / 0 |
+ | Electron reconstruction eff. | 0 / 0 | 0 / 0 |
+ | Electron identification eff. | 0.0223214 / -0.0223247 | 0 / 0 |
+ | Electron isolation eff. | 0 / 0 | 0 / 0 |
+ | Muon trigger eff. (stat) | 0.0529174 / -0.0529449 | 0 / 0 |
+ | Muon trigger eff. (syst) | 0.0125841 / -0.0125852 | 0 / 0 |
+ | Muon identification eff. (stat) | 0 / 0 | 0 / 0 |
+ | Muon identification eff. (syst) | 0 / 0 | 0 / 0 |
+ | Muon isolation eff. | 0 / 0 | 0 / 0 |
+ | #it{b}-tag Eigenvar. 1 | -0.123856 / 0.124832 | -0.126681 / 0.127706 |
+ | #it{b}-tag Eigenvar. 2 | 0.0265446 / -0.0264416 | 0.0192896 / -0.0192346 |
+ | #it{b}-tag Eigenvar. 3 | -0.0133611 / 0.0133597 | -0.00992252 / 0.00992175 |
+ | #it{b}-tag Eigenvar. 4 | 0 / 0 | 0 / 0 |
+ | #it{b}-tag Eigenvar. 5 | 0 / 0 | 0 / 0 |
+ | #it{b}-tag Eigenvar. 6 | 0 / 0 | 0 / 0 |
+ | #it{c}-tag Eigenvar. 1 | -0.0723095 / 0.0720631 | -0.0688651 / 0.0686391 |
+ | #it{c}-tag Eigenvar. 2 | 0 / 0 | -0.00522101 / 0.00522082 |
+ | #it{c}-tag Eigenvar. 3 | 0.0173962 / -0.0173993 | 0.0165741 / -0.0165769 |
+ | #it{c}-tag Eigenvar. 4 | 0 / 0 | 0 / 0 |
+ | light-tag Eigenvar. 1 | -0.0386709 / 0.0386538 | -0.0569683 / 0.056935 |
+ | light-tag Eigenvar. 2 | 0 / 0 | 0 / 0 |
+ | light-tag Eigenvar. 3 | 0 / 0 | 0.0101425 / -0.0101431 |
+ | light-tag Eigenvar. 4 | 0 / 0 | 0 / 0 |
+ | light-tag Eigenvar. 5 | 0 / 0 | 0 / 0 |
+ | light-tag Eigenvar. 6 | 0 / 0 | 0 / 0 |
+ | light-tag Eigenvar. 7 | 0 / 0 | 0 / 0 |
+ | light-tag Eigenvar. 8 | 0 / 0 | 0 / 0 |
+ | light-tag Eigenvar. 9 | 0 / 0 | 0 / 0 |
+ | light-tag Eigenvar. 10 | 0 / 0 | 0 / 0 |
+ | light-tag Eigenvar. 11 | 0 / 0 | 0 / 0 |
+ | light-tag Eigenvar. 12 | 0 / 0 | 0 / 0 |
+ | #it{b}-tag Extrapolation | 0 / 0 | 0 / 0 |
+ | #it{b}-tag Extrapolation from c | 0 / 0 | 0 / 0 |
+ | JES NPScenario 1 - NP 1 | 0.0398721 / -0.0380375 | 0.0573137 / -0.0535884 |
+ | JES NPScenario 1 - NP 2 | 0.00611028 / -0.00611015 | 0.0324029 / -0.0324013 |
+ | JES NPScenario 1 - NP 3 | 0.0118527 / -0.0118151 | 0.0150246 / -0.0149644 |
+ | JER | 0 / -2.17001e-16 | 0 / 0 |
+ | Electron energy resolution | 0 / 0 | 0 / 0 |
+ | Electron energy scale | 0 / 0 | 0 / 0 |
+ | Muon momentum resolution (ID) | 0 / 0 | 0 / 0 |
+ | Muon momentum resolution (MS) | 0 / 0 | 0 / 0 |
+ | Muon momentum scale | 0 / 0 | 0 / 0 |
+ | #it{t#bar{t}} ISR/FSR | -0.0308995 / 0.030853 | 0 / 0 |
+ | #it{t#bar{t}} PS and hadronization | 0.0587352 / -0.0585522 | 0 / 0 |
+ | Single top cross-section | 0 / 0 | 0.0496408 / -0.0496582 |

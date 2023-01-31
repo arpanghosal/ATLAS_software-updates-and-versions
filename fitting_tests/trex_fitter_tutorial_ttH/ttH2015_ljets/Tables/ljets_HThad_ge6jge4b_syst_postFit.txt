@@ -1,0 +1,51 @@
+ |       | #it{t#bar{t}}H      | #it{t#bar{t}} + jets      | Single Top |
+ | #it{#mu}(#it{t#bar{t}H}) | -2.6296 / 2.65368 | 0 / 0 | 0 / 0 |
+ | Luminosity | 0.0496209 / -0.0496393 | 0.0496209 / -0.0496393 | 0.0496209 / -0.0496393 |
+ | #it{t#bar{t}H} cross-section | 0.099299 / -0.0993656 | 0 / 0 | 0 / 0 |
+ | #it{b}-tag Eigenvar. 1 | -0.210563 / 0.213805 | -0.16777 / 0.169694 | -0.17488 / 0.176995 |
+ | #it{b}-tag Eigenvar. 2 | 0.0355933 / -0.0354104 | 0.0305828 / -0.0304468 | 0.0164291 / -0.0163891 |
+ | #it{b}-tag Eigenvar. 3 | -0.0208273 / 0.0208238 | -0.0155064 / 0.0155045 | -0.0169671 / 0.0169648 |
+ | #it{b}-tag Eigenvar. 4 | 0.00660679 / -0.00660689 | 0.00624171 / -0.00624176 | 0.00546034 / -0.00546044 |
+ | #it{b}-tag Eigenvar. 5 | -1.86693e-16 / -3.73386e-16 | 0 / 0 | 0 / 0 |
+ | #it{b}-tag Eigenvar. 6 | -0 / -0 | 0 / 0 | 0 / 0 |
+ | #it{c}-tag Eigenvar. 1 | -0.0217037 / 0.0216779 | -0.0818447 / 0.0815387 | -0.0668935 / 0.0666789 |
+ | #it{c}-tag Eigenvar. 2 | -0 / -0 | -0.00977141 / 0.00977068 | 0 / 0 |
+ | #it{c}-tag Eigenvar. 3 | -0 / -0 | 0.0137145 / -0.0137164 | 0.0158503 / -0.0158529 |
+ | #it{c}-tag Eigenvar. 4 | -0 / -0 | 0.0050385 / -0.00503871 | 0 / 0 |
+ | light-tag Eigenvar. 1 | -0.0128197 / 0.0128175 | -0.0705382 / 0.0704913 | -0.121986 / 0.121893 |
+ | light-tag Eigenvar. 2 | -0 / -0 | 0.00671175 / -0.00671208 | 0.0101414 / -0.010142 |
+ | light-tag Eigenvar. 3 | -0 / -0 | 0.00695644 / -0.0069568 | 0.0129397 / -0.0129408 |
+ | light-tag Eigenvar. 4 | -0 / -0 | 0 / 0 | 0.0172085 / -0.0172104 |
+ | light-tag Eigenvar. 5 | -0 / -0 | 0 / 0 | -0.00845703 / 0.00845653 |
+ | light-tag Eigenvar. 6 | -0 / -0 | 0 / 0 | 0 / 0 |
+ | light-tag Eigenvar. 7 | -0 / -0 | 0 / 0 | 0 / 0 |
+ | light-tag Eigenvar. 8 | -0 / -0 | 0 / 0 | 0 / 0 |
+ | light-tag Eigenvar. 9 | -0 / -0 | 0 / 0 | 0 / 0 |
+ | light-tag Eigenvar. 10 | -0 / -0 | 0 / 0 | 0 / 0 |
+ | light-tag Eigenvar. 11 | -0 / -0 | 0 / 0 | 0 / 0 |
+ | light-tag Eigenvar. 12 | -0 / -0 | 0 / 0 | 0 / 0 |
+ | JES NPScenario 1 - NP 1 | 0.0574855 / -0.0537384 | 0.0743234 / -0.0681619 | 0.0629665 / -0.058495 |
+ | JES NPScenario 1 - NP 2 | 0.0147392 / -0.0147387 | 0.0162349 / -0.0162344 | 0.0108218 / -0.0108215 |
+ | JES NPScenario 1 - NP 3 | 0.0375631 / -0.0371959 | 0.0483608 / -0.0477591 | 0.0181165 / -0.0180292 |
+ | #it{k}(#it{t#bar{t}}) | -0 / -0 | 0.198325 / -0.198325 | 0 / 0 |
+ | #it{t#bar{t}} cross-section | -0 / -0 | 0.0992558 / -0.0993264 | 0 / 0 |
+ | Electron trigger eff. | -0 / -0 | 0.0260336 / -0.0260381 | 0 / 0 |
+ | Electron reconstruction eff. | -0 / -0 | 0 / 0 | 0 / 0 |
+ | Electron identification eff. | -0 / -0 | 0.0206063 / -0.0206091 | 0 / 0 |
+ | Electron isolation eff. | -0 / -0 | 0 / 0 | 0 / 0 |
+ | Muon trigger eff. (stat) | -0 / -0 | 0.0492165 / -0.04924 | 0 / 0 |
+ | Muon trigger eff. (syst) | -0 / -0 | 0.0130221 / -0.0130232 | 0 / 0 |
+ | Muon identification eff. (stat) | -0 / -0 | 0 / 0 | 0 / 0 |
+ | Muon identification eff. (syst) | -0 / -0 | 0 / 0 | 0 / 0 |
+ | Muon isolation eff. | -0 / -0 | 0 / 0 | 0 / 0 |
+ | #it{b}-tag Extrapolation | -0 / -0 | 0.0094816 / -0.00948192 | 0 / 0 |
+ | #it{b}-tag Extrapolation from c | -0 / -0 | 0.0094816 / -0.00948192 | 0 / 0 |
+ | JER | -0 / -0 | -0.0121042 / 0.0121332 | 0 / 0 |
+ | Electron energy resolution | -0 / -0 | 0 / 0 | 0 / 0 |
+ | Electron energy scale | -0 / -0 | 0 / 0 | 0 / 0 |
+ | Muon momentum resolution (ID) | -0 / -0 | -0.0052111 / 0.00521096 | 0 / 0 |
+ | Muon momentum resolution (MS) | -0 / -0 | 0 / 0 | 0 / 0 |
+ | Muon momentum scale | -0 / -0 | 0 / 0 | 0 / 0 |
+ | #it{t#bar{t}} ISR/FSR | -0 / -0 | 0.212307 / -0.213908 | 0 / 0 |
+ | #it{t#bar{t}} PS and hadronization | -0 / -0 | 0.0416963 / -0.0415974 | 0 / 0 |
+ | Single top cross-section | -0 / -0 | 0 / 0 | 0.0496408 / -0.0496582 |

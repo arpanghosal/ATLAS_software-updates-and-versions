@@ -1,0 +1,94 @@
+<!--
+This xml file created automatically on: 
+2022-10-16
+-->
+<!DOCTYPE Channel  SYSTEM 'HistFactorySchema.dtd'>  
+
+  <Channel Name="ljets_HThad_ge6jge4b" InputFile="" >
+
+    <Data HistoName="ljets_HThad_ge6jge4b_Data_regBin" InputFile="ttH2015_ljets/Histograms/ttH2015_ljets_ljets_HThad_ge6jge4b_histos.root" HistoPath=""  /> 
+
+    <StatErrorConfig RelErrorThreshold="0.001" ConstraintType="Poisson" /> 
+
+    <Sample Name="ttH"  HistoPath=""  HistoName="ljets_HThad_ge6jge4b_ttH_regBin"  InputFile="ttH2015_ljets/Histograms/ttH2015_ljets_ljets_HThad_ge6jge4b_histos.root"  NormalizeByTheory="True" >
+      <OverallSys Name="Lumi"  High="1.05"  Low="0.95"   /> 
+      <OverallSys Name="ttHXsec"  High="1.1"  Low="0.9"   /> 
+      <OverallSys Name="BTag_B_NP1"  High="0.790622"  Low="1.20938"   /> 
+      <OverallSys Name="BTag_B_NP2"  High="1.03738"  Low="0.962617"   /> 
+      <OverallSys Name="BTag_B_NP3"  High="0.979003"  Low="1.021"   /> 
+      <OverallSys Name="BTag_B_NP4"  High="1.00667"  Low="0.993334"   /> 
+      <OverallSys Name="BTag_C_NP1"  High="0.974811"  Low="1.02519"   /> 
+      <OverallSys Name="BTag_Light_NP1"  High="0.98677"  Low="1.01323"   /> 
+      <OverallSys Name="JES_Scenario1_NP1"  High="1.10107"  Low="0.898927"   /> 
+      <OverallSys Name="JES_Scenario1_NP2"  High="1.01489"  Low="0.985106"   /> 
+      <OverallSys Name="JES_Scenario1_NP3"  High="1.04096"  Low="0.959043"   /> 
+      <NormFactor Name="SigXsecOverSM"  Val="1"  High="100"  Low="-100"  Const="False"   /> 
+      <NormFactor Name="muLumi"  Val="1"  High="100"  Low="0"  Const="False"   /> 
+      <HistoSys Name="BTag_B_NP1"  HistoFileLow="ttH2015_ljets/Histograms/ttH2015_ljets_ljets_HThad_ge6jge4b_histos.root"  HistoNameLow="ljets_HThad_ge6jge4b_ttH_BTag_B_NP1_Shape_Down_regBin"  HistoPathLow=""  HistoFileHigh="ttH2015_ljets/Histograms/ttH2015_ljets_ljets_HThad_ge6jge4b_histos.root"  HistoNameHigh="ljets_HThad_ge6jge4b_ttH_BTag_B_NP1_Shape_Up_regBin"  HistoPathHigh=""   /> 
+      <HistoSys Name="BTag_B_NP2"  HistoFileLow="ttH2015_ljets/Histograms/ttH2015_ljets_ljets_HThad_ge6jge4b_histos.root"  HistoNameLow="ljets_HThad_ge6jge4b_ttH_BTag_B_NP2_Shape_Down_regBin"  HistoPathLow=""  HistoFileHigh="ttH2015_ljets/Histograms/ttH2015_ljets_ljets_HThad_ge6jge4b_histos.root"  HistoNameHigh="ljets_HThad_ge6jge4b_ttH_BTag_B_NP2_Shape_Up_regBin"  HistoPathHigh=""   /> 
+      <HistoSys Name="BTag_B_NP4"  HistoFileLow="ttH2015_ljets/Histograms/ttH2015_ljets_ljets_HThad_ge6jge4b_histos.root"  HistoNameLow="ljets_HThad_ge6jge4b_ttH_BTag_B_NP4_Shape_Down_regBin"  HistoPathLow=""  HistoFileHigh="ttH2015_ljets/Histograms/ttH2015_ljets_ljets_HThad_ge6jge4b_histos.root"  HistoNameHigh="ljets_HThad_ge6jge4b_ttH_BTag_B_NP4_Shape_Up_regBin"  HistoPathHigh=""   /> 
+      <HistoSys Name="BTag_B_NP5"  HistoFileLow="ttH2015_ljets/Histograms/ttH2015_ljets_ljets_HThad_ge6jge4b_histos.root"  HistoNameLow="ljets_HThad_ge6jge4b_ttH_BTag_B_NP5_Shape_Down_regBin"  HistoPathLow=""  HistoFileHigh="ttH2015_ljets/Histograms/ttH2015_ljets_ljets_HThad_ge6jge4b_histos.root"  HistoNameHigh="ljets_HThad_ge6jge4b_ttH_BTag_B_NP5_Shape_Up_regBin"  HistoPathHigh=""   /> 
+      <HistoSys Name="BTag_C_NP1"  HistoFileLow="ttH2015_ljets/Histograms/ttH2015_ljets_ljets_HThad_ge6jge4b_histos.root"  HistoNameLow="ljets_HThad_ge6jge4b_ttH_BTag_C_NP1_Shape_Down_regBin"  HistoPathLow=""  HistoFileHigh="ttH2015_ljets/Histograms/ttH2015_ljets_ljets_HThad_ge6jge4b_histos.root"  HistoNameHigh="ljets_HThad_ge6jge4b_ttH_BTag_C_NP1_Shape_Up_regBin"  HistoPathHigh=""   /> 
+      <HistoSys Name="JES_Scenario1_NP1"  HistoFileLow="ttH2015_ljets/Histograms/ttH2015_ljets_ljets_HThad_ge6jge4b_histos.root"  HistoNameLow="ljets_HThad_ge6jge4b_ttH_JES_Scenario1_NP1_Shape_Down_regBin"  HistoPathLow=""  HistoFileHigh="ttH2015_ljets/Histograms/ttH2015_ljets_ljets_HThad_ge6jge4b_histos.root"  HistoNameHigh="ljets_HThad_ge6jge4b_ttH_JES_Scenario1_NP1_Shape_Up_regBin"  HistoPathHigh=""   /> 
+      <HistoSys Name="JES_Scenario1_NP2"  HistoFileLow="ttH2015_ljets/Histograms/ttH2015_ljets_ljets_HThad_ge6jge4b_histos.root"  HistoNameLow="ljets_HThad_ge6jge4b_ttH_JES_Scenario1_NP2_Shape_Down_regBin"  HistoPathLow=""  HistoFileHigh="ttH2015_ljets/Histograms/ttH2015_ljets_ljets_HThad_ge6jge4b_histos.root"  HistoNameHigh="ljets_HThad_ge6jge4b_ttH_JES_Scenario1_NP2_Shape_Up_regBin"  HistoPathHigh=""   /> 
+      <HistoSys Name="JES_Scenario1_NP3"  HistoFileLow="ttH2015_ljets/Histograms/ttH2015_ljets_ljets_HThad_ge6jge4b_histos.root"  HistoNameLow="ljets_HThad_ge6jge4b_ttH_JES_Scenario1_NP3_Shape_Down_regBin"  HistoPathLow=""  HistoFileHigh="ttH2015_ljets/Histograms/ttH2015_ljets_ljets_HThad_ge6jge4b_histos.root"  HistoNameHigh="ljets_HThad_ge6jge4b_ttH_JES_Scenario1_NP3_Shape_Up_regBin"  HistoPathHigh=""   /> 
+    </Sample>
+
+
+    <Sample Name="ttbar"  HistoPath=""  HistoName="ljets_HThad_ge6jge4b_ttbar_regBin"  InputFile="ttH2015_ljets/Histograms/ttH2015_ljets_ljets_HThad_ge6jge4b_histos.root"  NormalizeByTheory="True" >
+      <StatError Activate="True"  InputFile=""  HistoName=""  HistoPath=""  /> 
+      <OverallSys Name="ttXsec"  High="1.1"  Low="0.9"   /> 
+      <OverallSys Name="Lumi"  High="1.05"  Low="0.95"   /> 
+      <OverallSys Name="LepSF_EL_Trigger"  High="1.02621"  Low="0.97379"   /> 
+      <OverallSys Name="LepSF_EL_ID"  High="1.02075"  Low="0.979254"   /> 
+      <OverallSys Name="LepSF_MU_Trigger_STAT"  High="1.04991"  Low="0.950094"   /> 
+      <OverallSys Name="LepSF_MU_Trigger_SYST"  High="1.01311"  Low="0.98689"   /> 
+      <OverallSys Name="BTag_B_NP1"  High="0.83282"  Low="1.16718"   /> 
+      <OverallSys Name="BTag_B_NP2"  High="1.0321"  Low="0.967896"   /> 
+      <OverallSys Name="BTag_B_NP3"  High="0.984367"  Low="1.01563"   /> 
+      <OverallSys Name="BTag_B_NP4"  High="1.0063"  Low="0.993702"   /> 
+      <OverallSys Name="BTag_C_NP1"  High="0.905922"  Low="1.09408"   /> 
+      <OverallSys Name="BTag_C_NP2"  High="0.990156"  Low="1.00984"   /> 
+      <OverallSys Name="BTag_C_NP3"  High="1.01389"  Low="0.986114"   /> 
+      <OverallSys Name="BTag_C_NP4"  High="1.00507"  Low="0.994925"   /> 
+      <OverallSys Name="BTag_Light_NP1"  High="0.927437"  Low="1.07256"   /> 
+      <OverallSys Name="BTag_Light_NP2"  High="1.00676"  Low="0.993243"   /> 
+      <OverallSys Name="BTag_Light_NP3"  High="1.007"  Low="0.992997"   /> 
+      <OverallSys Name="BTag_Extrapolation"  High="1.00956"  Low="0.99044"   /> 
+      <OverallSys Name="BTag_ExtrapolationFromCharm"  High="1.00956"  Low="0.99044"   /> 
+      <OverallSys Name="JES_Scenario1_NP1"  High="1.13145"  Low="0.86855"   /> 
+      <OverallSys Name="JES_Scenario1_NP2"  High="1.01641"  Low="0.983593"   /> 
+      <OverallSys Name="JES_Scenario1_NP3"  High="1.0528"  Low="0.9472"   /> 
+      <OverallSys Name="JER"  High="0.985713"  Low="1.01429"   /> 
+      <OverallSys Name="Muons_ID"  High="0.994754"  Low="1.00525"   /> 
+      <OverallSys Name="tt_Rad_HiLow"  High="1.22409"  Low="0.775907"   /> 
+      <OverallSys Name="tt_Shower"  High="1.04916"  Low="0.950844"   /> 
+      <NormFactor Name="mu_tt"  Val="1"  High="2"  Low="0"  Const="False"   /> 
+      <NormFactor Name="muLumi"  Val="1"  High="100"  Low="0"  Const="False"   /> 
+    </Sample>
+
+
+    <Sample Name="singleTop"  HistoPath=""  HistoName="ljets_HThad_ge6jge4b_singleTop_regBin"  InputFile="ttH2015_ljets/Histograms/ttH2015_ljets_ljets_HThad_ge6jge4b_histos.root"  NormalizeByTheory="True" >
+      <StatError Activate="True"  InputFile=""  HistoName=""  HistoPath=""  /> 
+      <OverallSys Name="stXsec"  High="1.05"  Low="0.95"   /> 
+      <OverallSys Name="Lumi"  High="1.05"  Low="0.95"   /> 
+      <OverallSys Name="BTag_B_NP1"  High="0.825797"  Low="1.1742"   /> 
+      <OverallSys Name="BTag_B_NP2"  High="1.01722"  Low="0.982779"   /> 
+      <OverallSys Name="BTag_B_NP3"  High="0.982895"  Low="1.01711"   /> 
+      <OverallSys Name="BTag_B_NP4"  High="1.00551"  Low="0.994491"   /> 
+      <OverallSys Name="BTag_C_NP1"  High="0.922925"  Low="1.07707"   /> 
+      <OverallSys Name="BTag_C_NP3"  High="1.01605"  Low="0.983952"   /> 
+      <OverallSys Name="BTag_Light_NP1"  High="0.874855"  Low="1.12514"   /> 
+      <OverallSys Name="BTag_Light_NP2"  High="1.01021"  Low="0.98979"   /> 
+      <OverallSys Name="BTag_Light_NP3"  High="1.01303"  Low="0.986973"   /> 
+      <OverallSys Name="BTag_Light_NP4"  High="1.01732"  Low="0.982675"   /> 
+      <OverallSys Name="BTag_Light_NP5"  High="0.991487"  Low="1.00851"   /> 
+      <OverallSys Name="JES_Scenario1_NP1"  High="1.11092"  Low="0.889077"   /> 
+      <OverallSys Name="JES_Scenario1_NP2"  High="1.01093"  Low="0.989066"   /> 
+      <OverallSys Name="JES_Scenario1_NP3"  High="1.01971"  Low="0.980294"   /> 
+      <NormFactor Name="muLumi"  Val="1"  High="100"  Low="0"  Const="False"   /> 
+    </Sample>
+
+
+
+  </Channel>  

@@ -1,0 +1,714 @@
+.
+├── folders.txt
+├── run_fit.sh
+├── tree1.txt
+├── ttH2015_ljets
+│   └── Histograms
+│       ├── ttH2015_ljets_ljets_HThad_4j2b_histos.root
+│       ├── ttH2015_ljets_ljets_HThad_5j3b_histos.root
+│       ├── ttH2015_ljets_ljets_HThad_ge6jge4b_histos.root
+│       └── ttH2015_ljets_ljets_Mjj_HiggsMass_5j3b_histos.root
+└── ttH2015_ljets.config
+
+2 directories, 8 files
+------------------------
+.
+├── folders.txt
+├── run_fit.sh
+├── tree1.txt
+├── ttH2015_ljets
+│   ├── HEPData
+│   ├── Histograms
+│   │   ├── ljets_HThad_4j2b_preFit.root
+│   │   ├── ljets_HThad_5j3b_preFit.root
+│   │   ├── ljets_HThad_ge6jge4b_preFit.root
+│   │   ├── ljets_Mjj_HiggsMass_5j3b_preFit.root
+│   │   ├── ttH2015_ljets_ljets_HThad_4j2b_histos.root
+│   │   ├── ttH2015_ljets_ljets_HThad_5j3b_histos.root
+│   │   ├── ttH2015_ljets_ljets_HThad_ge6jge4b_histos.root
+│   │   └── ttH2015_ljets_ljets_Mjj_HiggsMass_5j3b_histos.root
+│   ├── NormalisationPlot.png
+│   ├── PieChart.png
+│   ├── Plots
+│   │   ├── ljets_HThad_4j2b.png
+│   │   ├── ljets_HThad_4j2b_prefit.yaml
+│   │   ├── ljets_HThad_5j3b.png
+│   │   ├── ljets_HThad_5j3b_prefit.yaml
+│   │   ├── ljets_HThad_ge6jge4b.png
+│   │   ├── ljets_HThad_ge6jge4b_prefit.yaml
+│   │   ├── ljets_Mjj_HiggsMass_5j3b.png
+│   │   ├── ljets_Mjj_HiggsMass_5j3b_prefit.yaml
+│   │   ├── Summary.png
+│   │   └── Summary_VR.png
+│   ├── Pruning.png
+│   ├── Pruning.root
+│   ├── PruningText.txt
+│   ├── SignalRegions.png
+│   └── Tables
+│       ├── ljets_HThad_4j2b_syst_category.tex
+│       ├── ljets_HThad_4j2b_syst_category.txt
+│       ├── ljets_HThad_4j2b_syst.tex
+│       ├── ljets_HThad_4j2b_syst.txt
+│       ├── ljets_HThad_5j3b_syst_category.tex
+│       ├── ljets_HThad_5j3b_syst_category.txt
+│       ├── ljets_HThad_5j3b_syst.tex
+│       ├── ljets_HThad_5j3b_syst.txt
+│       ├── ljets_HThad_ge6jge4b_syst_category.tex
+│       ├── ljets_HThad_ge6jge4b_syst_category.txt
+│       ├── ljets_HThad_ge6jge4b_syst.tex
+│       ├── ljets_HThad_ge6jge4b_syst.txt
+│       ├── ljets_Mjj_HiggsMass_5j3b_syst_category.tex
+│       ├── ljets_Mjj_HiggsMass_5j3b_syst_category.txt
+│       ├── ljets_Mjj_HiggsMass_5j3b_syst.tex
+│       ├── ljets_Mjj_HiggsMass_5j3b_syst.txt
+│       ├── Table_prefit.yaml
+│       ├── Yields.tex
+│       └── Yields.txt
+└── ttH2015_ljets.config
+
+5 directories, 47 files
+------------------------
+.
+├── folders.txt
+├── run_fit.sh
+├── tree1.txt
+├── ttH2015_ljets
+│   ├── HEPData
+│   ├── Histograms
+│   │   ├── ljets_HThad_4j2b_preFit.root
+│   │   ├── ljets_HThad_5j3b_preFit.root
+│   │   ├── ljets_HThad_ge6jge4b_preFit.root
+│   │   ├── ljets_Mjj_HiggsMass_5j3b_preFit.root
+│   │   ├── ttH2015_ljets_ljets_HThad_4j2b_histos.root
+│   │   ├── ttH2015_ljets_ljets_HThad_5j3b_histos.root
+│   │   ├── ttH2015_ljets_ljets_HThad_ge6jge4b_histos.root
+│   │   └── ttH2015_ljets_ljets_Mjj_HiggsMass_5j3b_histos.root
+│   ├── NormalisationPlot.png
+│   ├── PieChart.png
+│   ├── Plots
+│   │   ├── ljets_HThad_4j2b.png
+│   │   ├── ljets_HThad_4j2b_prefit.yaml
+│   │   ├── ljets_HThad_5j3b.png
+│   │   ├── ljets_HThad_5j3b_prefit.yaml
+│   │   ├── ljets_HThad_ge6jge4b.png
+│   │   ├── ljets_HThad_ge6jge4b_prefit.yaml
+│   │   ├── ljets_Mjj_HiggsMass_5j3b.png
+│   │   ├── ljets_Mjj_HiggsMass_5j3b_prefit.yaml
+│   │   ├── Summary.png
+│   │   └── Summary_VR.png
+│   ├── Pruning.png
+│   ├── Pruning.root
+│   ├── PruningText.txt
+│   ├── RooStats
+│   │   ├── ttH2015_ljets_combined_ttH2015_ljets_model.root
+│   │   ├── ttH2015_ljets_ljets_HThad_4j2b_ttH2015_ljets_model.root
+│   │   ├── ttH2015_ljets_ljets_HThad_4j2b.xml
+│   │   ├── ttH2015_ljets_ljets_HThad_5j3b_ttH2015_ljets_model.root
+│   │   ├── ttH2015_ljets_ljets_HThad_5j3b.xml
+│   │   ├── ttH2015_ljets_ljets_HThad_ge6jge4b_ttH2015_ljets_model.root
+│   │   ├── ttH2015_ljets_ljets_HThad_ge6jge4b.xml
+│   │   ├── ttH2015_ljets_results.table
+│   │   ├── ttH2015_ljets_ttH2015_ljets.root
+│   │   └── ttH2015_ljets.xml
+│   ├── SignalRegions.png
+│   └── Tables
+│       ├── ljets_HThad_4j2b_syst_category.tex
+│       ├── ljets_HThad_4j2b_syst_category.txt
+│       ├── ljets_HThad_4j2b_syst.tex
+│       ├── ljets_HThad_4j2b_syst.txt
+│       ├── ljets_HThad_5j3b_syst_category.tex
+│       ├── ljets_HThad_5j3b_syst_category.txt
+│       ├── ljets_HThad_5j3b_syst.tex
+│       ├── ljets_HThad_5j3b_syst.txt
+│       ├── ljets_HThad_ge6jge4b_syst_category.tex
+│       ├── ljets_HThad_ge6jge4b_syst_category.txt
+│       ├── ljets_HThad_ge6jge4b_syst.tex
+│       ├── ljets_HThad_ge6jge4b_syst.txt
+│       ├── ljets_Mjj_HiggsMass_5j3b_syst_category.tex
+│       ├── ljets_Mjj_HiggsMass_5j3b_syst_category.txt
+│       ├── ljets_Mjj_HiggsMass_5j3b_syst.tex
+│       ├── ljets_Mjj_HiggsMass_5j3b_syst.txt
+│       ├── Table_prefit.yaml
+│       ├── Yields.tex
+│       └── Yields.txt
+└── ttH2015_ljets.config
+
+6 directories, 57 files
+------------------------
+.
+├── folders.txt
+├── run_fit.sh
+├── tree1.txt
+├── ttH2015_ljets
+│   ├── CorrelationMatrix.yaml
+│   ├── CorrMatrix.png
+│   ├── Fits
+│   │   ├── ttH2015_ljets.root
+│   │   └── ttH2015_ljets.txt
+│   ├── Gammas.png
+│   ├── HEPData
+│   ├── Histograms
+│   │   ├── ljets_HThad_4j2b_preFit.root
+│   │   ├── ljets_HThad_5j3b_preFit.root
+│   │   ├── ljets_HThad_ge6jge4b_preFit.root
+│   │   ├── ljets_Mjj_HiggsMass_5j3b_preFit.root
+│   │   ├── ttH2015_ljets_ljets_HThad_4j2b_histos.root
+│   │   ├── ttH2015_ljets_ljets_HThad_5j3b_histos.root
+│   │   ├── ttH2015_ljets_ljets_HThad_ge6jge4b_histos.root
+│   │   └── ttH2015_ljets_ljets_Mjj_HiggsMass_5j3b_histos.root
+│   ├── NormalisationPlot.png
+│   ├── NormFactors.png
+│   ├── NuisPar_Instrumental.png
+│   ├── NuisPar.png
+│   ├── NuisPar_Theory.png
+│   ├── PieChart.png
+│   ├── Plots
+│   │   ├── ljets_HThad_4j2b.png
+│   │   ├── ljets_HThad_4j2b_prefit.yaml
+│   │   ├── ljets_HThad_5j3b.png
+│   │   ├── ljets_HThad_5j3b_prefit.yaml
+│   │   ├── ljets_HThad_ge6jge4b.png
+│   │   ├── ljets_HThad_ge6jge4b_prefit.yaml
+│   │   ├── ljets_Mjj_HiggsMass_5j3b.png
+│   │   ├── ljets_Mjj_HiggsMass_5j3b_prefit.yaml
+│   │   ├── Summary.png
+│   │   └── Summary_VR.png
+│   ├── Pruning.png
+│   ├── Pruning.root
+│   ├── PruningText.txt
+│   ├── RooStats
+│   │   ├── ttH2015_ljets_combined_ttH2015_ljets_model.root
+│   │   ├── ttH2015_ljets_ljets_HThad_4j2b_ttH2015_ljets_model.root
+│   │   ├── ttH2015_ljets_ljets_HThad_4j2b.xml
+│   │   ├── ttH2015_ljets_ljets_HThad_5j3b_ttH2015_ljets_model.root
+│   │   ├── ttH2015_ljets_ljets_HThad_5j3b.xml
+│   │   ├── ttH2015_ljets_ljets_HThad_ge6jge4b_ttH2015_ljets_model.root
+│   │   ├── ttH2015_ljets_ljets_HThad_ge6jge4b.xml
+│   │   ├── ttH2015_ljets_results.table
+│   │   ├── ttH2015_ljets_ttH2015_ljets.root
+│   │   └── ttH2015_ljets.xml
+│   ├── SignalRegions.png
+│   └── Tables
+│       ├── ljets_HThad_4j2b_syst_category.tex
+│       ├── ljets_HThad_4j2b_syst_category.txt
+│       ├── ljets_HThad_4j2b_syst.tex
+│       ├── ljets_HThad_4j2b_syst.txt
+│       ├── ljets_HThad_5j3b_syst_category.tex
+│       ├── ljets_HThad_5j3b_syst_category.txt
+│       ├── ljets_HThad_5j3b_syst.tex
+│       ├── ljets_HThad_5j3b_syst.txt
+│       ├── ljets_HThad_ge6jge4b_syst_category.tex
+│       ├── ljets_HThad_ge6jge4b_syst_category.txt
+│       ├── ljets_HThad_ge6jge4b_syst.tex
+│       ├── ljets_HThad_ge6jge4b_syst.txt
+│       ├── ljets_Mjj_HiggsMass_5j3b_syst_category.tex
+│       ├── ljets_Mjj_HiggsMass_5j3b_syst_category.txt
+│       ├── ljets_Mjj_HiggsMass_5j3b_syst.tex
+│       ├── ljets_Mjj_HiggsMass_5j3b_syst.txt
+│       ├── Table_prefit.yaml
+│       ├── Yields.tex
+│       └── Yields.txt
+└── ttH2015_ljets.config
+
+7 directories, 66 files
+------------------------
+
+AFTER MAKING SysControlPlots as TRUE and re-run with 'n' 
+
+ttH2015_ljets/
+├── CorrelationMatrix.yaml
+├── CorrMatrix.png
+├── Fits
+│   ├── ttH2015_ljets.root
+│   └── ttH2015_ljets.txt
+├── Gammas.png
+├── HEPData
+├── Histograms
+│   ├── ljets_HThad_4j2b_preFit.root
+│   ├── ljets_HThad_5j3b_preFit.root
+│   ├── ljets_HThad_ge6jge4b_preFit.root
+│   ├── ljets_Mjj_HiggsMass_5j3b_preFit.root
+│   ├── ttH2015_ljets_ljets_HThad_4j2b_histos.root
+│   ├── ttH2015_ljets_ljets_HThad_5j3b_histos.root
+│   ├── ttH2015_ljets_ljets_HThad_ge6jge4b_histos.root
+│   └── ttH2015_ljets_ljets_Mjj_HiggsMass_5j3b_histos.root
+├── NormalisationPlot.png
+├── NormFactors.png
+├── NuisPar_Instrumental.png
+├── NuisPar.png
+├── NuisPar_Theory.png
+├── PieChart.png
+├── Plots
+│   ├── ljets_HThad_4j2b.png
+│   ├── ljets_HThad_4j2b_prefit.yaml
+│   ├── ljets_HThad_5j3b.png
+│   ├── ljets_HThad_5j3b_prefit.yaml
+│   ├── ljets_HThad_ge6jge4b.png
+│   ├── ljets_HThad_ge6jge4b_prefit.yaml
+│   ├── ljets_Mjj_HiggsMass_5j3b.png
+│   ├── ljets_Mjj_HiggsMass_5j3b_prefit.yaml
+│   ├── Summary.png
+│   └── Summary_VR.png
+├── Pruning.png
+├── Pruning.root
+├── PruningText.txt
+├── RooStats
+│   ├── ttH2015_ljets_combined_ttH2015_ljets_model.root
+│   ├── ttH2015_ljets_ljets_HThad_4j2b_ttH2015_ljets_model.root
+│   ├── ttH2015_ljets_ljets_HThad_4j2b.xml
+│   ├── ttH2015_ljets_ljets_HThad_5j3b_ttH2015_ljets_model.root
+│   ├── ttH2015_ljets_ljets_HThad_5j3b.xml
+│   ├── ttH2015_ljets_ljets_HThad_ge6jge4b_ttH2015_ljets_model.root
+│   ├── ttH2015_ljets_ljets_HThad_ge6jge4b.xml
+│   ├── ttH2015_ljets_results.table
+│   ├── ttH2015_ljets_ttH2015_ljets.root
+│   └── ttH2015_ljets.xml
+├── SignalRegions.png
+├── Systematics
+│   ├── BTag_B_NP1
+│   │   ├── ljets_HThad_4j2b_singleTop_BTag_B_NP1.png
+│   │   ├── ljets_HThad_4j2b_ttbar_BTag_B_NP1.png
+│   │   ├── ljets_HThad_4j2b_wzjets_BTag_B_NP1.png
+│   │   ├── ljets_HThad_5j3b_singleTop_BTag_B_NP1.png
+│   │   ├── ljets_HThad_5j3b_ttbar_BTag_B_NP1.png
+│   │   ├── ljets_HThad_5j3b_ttH_BTag_B_NP1.png
+│   │   ├── ljets_HThad_ge6jge4b_singleTop_BTag_B_NP1.png
+│   │   ├── ljets_HThad_ge6jge4b_ttbar_BTag_B_NP1.png
+│   │   ├── ljets_HThad_ge6jge4b_ttH_BTag_B_NP1.png
+│   │   ├── ljets_Mjj_HiggsMass_5j3b_singleTop_BTag_B_NP1.png
+│   │   └── ljets_Mjj_HiggsMass_5j3b_ttbar_BTag_B_NP1.png
+│   ├── BTag_B_NP2
+│   │   ├── ljets_HThad_4j2b_singleTop_BTag_B_NP2.png
+│   │   ├── ljets_HThad_4j2b_ttbar_BTag_B_NP2.png
+│   │   ├── ljets_HThad_4j2b_wzjets_BTag_B_NP2.png
+│   │   ├── ljets_HThad_5j3b_singleTop_BTag_B_NP2.png
+│   │   ├── ljets_HThad_5j3b_ttbar_BTag_B_NP2.png
+│   │   ├── ljets_HThad_5j3b_ttH_BTag_B_NP2.png
+│   │   ├── ljets_HThad_ge6jge4b_singleTop_BTag_B_NP2.png
+│   │   ├── ljets_HThad_ge6jge4b_ttbar_BTag_B_NP2.png
+│   │   ├── ljets_HThad_ge6jge4b_ttH_BTag_B_NP2.png
+│   │   ├── ljets_Mjj_HiggsMass_5j3b_singleTop_BTag_B_NP2.png
+│   │   └── ljets_Mjj_HiggsMass_5j3b_ttbar_BTag_B_NP2.png
+│   ├── BTag_B_NP3
+│   │   ├── ljets_HThad_4j2b_singleTop_BTag_B_NP3.png
+│   │   ├── ljets_HThad_4j2b_ttbar_BTag_B_NP3.png
+│   │   ├── ljets_HThad_4j2b_wzjets_BTag_B_NP3.png
+│   │   ├── ljets_HThad_5j3b_singleTop_BTag_B_NP3.png
+│   │   ├── ljets_HThad_5j3b_ttbar_BTag_B_NP3.png
+│   │   ├── ljets_HThad_5j3b_ttH_BTag_B_NP3.png
+│   │   ├── ljets_HThad_ge6jge4b_singleTop_BTag_B_NP3.png
+│   │   ├── ljets_HThad_ge6jge4b_ttbar_BTag_B_NP3.png
+│   │   ├── ljets_HThad_ge6jge4b_ttH_BTag_B_NP3.png
+│   │   ├── ljets_Mjj_HiggsMass_5j3b_singleTop_BTag_B_NP3.png
+│   │   └── ljets_Mjj_HiggsMass_5j3b_ttbar_BTag_B_NP3.png
+│   ├── BTag_B_NP4
+│   │   ├── ljets_HThad_4j2b_singleTop_BTag_B_NP4.png
+│   │   ├── ljets_HThad_4j2b_ttbar_BTag_B_NP4.png
+│   │   ├── ljets_HThad_4j2b_wzjets_BTag_B_NP4.png
+│   │   ├── ljets_HThad_5j3b_singleTop_BTag_B_NP4.png
+│   │   ├── ljets_HThad_5j3b_ttbar_BTag_B_NP4.png
+│   │   ├── ljets_HThad_5j3b_ttH_BTag_B_NP4.png
+│   │   ├── ljets_HThad_ge6jge4b_singleTop_BTag_B_NP4.png
+│   │   ├── ljets_HThad_ge6jge4b_ttbar_BTag_B_NP4.png
+│   │   ├── ljets_HThad_ge6jge4b_ttH_BTag_B_NP4.png
+│   │   ├── ljets_Mjj_HiggsMass_5j3b_singleTop_BTag_B_NP4.png
+│   │   └── ljets_Mjj_HiggsMass_5j3b_ttbar_BTag_B_NP4.png
+│   ├── BTag_B_NP5
+│   │   ├── ljets_HThad_4j2b_singleTop_BTag_B_NP5.png
+│   │   ├── ljets_HThad_4j2b_ttbar_BTag_B_NP5.png
+│   │   ├── ljets_HThad_4j2b_wzjets_BTag_B_NP5.png
+│   │   ├── ljets_HThad_5j3b_singleTop_BTag_B_NP5.png
+│   │   ├── ljets_HThad_5j3b_ttbar_BTag_B_NP5.png
+│   │   ├── ljets_HThad_5j3b_ttH_BTag_B_NP5.png
+│   │   ├── ljets_HThad_ge6jge4b_singleTop_BTag_B_NP5.png
+│   │   ├── ljets_HThad_ge6jge4b_ttbar_BTag_B_NP5.png
+│   │   ├── ljets_HThad_ge6jge4b_ttH_BTag_B_NP5.png
+│   │   ├── ljets_Mjj_HiggsMass_5j3b_singleTop_BTag_B_NP5.png
+│   │   └── ljets_Mjj_HiggsMass_5j3b_ttbar_BTag_B_NP5.png
+│   ├── BTag_B_NP6
+│   │   ├── ljets_HThad_4j2b_singleTop_BTag_B_NP6.png
+│   │   ├── ljets_HThad_4j2b_ttbar_BTag_B_NP6.png
+│   │   ├── ljets_HThad_4j2b_wzjets_BTag_B_NP6.png
+│   │   ├── ljets_HThad_5j3b_singleTop_BTag_B_NP6.png
+│   │   ├── ljets_HThad_5j3b_ttbar_BTag_B_NP6.png
+│   │   ├── ljets_HThad_5j3b_ttH_BTag_B_NP6.png
+│   │   ├── ljets_HThad_ge6jge4b_singleTop_BTag_B_NP6.png
+│   │   ├── ljets_HThad_ge6jge4b_ttbar_BTag_B_NP6.png
+│   │   ├── ljets_HThad_ge6jge4b_ttH_BTag_B_NP6.png
+│   │   ├── ljets_Mjj_HiggsMass_5j3b_singleTop_BTag_B_NP6.png
+│   │   └── ljets_Mjj_HiggsMass_5j3b_ttbar_BTag_B_NP6.png
+│   ├── BTag_C_NP1
+│   │   ├── ljets_HThad_4j2b_singleTop_BTag_C_NP1.png
+│   │   ├── ljets_HThad_4j2b_ttbar_BTag_C_NP1.png
+│   │   ├── ljets_HThad_4j2b_wzjets_BTag_C_NP1.png
+│   │   ├── ljets_HThad_5j3b_singleTop_BTag_C_NP1.png
+│   │   ├── ljets_HThad_5j3b_ttbar_BTag_C_NP1.png
+│   │   ├── ljets_HThad_5j3b_ttH_BTag_C_NP1.png
+│   │   ├── ljets_HThad_ge6jge4b_singleTop_BTag_C_NP1.png
+│   │   ├── ljets_HThad_ge6jge4b_ttbar_BTag_C_NP1.png
+│   │   ├── ljets_HThad_ge6jge4b_ttH_BTag_C_NP1.png
+│   │   ├── ljets_Mjj_HiggsMass_5j3b_singleTop_BTag_C_NP1.png
+│   │   └── ljets_Mjj_HiggsMass_5j3b_ttbar_BTag_C_NP1.png
+│   ├── BTag_C_NP2
+│   │   ├── ljets_HThad_4j2b_singleTop_BTag_C_NP2.png
+│   │   ├── ljets_HThad_4j2b_ttbar_BTag_C_NP2.png
+│   │   ├── ljets_HThad_4j2b_wzjets_BTag_C_NP2.png
+│   │   ├── ljets_HThad_5j3b_singleTop_BTag_C_NP2.png
+│   │   ├── ljets_HThad_5j3b_ttbar_BTag_C_NP2.png
+│   │   ├── ljets_HThad_5j3b_ttH_BTag_C_NP2.png
+│   │   ├── ljets_HThad_ge6jge4b_singleTop_BTag_C_NP2.png
+│   │   ├── ljets_HThad_ge6jge4b_ttbar_BTag_C_NP2.png
+│   │   ├── ljets_HThad_ge6jge4b_ttH_BTag_C_NP2.png
+│   │   ├── ljets_Mjj_HiggsMass_5j3b_singleTop_BTag_C_NP2.png
+│   │   └── ljets_Mjj_HiggsMass_5j3b_ttbar_BTag_C_NP2.png
+│   ├── BTag_C_NP3
+│   │   ├── ljets_HThad_4j2b_singleTop_BTag_C_NP3.png
+│   │   ├── ljets_HThad_4j2b_ttbar_BTag_C_NP3.png
+│   │   ├── ljets_HThad_4j2b_wzjets_BTag_C_NP3.png
+│   │   ├── ljets_HThad_5j3b_singleTop_BTag_C_NP3.png
+│   │   ├── ljets_HThad_5j3b_ttbar_BTag_C_NP3.png
+│   │   ├── ljets_HThad_5j3b_ttH_BTag_C_NP3.png
+│   │   ├── ljets_HThad_ge6jge4b_singleTop_BTag_C_NP3.png
+│   │   ├── ljets_HThad_ge6jge4b_ttbar_BTag_C_NP3.png
+│   │   ├── ljets_HThad_ge6jge4b_ttH_BTag_C_NP3.png
+│   │   ├── ljets_Mjj_HiggsMass_5j3b_singleTop_BTag_C_NP3.png
+│   │   └── ljets_Mjj_HiggsMass_5j3b_ttbar_BTag_C_NP3.png
+│   ├── BTag_C_NP4
+│   │   ├── ljets_HThad_4j2b_singleTop_BTag_C_NP4.png
+│   │   ├── ljets_HThad_4j2b_ttbar_BTag_C_NP4.png
+│   │   ├── ljets_HThad_4j2b_wzjets_BTag_C_NP4.png
+│   │   ├── ljets_HThad_5j3b_singleTop_BTag_C_NP4.png
+│   │   ├── ljets_HThad_5j3b_ttbar_BTag_C_NP4.png
+│   │   ├── ljets_HThad_5j3b_ttH_BTag_C_NP4.png
+│   │   ├── ljets_HThad_ge6jge4b_singleTop_BTag_C_NP4.png
+│   │   ├── ljets_HThad_ge6jge4b_ttbar_BTag_C_NP4.png
+│   │   ├── ljets_HThad_ge6jge4b_ttH_BTag_C_NP4.png
+│   │   ├── ljets_Mjj_HiggsMass_5j3b_singleTop_BTag_C_NP4.png
+│   │   └── ljets_Mjj_HiggsMass_5j3b_ttbar_BTag_C_NP4.png
+│   ├── BTag_Extrapolation
+│   │   ├── ljets_HThad_4j2b_ttbar_BTag_Extrapolation.png
+│   │   ├── ljets_HThad_5j3b_ttbar_BTag_Extrapolation.png
+│   │   ├── ljets_HThad_ge6jge4b_ttbar_BTag_Extrapolation.png
+│   │   └── ljets_Mjj_HiggsMass_5j3b_ttbar_BTag_Extrapolation.png
+│   ├── BTag_ExtrapolationFromCharm
+│   │   ├── ljets_HThad_4j2b_ttbar_BTag_ExtrapolationFromCharm.png
+│   │   ├── ljets_HThad_5j3b_ttbar_BTag_ExtrapolationFromCharm.png
+│   │   ├── ljets_HThad_ge6jge4b_ttbar_BTag_ExtrapolationFromCharm.png
+│   │   └── ljets_Mjj_HiggsMass_5j3b_ttbar_BTag_ExtrapolationFromCharm.png
+│   ├── BTag_Light_NP1
+│   │   ├── ljets_HThad_4j2b_singleTop_BTag_Light_NP1.png
+│   │   ├── ljets_HThad_4j2b_ttbar_BTag_Light_NP1.png
+│   │   ├── ljets_HThad_4j2b_wzjets_BTag_Light_NP1.png
+│   │   ├── ljets_HThad_5j3b_singleTop_BTag_Light_NP1.png
+│   │   ├── ljets_HThad_5j3b_ttbar_BTag_Light_NP1.png
+│   │   ├── ljets_HThad_5j3b_ttH_BTag_Light_NP1.png
+│   │   ├── ljets_HThad_ge6jge4b_singleTop_BTag_Light_NP1.png
+│   │   ├── ljets_HThad_ge6jge4b_ttbar_BTag_Light_NP1.png
+│   │   ├── ljets_HThad_ge6jge4b_ttH_BTag_Light_NP1.png
+│   │   ├── ljets_Mjj_HiggsMass_5j3b_singleTop_BTag_Light_NP1.png
+│   │   └── ljets_Mjj_HiggsMass_5j3b_ttbar_BTag_Light_NP1.png
+│   ├── BTag_Light_NP10
+│   │   ├── ljets_HThad_4j2b_singleTop_BTag_Light_NP10.png
+│   │   ├── ljets_HThad_4j2b_ttbar_BTag_Light_NP10.png
+│   │   ├── ljets_HThad_4j2b_wzjets_BTag_Light_NP10.png
+│   │   ├── ljets_HThad_5j3b_singleTop_BTag_Light_NP10.png
+│   │   ├── ljets_HThad_5j3b_ttbar_BTag_Light_NP10.png
+│   │   ├── ljets_HThad_5j3b_ttH_BTag_Light_NP10.png
+│   │   ├── ljets_HThad_ge6jge4b_singleTop_BTag_Light_NP10.png
+│   │   ├── ljets_HThad_ge6jge4b_ttbar_BTag_Light_NP10.png
+│   │   ├── ljets_HThad_ge6jge4b_ttH_BTag_Light_NP10.png
+│   │   ├── ljets_Mjj_HiggsMass_5j3b_singleTop_BTag_Light_NP10.png
+│   │   └── ljets_Mjj_HiggsMass_5j3b_ttbar_BTag_Light_NP10.png
+│   ├── BTag_Light_NP11
+│   │   ├── ljets_HThad_4j2b_singleTop_BTag_Light_NP11.png
+│   │   ├── ljets_HThad_4j2b_ttbar_BTag_Light_NP11.png
+│   │   ├── ljets_HThad_4j2b_wzjets_BTag_Light_NP11.png
+│   │   ├── ljets_HThad_5j3b_singleTop_BTag_Light_NP11.png
+│   │   ├── ljets_HThad_5j3b_ttbar_BTag_Light_NP11.png
+│   │   ├── ljets_HThad_5j3b_ttH_BTag_Light_NP11.png
+│   │   ├── ljets_HThad_ge6jge4b_singleTop_BTag_Light_NP11.png
+│   │   ├── ljets_HThad_ge6jge4b_ttbar_BTag_Light_NP11.png
+│   │   ├── ljets_HThad_ge6jge4b_ttH_BTag_Light_NP11.png
+│   │   ├── ljets_Mjj_HiggsMass_5j3b_singleTop_BTag_Light_NP11.png
+│   │   └── ljets_Mjj_HiggsMass_5j3b_ttbar_BTag_Light_NP11.png
+│   ├── BTag_Light_NP12
+│   │   ├── ljets_HThad_4j2b_singleTop_BTag_Light_NP12.png
+│   │   ├── ljets_HThad_4j2b_ttbar_BTag_Light_NP12.png
+│   │   ├── ljets_HThad_4j2b_wzjets_BTag_Light_NP12.png
+│   │   ├── ljets_HThad_5j3b_singleTop_BTag_Light_NP12.png
+│   │   ├── ljets_HThad_5j3b_ttbar_BTag_Light_NP12.png
+│   │   ├── ljets_HThad_5j3b_ttH_BTag_Light_NP12.png
+│   │   ├── ljets_HThad_ge6jge4b_singleTop_BTag_Light_NP12.png
+│   │   ├── ljets_HThad_ge6jge4b_ttbar_BTag_Light_NP12.png
+│   │   ├── ljets_HThad_ge6jge4b_ttH_BTag_Light_NP12.png
+│   │   ├── ljets_Mjj_HiggsMass_5j3b_singleTop_BTag_Light_NP12.png
+│   │   └── ljets_Mjj_HiggsMass_5j3b_ttbar_BTag_Light_NP12.png
+│   ├── BTag_Light_NP2
+│   │   ├── ljets_HThad_4j2b_singleTop_BTag_Light_NP2.png
+│   │   ├── ljets_HThad_4j2b_ttbar_BTag_Light_NP2.png
+│   │   ├── ljets_HThad_4j2b_wzjets_BTag_Light_NP2.png
+│   │   ├── ljets_HThad_5j3b_singleTop_BTag_Light_NP2.png
+│   │   ├── ljets_HThad_5j3b_ttbar_BTag_Light_NP2.png
+│   │   ├── ljets_HThad_5j3b_ttH_BTag_Light_NP2.png
+│   │   ├── ljets_HThad_ge6jge4b_singleTop_BTag_Light_NP2.png
+│   │   ├── ljets_HThad_ge6jge4b_ttbar_BTag_Light_NP2.png
+│   │   ├── ljets_HThad_ge6jge4b_ttH_BTag_Light_NP2.png
+│   │   ├── ljets_Mjj_HiggsMass_5j3b_singleTop_BTag_Light_NP2.png
+│   │   └── ljets_Mjj_HiggsMass_5j3b_ttbar_BTag_Light_NP2.png
+│   ├── BTag_Light_NP3
+│   │   ├── ljets_HThad_4j2b_singleTop_BTag_Light_NP3.png
+│   │   ├── ljets_HThad_4j2b_ttbar_BTag_Light_NP3.png
+│   │   ├── ljets_HThad_4j2b_wzjets_BTag_Light_NP3.png
+│   │   ├── ljets_HThad_5j3b_singleTop_BTag_Light_NP3.png
+│   │   ├── ljets_HThad_5j3b_ttbar_BTag_Light_NP3.png
+│   │   ├── ljets_HThad_5j3b_ttH_BTag_Light_NP3.png
+│   │   ├── ljets_HThad_ge6jge4b_singleTop_BTag_Light_NP3.png
+│   │   ├── ljets_HThad_ge6jge4b_ttbar_BTag_Light_NP3.png
+│   │   ├── ljets_HThad_ge6jge4b_ttH_BTag_Light_NP3.png
+│   │   ├── ljets_Mjj_HiggsMass_5j3b_singleTop_BTag_Light_NP3.png
+│   │   └── ljets_Mjj_HiggsMass_5j3b_ttbar_BTag_Light_NP3.png
+│   ├── BTag_Light_NP4
+│   │   ├── ljets_HThad_4j2b_singleTop_BTag_Light_NP4.png
+│   │   ├── ljets_HThad_4j2b_ttbar_BTag_Light_NP4.png
+│   │   ├── ljets_HThad_4j2b_wzjets_BTag_Light_NP4.png
+│   │   ├── ljets_HThad_5j3b_singleTop_BTag_Light_NP4.png
+│   │   ├── ljets_HThad_5j3b_ttbar_BTag_Light_NP4.png
+│   │   ├── ljets_HThad_5j3b_ttH_BTag_Light_NP4.png
+│   │   ├── ljets_HThad_ge6jge4b_singleTop_BTag_Light_NP4.png
+│   │   ├── ljets_HThad_ge6jge4b_ttbar_BTag_Light_NP4.png
+│   │   ├── ljets_HThad_ge6jge4b_ttH_BTag_Light_NP4.png
+│   │   ├── ljets_Mjj_HiggsMass_5j3b_singleTop_BTag_Light_NP4.png
+│   │   └── ljets_Mjj_HiggsMass_5j3b_ttbar_BTag_Light_NP4.png
+│   ├── BTag_Light_NP5
+│   │   ├── ljets_HThad_4j2b_singleTop_BTag_Light_NP5.png
+│   │   ├── ljets_HThad_4j2b_ttbar_BTag_Light_NP5.png
+│   │   ├── ljets_HThad_4j2b_wzjets_BTag_Light_NP5.png
+│   │   ├── ljets_HThad_5j3b_singleTop_BTag_Light_NP5.png
+│   │   ├── ljets_HThad_5j3b_ttbar_BTag_Light_NP5.png
+│   │   ├── ljets_HThad_5j3b_ttH_BTag_Light_NP5.png
+│   │   ├── ljets_HThad_ge6jge4b_singleTop_BTag_Light_NP5.png
+│   │   ├── ljets_HThad_ge6jge4b_ttbar_BTag_Light_NP5.png
+│   │   ├── ljets_HThad_ge6jge4b_ttH_BTag_Light_NP5.png
+│   │   ├── ljets_Mjj_HiggsMass_5j3b_singleTop_BTag_Light_NP5.png
+│   │   └── ljets_Mjj_HiggsMass_5j3b_ttbar_BTag_Light_NP5.png
+│   ├── BTag_Light_NP6
+│   │   ├── ljets_HThad_4j2b_singleTop_BTag_Light_NP6.png
+│   │   ├── ljets_HThad_4j2b_ttbar_BTag_Light_NP6.png
+│   │   ├── ljets_HThad_4j2b_wzjets_BTag_Light_NP6.png
+│   │   ├── ljets_HThad_5j3b_singleTop_BTag_Light_NP6.png
+│   │   ├── ljets_HThad_5j3b_ttbar_BTag_Light_NP6.png
+│   │   ├── ljets_HThad_5j3b_ttH_BTag_Light_NP6.png
+│   │   ├── ljets_HThad_ge6jge4b_singleTop_BTag_Light_NP6.png
+│   │   ├── ljets_HThad_ge6jge4b_ttbar_BTag_Light_NP6.png
+│   │   ├── ljets_HThad_ge6jge4b_ttH_BTag_Light_NP6.png
+│   │   ├── ljets_Mjj_HiggsMass_5j3b_singleTop_BTag_Light_NP6.png
+│   │   └── ljets_Mjj_HiggsMass_5j3b_ttbar_BTag_Light_NP6.png
+│   ├── BTag_Light_NP7
+│   │   ├── ljets_HThad_4j2b_singleTop_BTag_Light_NP7.png
+│   │   ├── ljets_HThad_4j2b_ttbar_BTag_Light_NP7.png
+│   │   ├── ljets_HThad_4j2b_wzjets_BTag_Light_NP7.png
+│   │   ├── ljets_HThad_5j3b_singleTop_BTag_Light_NP7.png
+│   │   ├── ljets_HThad_5j3b_ttbar_BTag_Light_NP7.png
+│   │   ├── ljets_HThad_5j3b_ttH_BTag_Light_NP7.png
+│   │   ├── ljets_HThad_ge6jge4b_singleTop_BTag_Light_NP7.png
+│   │   ├── ljets_HThad_ge6jge4b_ttbar_BTag_Light_NP7.png
+│   │   ├── ljets_HThad_ge6jge4b_ttH_BTag_Light_NP7.png
+│   │   ├── ljets_Mjj_HiggsMass_5j3b_singleTop_BTag_Light_NP7.png
+│   │   └── ljets_Mjj_HiggsMass_5j3b_ttbar_BTag_Light_NP7.png
+│   ├── BTag_Light_NP8
+│   │   ├── ljets_HThad_4j2b_singleTop_BTag_Light_NP8.png
+│   │   ├── ljets_HThad_4j2b_ttbar_BTag_Light_NP8.png
+│   │   ├── ljets_HThad_4j2b_wzjets_BTag_Light_NP8.png
+│   │   ├── ljets_HThad_5j3b_singleTop_BTag_Light_NP8.png
+│   │   ├── ljets_HThad_5j3b_ttbar_BTag_Light_NP8.png
+│   │   ├── ljets_HThad_5j3b_ttH_BTag_Light_NP8.png
+│   │   ├── ljets_HThad_ge6jge4b_singleTop_BTag_Light_NP8.png
+│   │   ├── ljets_HThad_ge6jge4b_ttbar_BTag_Light_NP8.png
+│   │   ├── ljets_HThad_ge6jge4b_ttH_BTag_Light_NP8.png
+│   │   ├── ljets_Mjj_HiggsMass_5j3b_singleTop_BTag_Light_NP8.png
+│   │   └── ljets_Mjj_HiggsMass_5j3b_ttbar_BTag_Light_NP8.png
+│   ├── BTag_Light_NP9
+│   │   ├── ljets_HThad_4j2b_singleTop_BTag_Light_NP9.png
+│   │   ├── ljets_HThad_4j2b_ttbar_BTag_Light_NP9.png
+│   │   ├── ljets_HThad_4j2b_wzjets_BTag_Light_NP9.png
+│   │   ├── ljets_HThad_5j3b_singleTop_BTag_Light_NP9.png
+│   │   ├── ljets_HThad_5j3b_ttbar_BTag_Light_NP9.png
+│   │   ├── ljets_HThad_5j3b_ttH_BTag_Light_NP9.png
+│   │   ├── ljets_HThad_ge6jge4b_singleTop_BTag_Light_NP9.png
+│   │   ├── ljets_HThad_ge6jge4b_ttbar_BTag_Light_NP9.png
+│   │   ├── ljets_HThad_ge6jge4b_ttH_BTag_Light_NP9.png
+│   │   ├── ljets_Mjj_HiggsMass_5j3b_singleTop_BTag_Light_NP9.png
+│   │   └── ljets_Mjj_HiggsMass_5j3b_ttbar_BTag_Light_NP9.png
+│   ├── EG_Resolution
+│   │   ├── ljets_HThad_4j2b_ttbar_EG_Resolution.png
+│   │   ├── ljets_HThad_5j3b_ttbar_EG_Resolution.png
+│   │   ├── ljets_HThad_ge6jge4b_ttbar_EG_Resolution.png
+│   │   └── ljets_Mjj_HiggsMass_5j3b_ttbar_EG_Resolution.png
+│   ├── EG_Scale
+│   │   ├── ljets_HThad_4j2b_ttbar_EG_Scale.png
+│   │   ├── ljets_HThad_5j3b_ttbar_EG_Scale.png
+│   │   ├── ljets_HThad_ge6jge4b_ttbar_EG_Scale.png
+│   │   └── ljets_Mjj_HiggsMass_5j3b_ttbar_EG_Scale.png
+│   ├── JER
+│   │   ├── ljets_HThad_4j2b_ttbar_JER.png
+│   │   ├── ljets_HThad_5j3b_ttbar_JER.png
+│   │   ├── ljets_HThad_ge6jge4b_ttbar_JER.png
+│   │   └── ljets_Mjj_HiggsMass_5j3b_ttbar_JER.png
+│   ├── JES_Scenario1_NP1
+│   │   ├── ljets_HThad_4j2b_singleTop_JES_Scenario1_NP1.png
+│   │   ├── ljets_HThad_4j2b_ttbar_JES_Scenario1_NP1.png
+│   │   ├── ljets_HThad_4j2b_wzjets_JES_Scenario1_NP1.png
+│   │   ├── ljets_HThad_5j3b_singleTop_JES_Scenario1_NP1.png
+│   │   ├── ljets_HThad_5j3b_ttbar_JES_Scenario1_NP1.png
+│   │   ├── ljets_HThad_5j3b_ttH_JES_Scenario1_NP1.png
+│   │   ├── ljets_HThad_ge6jge4b_singleTop_JES_Scenario1_NP1.png
+│   │   ├── ljets_HThad_ge6jge4b_ttbar_JES_Scenario1_NP1.png
+│   │   ├── ljets_HThad_ge6jge4b_ttH_JES_Scenario1_NP1.png
+│   │   ├── ljets_Mjj_HiggsMass_5j3b_singleTop_JES_Scenario1_NP1.png
+│   │   └── ljets_Mjj_HiggsMass_5j3b_ttbar_JES_Scenario1_NP1.png
+│   ├── JES_Scenario1_NP2
+│   │   ├── ljets_HThad_4j2b_singleTop_JES_Scenario1_NP2.png
+│   │   ├── ljets_HThad_4j2b_ttbar_JES_Scenario1_NP2.png
+│   │   ├── ljets_HThad_4j2b_wzjets_JES_Scenario1_NP2.png
+│   │   ├── ljets_HThad_5j3b_singleTop_JES_Scenario1_NP2.png
+│   │   ├── ljets_HThad_5j3b_ttbar_JES_Scenario1_NP2.png
+│   │   ├── ljets_HThad_5j3b_ttH_JES_Scenario1_NP2.png
+│   │   ├── ljets_HThad_ge6jge4b_singleTop_JES_Scenario1_NP2.png
+│   │   ├── ljets_HThad_ge6jge4b_ttbar_JES_Scenario1_NP2.png
+│   │   ├── ljets_HThad_ge6jge4b_ttH_JES_Scenario1_NP2.png
+│   │   ├── ljets_Mjj_HiggsMass_5j3b_singleTop_JES_Scenario1_NP2.png
+│   │   └── ljets_Mjj_HiggsMass_5j3b_ttbar_JES_Scenario1_NP2.png
+│   ├── JES_Scenario1_NP3
+│   │   ├── ljets_HThad_4j2b_singleTop_JES_Scenario1_NP3.png
+│   │   ├── ljets_HThad_4j2b_ttbar_JES_Scenario1_NP3.png
+│   │   ├── ljets_HThad_4j2b_wzjets_JES_Scenario1_NP3.png
+│   │   ├── ljets_HThad_5j3b_singleTop_JES_Scenario1_NP3.png
+│   │   ├── ljets_HThad_5j3b_ttbar_JES_Scenario1_NP3.png
+│   │   ├── ljets_HThad_5j3b_ttH_JES_Scenario1_NP3.png
+│   │   ├── ljets_HThad_ge6jge4b_singleTop_JES_Scenario1_NP3.png
+│   │   ├── ljets_HThad_ge6jge4b_ttbar_JES_Scenario1_NP3.png
+│   │   ├── ljets_HThad_ge6jge4b_ttH_JES_Scenario1_NP3.png
+│   │   ├── ljets_Mjj_HiggsMass_5j3b_singleTop_JES_Scenario1_NP3.png
+│   │   └── ljets_Mjj_HiggsMass_5j3b_ttbar_JES_Scenario1_NP3.png
+│   ├── LepSF_EL_ID
+│   │   ├── ljets_HThad_4j2b_ttbar_LepSF_EL_ID.png
+│   │   ├── ljets_HThad_5j3b_ttbar_LepSF_EL_ID.png
+│   │   ├── ljets_HThad_ge6jge4b_ttbar_LepSF_EL_ID.png
+│   │   └── ljets_Mjj_HiggsMass_5j3b_ttbar_LepSF_EL_ID.png
+│   ├── LepSF_EL_Isol
+│   │   ├── ljets_HThad_4j2b_ttbar_LepSF_EL_Isol.png
+│   │   ├── ljets_HThad_5j3b_ttbar_LepSF_EL_Isol.png
+│   │   ├── ljets_HThad_ge6jge4b_ttbar_LepSF_EL_Isol.png
+│   │   └── ljets_Mjj_HiggsMass_5j3b_ttbar_LepSF_EL_Isol.png
+│   ├── LepSF_EL_Reco
+│   │   ├── ljets_HThad_4j2b_ttbar_LepSF_EL_Reco.png
+│   │   ├── ljets_HThad_5j3b_ttbar_LepSF_EL_Reco.png
+│   │   ├── ljets_HThad_ge6jge4b_ttbar_LepSF_EL_Reco.png
+│   │   └── ljets_Mjj_HiggsMass_5j3b_ttbar_LepSF_EL_Reco.png
+│   ├── LepSF_EL_Trigger
+│   │   ├── ljets_HThad_4j2b_ttbar_LepSF_EL_Trigger.png
+│   │   ├── ljets_HThad_5j3b_ttbar_LepSF_EL_Trigger.png
+│   │   ├── ljets_HThad_ge6jge4b_ttbar_LepSF_EL_Trigger.png
+│   │   └── ljets_Mjj_HiggsMass_5j3b_ttbar_LepSF_EL_Trigger.png
+│   ├── LepSF_MU_ID_STAT
+│   │   ├── ljets_HThad_4j2b_ttbar_LepSF_MU_ID_STAT.png
+│   │   ├── ljets_HThad_5j3b_ttbar_LepSF_MU_ID_STAT.png
+│   │   ├── ljets_HThad_ge6jge4b_ttbar_LepSF_MU_ID_STAT.png
+│   │   └── ljets_Mjj_HiggsMass_5j3b_ttbar_LepSF_MU_ID_STAT.png
+│   ├── LepSF_MU_ID_SYST
+│   │   ├── ljets_HThad_4j2b_ttbar_LepSF_MU_ID_SYST.png
+│   │   ├── ljets_HThad_5j3b_ttbar_LepSF_MU_ID_SYST.png
+│   │   ├── ljets_HThad_ge6jge4b_ttbar_LepSF_MU_ID_SYST.png
+│   │   └── ljets_Mjj_HiggsMass_5j3b_ttbar_LepSF_MU_ID_SYST.png
+│   ├── LepSF_MU_Isol
+│   │   ├── ljets_HThad_4j2b_ttbar_LepSF_MU_Isol.png
+│   │   ├── ljets_HThad_5j3b_ttbar_LepSF_MU_Isol.png
+│   │   ├── ljets_HThad_ge6jge4b_ttbar_LepSF_MU_Isol.png
+│   │   └── ljets_Mjj_HiggsMass_5j3b_ttbar_LepSF_MU_Isol.png
+│   ├── LepSF_MU_Trigger_STAT
+│   │   ├── ljets_HThad_4j2b_ttbar_LepSF_MU_Trigger_STAT.png
+│   │   ├── ljets_HThad_5j3b_ttbar_LepSF_MU_Trigger_STAT.png
+│   │   ├── ljets_HThad_ge6jge4b_ttbar_LepSF_MU_Trigger_STAT.png
+│   │   └── ljets_Mjj_HiggsMass_5j3b_ttbar_LepSF_MU_Trigger_STAT.png
+│   ├── LepSF_MU_Trigger_SYST
+│   │   ├── ljets_HThad_4j2b_ttbar_LepSF_MU_Trigger_SYST.png
+│   │   ├── ljets_HThad_5j3b_ttbar_LepSF_MU_Trigger_SYST.png
+│   │   ├── ljets_HThad_ge6jge4b_ttbar_LepSF_MU_Trigger_SYST.png
+│   │   └── ljets_Mjj_HiggsMass_5j3b_ttbar_LepSF_MU_Trigger_SYST.png
+│   ├── Lumi
+│   │   ├── ljets_HThad_4j2b_singleTop_Lumi.png
+│   │   ├── ljets_HThad_4j2b_ttbar_Lumi.png
+│   │   ├── ljets_HThad_4j2b_wzjets_Lumi.png
+│   │   ├── ljets_HThad_5j3b_singleTop_Lumi.png
+│   │   ├── ljets_HThad_5j3b_ttbar_Lumi.png
+│   │   ├── ljets_HThad_5j3b_ttH_Lumi.png
+│   │   ├── ljets_HThad_ge6jge4b_singleTop_Lumi.png
+│   │   ├── ljets_HThad_ge6jge4b_ttbar_Lumi.png
+│   │   ├── ljets_HThad_ge6jge4b_ttH_Lumi.png
+│   │   ├── ljets_Mjj_HiggsMass_5j3b_singleTop_Lumi.png
+│   │   └── ljets_Mjj_HiggsMass_5j3b_ttbar_Lumi.png
+│   ├── Muons_ID
+│   │   ├── ljets_HThad_4j2b_ttbar_Muons_ID.png
+│   │   ├── ljets_HThad_5j3b_ttbar_Muons_ID.png
+│   │   ├── ljets_HThad_ge6jge4b_ttbar_Muons_ID.png
+│   │   └── ljets_Mjj_HiggsMass_5j3b_ttbar_Muons_ID.png
+│   ├── Muons_MS
+│   │   ├── ljets_HThad_4j2b_ttbar_Muons_MS.png
+│   │   ├── ljets_HThad_5j3b_ttbar_Muons_MS.png
+│   │   ├── ljets_HThad_ge6jge4b_ttbar_Muons_MS.png
+│   │   └── ljets_Mjj_HiggsMass_5j3b_ttbar_Muons_MS.png
+│   ├── Muons_Scale
+│   │   ├── ljets_HThad_4j2b_ttbar_Muons_Scale.png
+│   │   ├── ljets_HThad_5j3b_ttbar_Muons_Scale.png
+│   │   ├── ljets_HThad_ge6jge4b_ttbar_Muons_Scale.png
+│   │   └── ljets_Mjj_HiggsMass_5j3b_ttbar_Muons_Scale.png
+│   ├── stXsec
+│   │   ├── ljets_HThad_4j2b_singleTop_stXsec.png
+│   │   ├── ljets_HThad_5j3b_singleTop_stXsec.png
+│   │   ├── ljets_HThad_ge6jge4b_singleTop_stXsec.png
+│   │   └── ljets_Mjj_HiggsMass_5j3b_singleTop_stXsec.png
+│   ├── ttHXsec
+│   │   ├── ljets_HThad_5j3b_ttH_ttHXsec.png
+│   │   └── ljets_HThad_ge6jge4b_ttH_ttHXsec.png
+│   ├── tt_Rad_HiLow
+│   │   ├── ljets_HThad_4j2b_ttbar_tt_Rad_HiLow.png
+│   │   ├── ljets_HThad_5j3b_ttbar_tt_Rad_HiLow.png
+│   │   ├── ljets_HThad_ge6jge4b_ttbar_tt_Rad_HiLow.png
+│   │   └── ljets_Mjj_HiggsMass_5j3b_ttbar_tt_Rad_HiLow.png
+│   ├── tt_Shower
+│   │   ├── ljets_HThad_4j2b_ttbar_tt_Shower.png
+│   │   ├── ljets_HThad_5j3b_ttbar_tt_Shower.png
+│   │   ├── ljets_HThad_ge6jge4b_ttbar_tt_Shower.png
+│   │   └── ljets_Mjj_HiggsMass_5j3b_ttbar_tt_Shower.png
+│   ├── ttXsec
+│   │   ├── ljets_HThad_4j2b_ttbar_ttXsec.png
+│   │   ├── ljets_HThad_5j3b_ttbar_ttXsec.png
+│   │   ├── ljets_HThad_ge6jge4b_ttbar_ttXsec.png
+│   │   └── ljets_Mjj_HiggsMass_5j3b_ttbar_ttXsec.png
+│   └── wzjXsec
+│       └── ljets_HThad_4j2b_wzjets_wzjXsec.png
+└── Tables
+    ├── ljets_HThad_4j2b_syst_category.tex
+    ├── ljets_HThad_4j2b_syst_category.txt
+    ├── ljets_HThad_4j2b_syst.tex
+    ├── ljets_HThad_4j2b_syst.txt
+    ├── ljets_HThad_5j3b_syst_category.tex
+    ├── ljets_HThad_5j3b_syst_category.txt
+    ├── ljets_HThad_5j3b_syst.tex
+    ├── ljets_HThad_5j3b_syst.txt
+    ├── ljets_HThad_ge6jge4b_syst_category.tex
+    ├── ljets_HThad_ge6jge4b_syst_category.txt
+    ├── ljets_HThad_ge6jge4b_syst.tex
+    ├── ljets_HThad_ge6jge4b_syst.txt
+    ├── ljets_Mjj_HiggsMass_5j3b_syst_category.tex
+    ├── ljets_Mjj_HiggsMass_5j3b_syst_category.txt
+    ├── ljets_Mjj_HiggsMass_5j3b_syst.tex
+    ├── ljets_Mjj_HiggsMass_5j3b_syst.txt
+    ├── Table_prefit.yaml
+    ├── Yields.tex
+    └── Yields.txt
+
+56 directories, 435 files
+----------------------------------------------------------------------------
+
+

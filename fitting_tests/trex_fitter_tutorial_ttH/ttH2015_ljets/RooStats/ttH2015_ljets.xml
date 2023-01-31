@@ -1,0 +1,19 @@
+<!--
+This xml file created automatically on: 
+2022-10-16
+-->
+<!DOCTYPE Combination  SYSTEM 'HistFactorySchema.dtd'>
+
+<Combination OutputFilePrefix="ttH2015_ljets/RooStats/ttH2015_ljets" >
+
+
+  <Input>./ttH2015_ljets/RooStats//ttH2015_ljets_ljets_HThad_4j2b.xml</Input>
+  <Input>./ttH2015_ljets/RooStats//ttH2015_ljets_ljets_HThad_5j3b.xml</Input>
+  <Input>./ttH2015_ljets/RooStats//ttH2015_ljets_ljets_HThad_ge6jge4b.xml</Input>
+
+  <Measurement Name="ttH2015_ljets" Lumi="1" LumiRelErr="0.1" ExportOnly="True"  >
+    <POI>SigXsecOverSM</POI>  
+    <ParamSetting Const="True">Lumi muLumi</ParamSetting>
+  </Measurement> 
+
+</Combination>

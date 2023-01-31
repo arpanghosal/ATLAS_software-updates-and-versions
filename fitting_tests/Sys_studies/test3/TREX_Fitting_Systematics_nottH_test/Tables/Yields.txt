@@ -1,0 +1,12 @@
+ |       |  | 
+ | t#bar{t}#gamma#gamma (nominal) | 154.592 pm 2.91325 | 
+ | h-fake0 | 5.68658 pm 0.133421 | 
+ | h-fake1 | 9.37727 pm 0.184551 | 
+ | h-fake01 | 1.71603 pm 0.0291776 | 
+ | e-fake0 | 17.8222 pm 0.339731 | 
+ | e-fake1 | 13.8498 pm 0.296994 | 
+ | e-fake01 | 0.299603 pm 0.00520666 | 
+ | combined-fakeEH | 0.625304 pm 0.0113363 | 
+ | combined-fakeHE | 0.498561 pm 0.00847553 | 
+ | Other #gamma | 6.72972 pm 0.119026 | 
+ | Total | 211.197 pm 4.0017 | 
