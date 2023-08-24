@@ -5,7 +5,7 @@
 setupATLAS  
 asetup AthGeneration, 21.6.XXX, here  
 
-## The JO ("*.py") file should be inside a dummy directory (say 999999). Run the Gen_tf transform command from the parent dir of the dummy dir.
+### The JO ("*.py") file should be inside a dummy directory (say 999999). Run the Gen_tf transform command from the parent dir of the dummy dir.
 
 mkdir 999999  
 cd 999999  
@@ -36,6 +36,10 @@ https://gitlab.cern.ch/atlas-physics/pmg/mcjoboptions/-/blob/master/500xxx/50080
 https://gitlab.cern.ch/atlas-physics/pmg/mcjoboptions/-/blob/master/508xxx/508781/mc.MGPy8EG_ttyy_nonallhad_LO.py - ttgammagamma MG+Py (includes a gridpack)  
 
 
+### Settings allowed for a JO can be found in $MADPATH  
+For e.g : In the following path, one can look at run_card.dat file to see what settings (ptl, pta, etc.) are allowed.   
+/cvmfs/atlas-nightlies.cern.ch/repo/sw/21.6_AthGeneration_x86_64-centos7-gcc62-opt/sw/lcg/releases/LCG_88b/MCGenerators/madgraph5amc/2.9.9.atlas3/x86_64-centos7-gcc62-opt/Template/NLO/Cards
 
-
+### To check keywords (look for your release)
+/cvmfs/atlas.cern.ch/repo/sw/software/21.6/AthGeneration/21.6.57/InstallArea/x86_64-centos7-gcc62-opt/share/evgenkeywords.txt
 
