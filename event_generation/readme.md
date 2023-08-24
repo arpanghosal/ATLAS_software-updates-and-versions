@@ -1,0 +1,37 @@
+
+# Steps to run MC Job Option
+
+## Setting up env and libs
+setupATLAS
+asetup AthGeneration, 21.6.XXX, here
+
+## The JO (*,.py) file should be inside a dummy directory (say 999999). Run the Gen_tf transform command from the parent dir of the dummy dir.
+
+mkdir 999999
+cd 999999
+## put the JO file inside 999999
+cd ..
+
+## Generation command
+Gen_tf.py --ecmEnergy=13000. --firstEvent=1 --maxEvents=100 --randomSeed=123456 --jobConfig=999999 --outputEVNTFile=tty_yFromProd.EVNT.root
+
+   -> jobConfig - the dummy directory that has the JO in it
+   -> maxEvents - no. of events to be generated (usually multiple of 10K)
+  
+
+
+# Important links
+## Tutorials
+https://twiki.cern.ch/twiki/bin/viewauth/AtlasComputing/SoftwareTutorialMonteCarlo
+https://twiki.cern.ch/twiki/bin/viewauth/AtlasComputing/SoftwareTutorialGermanyMCProd
+
+## pmg releases
+https://twiki.cern.ch/twiki/bin/viewauth/AtlasProtected/PmgMcSoftware#AthGeneration_project_in_rel_21
+
+## job options
+https://gitlab.cern.ch/atlas-physics/pmg/mcjoboptions/-/blob/master/504xxx/504554/mc.aMCPy8EG_tty_yprod.py - ttgamma with gamma from production
+https://gitlab.cern.ch/atlas-physics/pmg/mcjoboptions/-/blob/master/500xxx/500800/mc.MGPy8EG_tty_yfromdec.py - ttgamma with gamma from decay products
+https://gitlab.cern.ch/atlas-physics/pmg/mcjoboptions/-/blob/master/508xxx/508781/mc.MGPy8EG_ttyy_nonallhad_LO.py - ttgammagamma MG+Py (includes a gridpack)
+
+
+
