@@ -35,6 +35,11 @@ https://twiki.cern.ch/twiki/bin/viewauth/AtlasComputing/SoftwareTutorialGermanyM
 ## pmg releases  
 https://twiki.cern.ch/twiki/bin/viewauth/AtlasProtected/PmgMcSoftware#AthGeneration_project_in_rel_21    
 
+## Helpful top pmg twiki links:
+https://twiki.cern.ch/twiki/bin/viewauth/AtlasProtected/PmgTopProcesses
+https://twiki.cern.ch/twiki/bin/view/AtlasProtected/PmgSystematicUncertaintyRecipes
+
+
 ## job options   
 ATLAS MC Job option master branch : https://gitlab.cern.ch/atlas-physics/pmg/mcjoboptions/-/tree/master   
 https://gitlab.cern.ch/atlas-physics/pmg/mcjoboptions/-/blob/master/504xxx/504554/mc.aMCPy8EG_tty_yprod.py -> ttgamma with gamma from production  
