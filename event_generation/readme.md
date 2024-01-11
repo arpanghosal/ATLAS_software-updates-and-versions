@@ -1,4 +1,11 @@
 
+# Steps to run rivet(2)
+setupATLAS
+asetup AthGeneration, 21.6.16
+source setupRivet.sh
+rivet-build Rivet[routine-name].so [routine-name].cc   # rivet-buildplugin depending on release
+athena <steering-script>.py
+
 # Steps to run MC Job Option
 
 ## Setting up env and libs
