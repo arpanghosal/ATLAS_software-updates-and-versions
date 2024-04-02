@@ -1,0 +1,12 @@
+(iPyJobTransformsCore.runargs
+RunArguments
+p1
+(dp2
+S'maxeventsstrategy'
+p3
+S'ABORT'
+p4
+sS'nEventsPerJob'
+p5
+I10000
+sb.

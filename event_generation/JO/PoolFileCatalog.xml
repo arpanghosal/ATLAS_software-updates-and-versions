@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!-- Edited By POOL -->
+<!DOCTYPE POOLFILECATALOG SYSTEM "InMemory">
+<POOLFILECATALOG>
+  <File ID="6E3427E5-AB12-C249-9273-DEB953FEE2BB">
+    <physical>
+      <pfn filetype="ROOT_All" name="tty_yFromProd.EVNT.root"/>
+    </physical>
+    <logical/>
+  </File>
+
+</POOLFILECATALOG>
