@@ -1,0 +1,17 @@
+<!--
+This xml file created automatically on: 
+2024-2-23
+-->
+<!DOCTYPE Combination  SYSTEM 'HistFactorySchema.dtd'>
+
+<Combination OutputFilePrefix="BDT_ttyy_measurement_Ratio/RooStats/BDT_ttyy_measurement_Ratio" >
+
+
+  <Input>./BDT_ttyy_measurement_Ratio/RooStats//BDT_ttyy_measurement_Ratio_BDT_Output.xml</Input>
+
+  <Measurement Name="BDT_ttyy_measurement_Ratio" Lumi="1" LumiRelErr="0.1" ExportOnly="True"  >
+    <POI>mu_ttyy mu_tty</POI>  
+    <ParamSetting Const="True">Lumi</ParamSetting>
+  </Measurement> 
+
+</Combination>

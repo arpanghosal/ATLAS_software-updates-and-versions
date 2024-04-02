@@ -1,0 +1,7 @@
+ |       |  | 
+ | t#bar{t}#gamma#gamma | 64.8224 pm 6.28582 | 
+ | h-fake | 13.5861 pm 5.41433 | 
+ | e-fake | 26.6871 pm 4.22584 | 
+ | Other #gamma (t#bar{t}#gamma) | 3.46099 pm 0.542202 | 
+ | Other #gamma | 20.8971 pm 3.25776 | 
+ | Total | 129.454 pm 11.6914 | 

@@ -1,0 +1,1 @@
+weight_leptonSF_EL_SF_SIMPLIFIED_Reco_2   -2.48504e-06 +1 -1  1.78204e-06   1.74047e-06  1.78204e-06   1.74047e-06 

@@ -1,0 +1,23 @@
+Samples:
+  - Name: t#bar{t}#gamma production
+    Yield: [10524.598437176881, 4267.8982426372295]
+  - Name: t#bar{t}#gamma decay
+    Yield: [10522.834075525723, 4017.7616427609146]
+  - Name: "h-fake #gamma"
+    Yield: [2312.4666031938696, 1601.232491339317]
+  - Name: "e-fake #gamma"
+    Yield: [2195.0059108190649, 4972.9729605258053]
+  - Name: "Other #gamma"
+    Yield: [4545.7196394177499, 2139.7205012565564]
+  - Name: Lep. fakes
+    Yield: [439.96674652690211, 212.95596247332054]
+Total:
+  - Yield: [30540.591412660186, 17212.541800993145]
+    UncertaintyUp: [328.19591268429582, 189.56074800454448]
+    UncertaintyDown: [-328.19591268429582, -189.56074800454448]
+Data:
+  - Yield: [30918, 16849]
+Figure:
+  - BinEdges: [-0.5, 0.5, 1.5]
+    XaxisLabel: "#gamma conversion type"
+    YaxisLabel: ""

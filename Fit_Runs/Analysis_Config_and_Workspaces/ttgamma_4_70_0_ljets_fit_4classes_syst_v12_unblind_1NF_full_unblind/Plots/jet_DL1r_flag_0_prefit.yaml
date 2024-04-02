@@ -1,0 +1,23 @@
+Samples:
+  - Name: t#bar{t}#gamma production
+    Yield: [1131.6961040962328, 11315.0122313928]
+  - Name: t#bar{t}#gamma decay
+    Yield: [1267.4119048861194, 12722.873002472523]
+  - Name: "h-fake #gamma"
+    Yield: [333.77250596394413, 3229.2472830746919]
+  - Name: "e-fake #gamma"
+    Yield: [711.52612130385091, 6210.2503879459746]
+  - Name: "Other #gamma"
+    Yield: [1336.9191604370703, 5001.4681084607237]
+  - Name: Lep. fakes
+    Yield: [138.12062946647004, 503.86998440040054]
+Total:
+  - Yield: [4919.4464261536887, 38982.720997747121]
+    UncertaintyUp: [659.73127742210352, 4060.1503294000045]
+    UncertaintyDown: [-659.73127742210352, -4060.1503294000045]
+Data:
+  - Yield: [5574, 42193]
+Figure:
+  - BinEdges: [2.5, 3.5, 4.5]
+    XaxisLabel: PCBT (1st PCBT jet)
+    YaxisLabel: ""

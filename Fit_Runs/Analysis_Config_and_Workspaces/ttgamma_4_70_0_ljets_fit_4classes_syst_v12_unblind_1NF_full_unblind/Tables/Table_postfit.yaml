@@ -1,0 +1,1200 @@
+- Region: SR t#bar{t}#gamma production
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 3240.2788113247852
+      Error: 119.18929233464149
+    - Sample: t#bar{t}#gamma decay
+      Yield: 246.71894340850642
+      Error: 50.744138329068569
+    - Sample: "h-fake #gamma"
+      Yield: 143.63387293547342
+      Error: 58.273319400222491
+    - Sample: "e-fake #gamma"
+      Yield: 180.65025194618343
+      Error: 30.961502612124189
+    - Sample: "Other #gamma"
+      Yield: 505.49428612731998
+      Error: 80.157009057289898
+    - Sample: Lep. fakes
+      Yield: 59.118604375939654
+      Error: 20.136066832427833
+    - Sample: Total
+      Yield: 4375.8947701182078
+      Error: 72.1388034035445
+    - Data: Data
+      Yield: 4391
+- Region: CR t#bar{t}#gamma decay
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 4755.3602438037969
+      Error: 245.4873831964054
+    - Sample: t#bar{t}#gamma decay
+      Yield: 10451.534469979015
+      Error: 331.78205541771467
+    - Sample: "h-fake #gamma"
+      Yield: 1680.2423971263827
+      Error: 359.77237594427606
+    - Sample: "e-fake #gamma"
+      Yield: 1499.2213902200672
+      Error: 227.10621499565292
+    - Sample: "Other #gamma"
+      Yield: 2131.7228014268876
+      Error: 325.00968191353286
+    - Sample: Lep. fakes
+      Yield: 107.58779801646999
+      Error: 70.365309848880187
+    - Sample: Total
+      Yield: 20625.669100572621
+      Error: 182.2204638315493
+    - Data: Data
+      Yield: 20604
+- Region: "CR fake #gamma"
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 2877.6369929648367
+      Error: 198.13056640311274
+    - Sample: t#bar{t}#gamma decay
+      Yield: 790.95574770408359
+      Error: 108.22796490460605
+    - Sample: "h-fake #gamma"
+      Yield: 814.05709967541782
+      Error: 233.21900529536416
+    - Sample: "e-fake #gamma"
+      Yield: 3464.7485733841654
+      Error: 225.60789211031167
+    - Sample: "Other #gamma"
+      Yield: 988.84407752933339
+      Error: 152.15867667794271
+    - Sample: Lep. fakes
+      Yield: 135.73881922913006
+      Error: 33.699964544296243
+    - Sample: Total
+      Yield: 9071.9813104869681
+      Error: 95.61040161820479
+    - Data: Data
+      Yield: 9048
+- Region: "CR other #gamma"
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 3929.5070613819366
+      Error: 230.3952958378693
+    - Sample: t#bar{t}#gamma decay
+      Yield: 3053.6608898800132
+      Error: 156.25061553962516
+    - Sample: "h-fake #gamma"
+      Yield: 1275.9225193704804
+      Error: 313.28298085149123
+    - Sample: "e-fake #gamma"
+      Yield: 2021.238267080518
+      Error: 235.57212859723862
+    - Sample: "Other #gamma"
+      Yield: 3061.6936099415311
+      Error: 314.7794420842194
+    - Sample: Lep. fakes
+      Yield: 355.62633855242603
+      Error: 66.300035646010443
+    - Sample: Total
+      Yield: 13697.648686206907
+      Error: 132.35378029829297
+    - Data: Data
+      Yield: 13724
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 14792.497804002098
+      Error: 740.10234070991737
+    - Sample: t#bar{t}#gamma decay
+      Yield: 14540.597651750462
+      Error: 546.8440515865833
+    - Sample: "h-fake #gamma"
+      Yield: 3913.699094533185
+      Error: 958.45171542113303
+    - Sample: "e-fake #gamma"
+      Yield: 7167.9784443458766
+      Error: 698.73989015659561
+    - Sample: "Other #gamma"
+      Yield: 6686.3161673526902
+      Error: 799.39942098964582
+    - Sample: Lep. fakes
+      Yield: 653.81802293028989
+      Error: 98.859796282367284
+    - Sample: Total
+      Yield: 47754.907184914598
+      Error: 364.76690652508688
+    - Data: Data
+      Yield: 47767
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 14792.499940784457
+      Error: 740.09937918142521
+    - Sample: t#bar{t}#gamma decay
+      Yield: 14540.59625989831
+      Error: 546.84209251623952
+    - Sample: "h-fake #gamma"
+      Yield: 3913.6990945331845
+      Error: 958.45171542113314
+    - Sample: "e-fake #gamma"
+      Yield: 7167.9788713448706
+      Error: 698.74015166659831
+    - Sample: "Other #gamma"
+      Yield: 6686.7285227991742
+      Error: 799.59244684897874
+    - Sample: Lep. fakes
+      Yield: 652.92270900022777
+      Error: 94.592210280259124
+    - Sample: Total
+      Yield: 47754.425398360225
+      Error: 364.95101233226995
+    - Data: Data
+      Yield: 47767
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 14792.494433868727
+      Error: 740.09935027403321
+    - Sample: t#bar{t}#gamma decay
+      Yield: 14540.590622699083
+      Error: 546.83479060826414
+    - Sample: "h-fake #gamma"
+      Yield: 3913.6990945331845
+      Error: 958.45171542113405
+    - Sample: "e-fake #gamma"
+      Yield: 7167.9788713448752
+      Error: 698.74015166660251
+    - Sample: "Other #gamma"
+      Yield: 6685.9130828621537
+      Error: 799.042787488572
+    - Sample: Lep. fakes
+      Yield: 652.92270900023561
+      Error: 94.592210280249915
+    - Sample: Total
+      Yield: 47753.598814308272
+      Error: 364.87325238507549
+    - Data: Data
+      Yield: 47767
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 14792.495084828897
+      Error: 740.10487558395016
+    - Sample: t#bar{t}#gamma decay
+      Yield: 14540.59295567998
+      Error: 546.83769366134038
+    - Sample: "h-fake #gamma"
+      Yield: 3913.6990945331841
+      Error: 958.45171542113394
+    - Sample: "e-fake #gamma"
+      Yield: 7167.9788713448743
+      Error: 698.74015166659956
+    - Sample: "Other #gamma"
+      Yield: 6685.1242692735023
+      Error: 798.63682755626655
+    - Sample: Lep. fakes
+      Yield: 652.9227090002363
+      Error: 94.592210280250015
+    - Sample: Total
+      Yield: 47752.812984660668
+      Error: 364.49331354283112
+    - Data: Data
+      Yield: 47767
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 14792.496847114193
+      Error: 740.10337061660584
+    - Sample: t#bar{t}#gamma decay
+      Yield: 14540.595883741536
+      Error: 546.84155945820498
+    - Sample: "h-fake #gamma"
+      Yield: 3913.6990945331859
+      Error: 958.45171542113542
+    - Sample: "e-fake #gamma"
+      Yield: 7167.9788713448715
+      Error: 698.74015166660115
+    - Sample: "Other #gamma"
+      Yield: 6686.3581743161421
+      Error: 799.34935777378837
+    - Sample: Lep. fakes
+      Yield: 652.92270900023777
+      Error: 94.592210280245922
+    - Sample: Total
+      Yield: 47754.05158005016
+      Error: 364.66093866952707
+    - Data: Data
+      Yield: 47767
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 14792.497153997876
+      Error: 740.10296974126322
+    - Sample: t#bar{t}#gamma decay
+      Yield: 14540.598275454155
+      Error: 546.84494447097256
+    - Sample: "h-fake #gamma"
+      Yield: 3913.6990945331854
+      Error: 958.45171542113269
+    - Sample: "e-fake #gamma"
+      Yield: 7167.9789026229309
+      Error: 698.74015209492677
+    - Sample: "Other #gamma"
+      Yield: 6685.6765139350673
+      Error: 798.93844439229133
+    - Sample: Lep. fakes
+      Yield: 652.92270900023823
+      Error: 94.592210280250484
+    - Sample: Total
+      Yield: 47753.372649543453
+      Error: 364.62740090759894
+    - Data: Data
+      Yield: 47767
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 14792.497289109098
+      Error: 740.1028414077042
+    - Sample: t#bar{t}#gamma decay
+      Yield: 14540.597962929814
+      Error: 546.844503401628
+    - Sample: "h-fake #gamma"
+      Yield: 3913.6993503353383
+      Error: 958.45180736511907
+    - Sample: "e-fake #gamma"
+      Yield: 7167.978871344877
+      Error: 698.74015166660683
+    - Sample: "Other #gamma"
+      Yield: 6686.0334599876296
+      Error: 799.13403685944502
+    - Sample: Lep. fakes
+      Yield: 652.92270900023493
+      Error: 94.592210280255713
+    - Sample: Total
+      Yield: 47753.729642706989
+      Error: 364.68064967397572
+    - Data: Data
+      Yield: 47767
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 14792.497618285006
+      Error: 740.10249242762848
+    - Sample: t#bar{t}#gamma decay
+      Yield: 14540.597586039472
+      Error: 546.84397810830455
+    - Sample: "h-fake #gamma"
+      Yield: 3913.699094533185
+      Error: 958.45171542113474
+    - Sample: "e-fake #gamma"
+      Yield: 7167.9788713448779
+      Error: 698.7401516666032
+    - Sample: "Other #gamma"
+      Yield: 6686.3079310354124
+      Error: 799.33201809081129
+    - Sample: Lep. fakes
+      Yield: 652.92270900023004
+      Error: 94.592210280257675
+    - Sample: Total
+      Yield: 47754.00381023818
+      Error: 364.71160603807664
+    - Data: Data
+      Yield: 47767
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 14792.497766475075
+      Error: 740.1022619948111
+    - Sample: t#bar{t}#gamma decay
+      Yield: 14540.597062168325
+      Error: 546.8432482575306
+    - Sample: "h-fake #gamma"
+      Yield: 3913.6990945331868
+      Error: 958.45171542113235
+    - Sample: "e-fake #gamma"
+      Yield: 7167.9788713448743
+      Error: 698.74015166660649
+    - Sample: "Other #gamma"
+      Yield: 6686.2815189910707
+      Error: 799.26958068140425
+    - Sample: Lep. fakes
+      Yield: 652.88058698887789
+      Error: 94.331301822351804
+    - Sample: Total
+      Yield: 47753.934900501416
+      Error: 364.76032151090396
+    - Data: Data
+      Yield: 47767
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 14792.494074941416
+      Error: 740.10572713793408
+    - Sample: t#bar{t}#gamma decay
+      Yield: 14540.594043968329
+      Error: 546.83914138803686
+    - Sample: "h-fake #gamma"
+      Yield: 3913.6990945331854
+      Error: 958.45171542113371
+    - Sample: "e-fake #gamma"
+      Yield: 7167.976207171404
+      Error: 698.73827514852712
+    - Sample: "Other #gamma"
+      Yield: 6684.316454125008
+      Error: 798.13837550720223
+    - Sample: Lep. fakes
+      Yield: 652.92270900023618
+      Error: 94.592210280250271
+    - Sample: Total
+      Yield: 47752.002583739581
+      Error: 364.2061641621296
+    - Data: Data
+      Yield: 47767
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 14792.496354554152
+      Error: 740.10379113750434
+    - Sample: t#bar{t}#gamma decay
+      Yield: 14540.594262874267
+      Error: 546.83941977245956
+    - Sample: "h-fake #gamma"
+      Yield: 3913.6990945331831
+      Error: 958.45171542113405
+    - Sample: "e-fake #gamma"
+      Yield: 7167.9792482812245
+      Error: 698.74025329255255
+    - Sample: "Other #gamma"
+      Yield: 6686.5270882241903
+      Error: 799.44127169155638
+    - Sample: Lep. fakes
+      Yield: 652.92270900023686
+      Error: 94.592210280250796
+    - Sample: Total
+      Yield: 47754.218757467257
+      Error: 364.78031196590905
+    - Data: Data
+      Yield: 47767
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 14792.497389517906
+      Error: 740.10273331902749
+    - Sample: t#bar{t}#gamma decay
+      Yield: 14540.594762289858
+      Error: 546.84007112964343
+    - Sample: "h-fake #gamma"
+      Yield: 3913.7005301926733
+      Error: 958.45252596081855
+    - Sample: "e-fake #gamma"
+      Yield: 7167.9788713448734
+      Error: 698.74015166659967
+    - Sample: "Other #gamma"
+      Yield: 6685.334186640127
+      Error: 798.80430687894341
+    - Sample: Lep. fakes
+      Yield: 652.92270900023834
+      Error: 94.592210280249944
+    - Sample: Total
+      Yield: 47753.028448985671
+      Error: 364.46398573836575
+    - Data: Data
+      Yield: 47767
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 14792.497348176465
+      Error: 740.10280306854588
+    - Sample: t#bar{t}#gamma decay
+      Yield: 14540.595271977756
+      Error: 546.84074215964995
+    - Sample: "h-fake #gamma"
+      Yield: 3913.7001469798897
+      Error: 958.45330094148585
+    - Sample: "e-fake #gamma"
+      Yield: 7167.9788713448788
+      Error: 698.74015166659876
+    - Sample: "Other #gamma"
+      Yield: 6686.3437535771673
+      Error: 799.30517496016819
+    - Sample: Lep. fakes
+      Yield: 652.92270900023595
+      Error: 94.592210280251109
+    - Sample: Total
+      Yield: 47754.038101056402
+      Error: 364.74095786943741
+    - Data: Data
+      Yield: 47767
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 14792.497587934597
+      Error: 740.10260618038637
+    - Sample: t#bar{t}#gamma decay
+      Yield: 14540.596907224895
+      Error: 546.84300042510597
+    - Sample: "h-fake #gamma"
+      Yield: 3913.6990945331845
+      Error: 958.45171542113519
+    - Sample: "e-fake #gamma"
+      Yield: 7167.9788713448779
+      Error: 698.7401516666007
+    - Sample: "Other #gamma"
+      Yield: 6685.6937554280103
+      Error: 798.95768330709666
+    - Sample: Lep. fakes
+      Yield: 652.52228550906568
+      Error: 90.235800834703653
+    - Sample: Total
+      Yield: 47752.988501974629
+      Error: 364.93992396563277
+    - Data: Data
+      Yield: 47767
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 14792.497065449319
+      Error: 740.10312980860056
+    - Sample: t#bar{t}#gamma decay
+      Yield: 14540.596110720573
+      Error: 546.84187897214304
+    - Sample: "h-fake #gamma"
+      Yield: 3913.6988476989227
+      Error: 958.45099527438492
+    - Sample: "e-fake #gamma"
+      Yield: 7167.9788713448761
+      Error: 698.74015166660092
+    - Sample: "Other #gamma"
+      Yield: 6686.9639942485273
+      Error: 799.76016654908005
+    - Sample: Lep. fakes
+      Yield: 662.8297110931444
+      Error: 152.7964401150393
+    - Sample: Total
+      Yield: 47764.564600555357
+      Error: 366.59488056803917
+    - Data: Data
+      Yield: 47767
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 14792.498032493204
+      Error: 740.10193183180183
+    - Sample: t#bar{t}#gamma decay
+      Yield: 14540.59861257683
+      Error: 546.84544613927835
+    - Sample: "h-fake #gamma"
+      Yield: 3913.6991307764993
+      Error: 958.45173557582405
+    - Sample: "e-fake #gamma"
+      Yield: 7167.9788713448761
+      Error: 698.74015166660195
+    - Sample: "Other #gamma"
+      Yield: 6686.3151986082767
+      Error: 799.34043867661762
+    - Sample: Lep. fakes
+      Yield: 652.92270900023107
+      Error: 94.592210280256722
+    - Sample: Total
+      Yield: 47754.01255479992
+      Error: 364.79805993150524
+    - Data: Data
+      Yield: 47767
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 14792.497957180976
+      Error: 740.10166068721583
+    - Sample: t#bar{t}#gamma decay
+      Yield: 14540.596351080321
+      Error: 546.8422806810795
+    - Sample: "h-fake #gamma"
+      Yield: 3913.6990945331836
+      Error: 958.45171542113394
+    - Sample: "e-fake #gamma"
+      Yield: 7167.9788713448615
+      Error: 698.74015166660172
+    - Sample: "Other #gamma"
+      Yield: 6686.5000809903504
+      Error: 799.47093723595356
+    - Sample: Lep. fakes
+      Yield: 652.92270900021788
+      Error: 94.592210280288853
+    - Sample: Total
+      Yield: 47754.195064129919
+      Error: 364.85975658487882
+    - Data: Data
+      Yield: 47767
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 14792.496940837238
+      Error: 740.10325248591005
+    - Sample: t#bar{t}#gamma decay
+      Yield: 14540.59586032934
+      Error: 546.84153417858283
+    - Sample: "h-fake #gamma"
+      Yield: 3913.6990945331872
+      Error: 958.4517154211344
+    - Sample: "e-fake #gamma"
+      Yield: 7167.9788713448688
+      Error: 698.74015166660843
+    - Sample: "Other #gamma"
+      Yield: 6685.9096793843692
+      Error: 799.07119853237009
+    - Sample: Lep. fakes
+      Yield: 652.92270900023539
+      Error: 94.592210280279133
+    - Sample: Total
+      Yield: 47753.603155429235
+      Error: 364.72696256662817
+    - Data: Data
+      Yield: 47767
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 14792.498285666261
+      Error: 740.10163273993192
+    - Sample: t#bar{t}#gamma decay
+      Yield: 14540.597208684829
+      Error: 546.84350979428973
+    - Sample: "h-fake #gamma"
+      Yield: 3913.699094533185
+      Error: 958.45171542113417
+    - Sample: "e-fake #gamma"
+      Yield: 7167.9788713448752
+      Error: 698.74015166660263
+    - Sample: "Other #gamma"
+      Yield: 6685.0109501561674
+      Error: 798.53626708995102
+    - Sample: Lep. fakes
+      Yield: 656.0397977369048
+      Error: 108.33827968150462
+    - Sample: Total
+      Yield: 47755.82420812222
+      Error: 363.11287597380499
+    - Data: Data
+      Yield: 47767
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 14792.498730938325
+      Error: 740.10062928711477
+    - Sample: t#bar{t}#gamma decay
+      Yield: 14540.596908956017
+      Error: 546.84304831116845
+    - Sample: "h-fake #gamma"
+      Yield: 3913.6989177560954
+      Error: 958.45165406004617
+    - Sample: "e-fake #gamma"
+      Yield: 7167.9788713448715
+      Error: 698.74015166660206
+    - Sample: "Other #gamma"
+      Yield: 6685.6965972391536
+      Error: 798.95800035131231
+    - Sample: Lep. fakes
+      Yield: 655.0502507426711
+      Error: 101.35873506150003
+    - Sample: Total
+      Yield: 47755.520276977135
+      Error: 363.59959670304846
+    - Data: Data
+      Yield: 47767
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 14792.497870609273
+      Error: 740.10129230552957
+    - Sample: t#bar{t}#gamma decay
+      Yield: 14540.596524600827
+      Error: 546.84250065155629
+    - Sample: "h-fake #gamma"
+      Yield: 3913.6990945331863
+      Error: 958.45171542113326
+    - Sample: "e-fake #gamma"
+      Yield: 7167.9788713448725
+      Error: 698.74015166660104
+    - Sample: "Other #gamma"
+      Yield: 6687.3282058152026
+      Error: 799.98128610903348
+    - Sample: Lep. fakes
+      Yield: 652.72464518491438
+      Error: 92.436319558415292
+    - Sample: Total
+      Yield: 47754.825212088275
+      Error: 365.07353781294449
+    - Data: Data
+      Yield: 47767
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 14792.496826681525
+      Error: 740.10337828025695
+    - Sample: t#bar{t}#gamma decay
+      Yield: 14540.596617164303
+      Error: 546.84266492796485
+    - Sample: "h-fake #gamma"
+      Yield: 3913.6990945331872
+      Error: 958.45171542113383
+    - Sample: "e-fake #gamma"
+      Yield: 7167.978871344877
+      Error: 698.74015166660092
+    - Sample: "Other #gamma"
+      Yield: 6684.9573611528713
+      Error: 798.54378544753354
+    - Sample: Lep. fakes
+      Yield: 652.92270900023698
+      Error: 94.592210280253482
+    - Sample: Total
+      Yield: 47752.651479877
+      Error: 364.43890313217918
+    - Data: Data
+      Yield: 47767
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 14792.496810892804
+      Error: 740.10336963368172
+    - Sample: t#bar{t}#gamma decay
+      Yield: 14540.596640943888
+      Error: 546.84270731270885
+    - Sample: "h-fake #gamma"
+      Yield: 3913.6990945331841
+      Error: 958.45171542113462
+    - Sample: "e-fake #gamma"
+      Yield: 7167.9788713448761
+      Error: 698.74015166659922
+    - Sample: "Other #gamma"
+      Yield: 6685.3985204452665
+      Error: 798.82125492795012
+    - Sample: Lep. fakes
+      Yield: 652.92270900023834
+      Error: 94.59221028025047
+    - Sample: Total
+      Yield: 47753.092647160265
+      Error: 364.53126618772291
+    - Data: Data
+      Yield: 47767
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 14792.498101353856
+      Error: 740.10192863829752
+    - Sample: t#bar{t}#gamma decay
+      Yield: 14540.596787044891
+      Error: 546.84287821659393
+    - Sample: "h-fake #gamma"
+      Yield: 3913.6992019206054
+      Error: 958.45158534122891
+    - Sample: "e-fake #gamma"
+      Yield: 7167.9813242656601
+      Error: 698.740276754511
+    - Sample: "Other #gamma"
+      Yield: 6686.9368817587856
+      Error: 799.59203733385357
+    - Sample: Lep. fakes
+      Yield: 652.55639117602459
+      Error: 93.172947480154207
+    - Sample: Total
+      Yield: 47754.268687519827
+      Error: 364.49426831780386
+    - Data: Data
+      Yield: 47767
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 14792.496849338771
+      Error: 740.10339231117973
+    - Sample: t#bar{t}#gamma decay
+      Yield: 14540.595871141644
+      Error: 546.84154362352911
+    - Sample: "h-fake #gamma"
+      Yield: 3913.6990945331859
+      Error: 958.45171542113212
+    - Sample: "e-fake #gamma"
+      Yield: 7167.9788713448679
+      Error: 698.74015166660274
+    - Sample: "Other #gamma"
+      Yield: 6686.1477020359407
+      Error: 799.22776639027643
+    - Sample: Lep. fakes
+      Yield: 652.92270900022891
+      Error: 94.592210280279275
+    - Sample: Total
+      Yield: 47753.841097394645
+      Error: 364.73636678544625
+    - Data: Data
+      Yield: 47767
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 14792.496812970148
+      Error: 740.10342636276675
+    - Sample: t#bar{t}#gamma decay
+      Yield: 14540.595838709829
+      Error: 546.84150418125148
+    - Sample: "h-fake #gamma"
+      Yield: 3913.6990945331836
+      Error: 958.45171542113428
+    - Sample: "e-fake #gamma"
+      Yield: 7167.978871344877
+      Error: 698.7401516666049
+    - Sample: "Other #gamma"
+      Yield: 6685.9101588767689
+      Error: 799.09280089508979
+    - Sample: Lep. fakes
+      Yield: 652.92270900023186
+      Error: 94.59221028027244
+    - Sample: Total
+      Yield: 47753.603485435036
+      Error: 364.68045164583657
+    - Data: Data
+      Yield: 47767
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 14792.496975611451
+      Error: 740.10317496950256
+    - Sample: t#bar{t}#gamma decay
+      Yield: 14540.59589662331
+      Error: 546.84158405826338
+    - Sample: "h-fake #gamma"
+      Yield: 3913.6990945331895
+      Error: 958.45171542113508
+    - Sample: "e-fake #gamma"
+      Yield: 7167.9788713448688
+      Error: 698.74015166660115
+    - Sample: "Other #gamma"
+      Yield: 6686.4958526559612
+      Error: 799.43730960017331
+    - Sample: Lep. fakes
+      Yield: 653.50604971516384
+      Error: 96.725792688617702
+    - Sample: Total
+      Yield: 47754.772740483953
+      Error: 364.42223815997562
+    - Data: Data
+      Yield: 47767
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 14792.497022816811
+      Error: 740.10313714394965
+    - Sample: t#bar{t}#gamma decay
+      Yield: 14540.595903263005
+      Error: 546.84158914184763
+    - Sample: "h-fake #gamma"
+      Yield: 3913.6990945331813
+      Error: 958.45171542113019
+    - Sample: "e-fake #gamma"
+      Yield: 7167.9788713448752
+      Error: 698.7401516666049
+    - Sample: "Other #gamma"
+      Yield: 6685.9504301365341
+      Error: 799.13084434474501
+    - Sample: Lep. fakes
+      Yield: 652.90801172562351
+      Error: 94.5329595264256
+    - Sample: Total
+      Yield: 47753.629333820012
+      Error: 364.66751907613724
+    - Data: Data
+      Yield: 47767
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 14792.500437732777
+      Error: 740.0988528113304
+    - Sample: t#bar{t}#gamma decay
+      Yield: 14540.597520674053
+      Error: 546.8438795598754
+    - Sample: "h-fake #gamma"
+      Yield: 3913.695679348778
+      Error: 958.45026189293901
+    - Sample: "e-fake #gamma"
+      Yield: 7167.9790976272961
+      Error: 698.74059658103215
+    - Sample: "Other #gamma"
+      Yield: 6686.243120597007
+      Error: 799.2773681889322
+    - Sample: Lep. fakes
+      Yield: 652.92270900023516
+      Error: 94.592210280254974
+    - Sample: Total
+      Yield: 47753.938564980148
+      Error: 364.88282983300172
+    - Data: Data
+      Yield: 47767
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 14792.501114557535
+      Error: 740.09783569511364
+    - Sample: t#bar{t}#gamma decay
+      Yield: 14540.598990566923
+      Error: 546.84602289252211
+    - Sample: "h-fake #gamma"
+      Yield: 3913.7049736637236
+      Error: 958.4494240795068
+    - Sample: "e-fake #gamma"
+      Yield: 7167.9793576862412
+      Error: 698.73803727190682
+    - Sample: "Other #gamma"
+      Yield: 6686.6576287591333
+      Error: 799.5360021091675
+    - Sample: Lep. fakes
+      Yield: 653.38294897729338
+      Error: 95.539051112460342
+    - Sample: Total
+      Yield: 47754.825014210845
+      Error: 364.56144242191391
+    - Data: Data
+      Yield: 47767
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 14792.503969990938
+      Error: 740.09340129466068
+    - Sample: t#bar{t}#gamma decay
+      Yield: 14540.600337206906
+      Error: 546.84798247412664
+    - Sample: "h-fake #gamma"
+      Yield: 3913.7098372113555
+      Error: 958.45472268494257
+    - Sample: "e-fake #gamma"
+      Yield: 7167.9782374564138
+      Error: 698.73829742569637
+    - Sample: "Other #gamma"
+      Yield: 6684.6565744509844
+      Error: 798.36537970696918
+    - Sample: Lep. fakes
+      Yield: 652.79468457826738
+      Error: 93.198503272255508
+    - Sample: Total
+      Yield: 47752.243640894871
+      Error: 364.45475849585245
+    - Data: Data
+      Yield: 47767
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 14792.503916615169
+      Error: 740.09340453292623
+    - Sample: t#bar{t}#gamma decay
+      Yield: 14540.600372392364
+      Error: 546.84803722070512
+    - Sample: "h-fake #gamma"
+      Yield: 3913.7141073565494
+      Error: 958.45584268004109
+    - Sample: "e-fake #gamma"
+      Yield: 7167.9791786570304
+      Error: 698.74015115587895
+    - Sample: "Other #gamma"
+      Yield: 6684.5768457125205
+      Error: 798.32393574337766
+    - Sample: Lep. fakes
+      Yield: 654.33903217583884
+      Error: 98.826259257221352
+    - Sample: Total
+      Yield: 47753.713452909484
+      Error: 363.53060877836896
+    - Data: Data
+      Yield: 47767
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 14792.504981178679
+      Error: 740.09112492089821
+    - Sample: t#bar{t}#gamma decay
+      Yield: 14540.600112364988
+      Error: 546.84771966788401
+    - Sample: "h-fake #gamma"
+      Yield: 3913.6992566828972
+      Error: 958.45047931275678
+    - Sample: "e-fake #gamma"
+      Yield: 7167.9788713448734
+      Error: 698.74015166660365
+    - Sample: "Other #gamma"
+      Yield: 6685.6867023272744
+      Error: 798.9390226607029
+    - Sample: Lep. fakes
+      Yield: 652.82164590744878
+      Error: 93.491961141519383
+    - Sample: Total
+      Yield: 47753.29156980617
+      Error: 364.60026575515803
+    - Data: Data
+      Yield: 47767
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 14792.497250064349
+      Error: 740.10286297666903
+    - Sample: t#bar{t}#gamma decay
+      Yield: 14540.596112807632
+      Error: 546.84189121295424
+    - Sample: "h-fake #gamma"
+      Yield: 3913.7079157267526
+      Error: 958.46157498286414
+    - Sample: "e-fake #gamma"
+      Yield: 7167.9788448462859
+      Error: 698.74014802384147
+    - Sample: "Other #gamma"
+      Yield: 6685.7845976230583
+      Error: 799.01484220944019
+    - Sample: Lep. fakes
+      Yield: 652.8721337826513
+      Error: 94.041567317803313
+    - Sample: Total
+      Yield: 47753.436854850726
+      Error: 364.76016722013998
+    - Data: Data
+      Yield: 47767
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 14792.49693689276
+      Error: 740.10326562198009
+    - Sample: t#bar{t}#gamma decay
+      Yield: 14540.59590374662
+      Error: 546.84158917338675
+    - Sample: "h-fake #gamma"
+      Yield: 3913.6990945331854
+      Error: 958.45171542113201
+    - Sample: "e-fake #gamma"
+      Yield: 7167.978871344877
+      Error: 698.74015166660354
+    - Sample: "Other #gamma"
+      Yield: 6687.0132306494061
+      Error: 799.79589231779562
+    - Sample: Lep. fakes
+      Yield: 652.27133071787171
+      Error: 90.839744332223702
+    - Sample: Total
+      Yield: 47754.055367884714
+      Error: 365.47620676958007
+    - Data: Data
+      Yield: 47767
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 14792.500485451848
+      Error: 740.09878124227907
+    - Sample: t#bar{t}#gamma decay
+      Yield: 14540.597586231963
+      Error: 546.84397021218069
+    - Sample: "h-fake #gamma"
+      Yield: 3913.6978113291157
+      Error: 958.44506220578489
+    - Sample: "e-fake #gamma"
+      Yield: 7167.9788713448725
+      Error: 698.7401516666024
+    - Sample: "Other #gamma"
+      Yield: 6686.8042698630716
+      Error: 799.64429381097716
+    - Sample: Lep. fakes
+      Yield: 652.92270900023118
+      Error: 94.592210280260957
+    - Sample: Total
+      Yield: 47754.501733221099
+      Error: 364.84976435248012
+    - Data: Data
+      Yield: 47767
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 14792.501680222762
+      Error: 740.09691593843684
+    - Sample: t#bar{t}#gamma decay
+      Yield: 14540.599253147609
+      Error: 546.84639536782186
+    - Sample: "h-fake #gamma"
+      Yield: 3913.6941840710447
+      Error: 958.44535626106619
+    - Sample: "e-fake #gamma"
+      Yield: 7167.9801022364791
+      Error: 698.74016853100704
+    - Sample: "Other #gamma"
+      Yield: 6686.8806636337067
+      Error: 799.6968034181599
+    - Sample: Lep. fakes
+      Yield: 652.92270900023482
+      Error: 94.592210280253212
+    - Sample: Total
+      Yield: 47754.578592311838
+      Error: 364.91263649184447
+    - Data: Data
+      Yield: 47767
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 14792.503858667551
+      Error: 740.09369194174417
+    - Sample: t#bar{t}#gamma decay
+      Yield: 14540.6002415569
+      Error: 546.84783934540894
+    - Sample: "h-fake #gamma"
+      Yield: 3913.7018905181067
+      Error: 958.45292997513991
+    - Sample: "e-fake #gamma"
+      Yield: 7167.9804234388193
+      Error: 698.73901895283132
+    - Sample: "Other #gamma"
+      Yield: 6684.1526731567137
+      Error: 798.03870049007696
+    - Sample: Lep. fakes
+      Yield: 652.92270900023209
+      Error: 94.59221028025334
+    - Sample: Total
+      Yield: 47751.861796338322
+      Error: 364.31749465766688
+    - Data: Data
+      Yield: 47767
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 14792.50341759428
+      Error: 740.09424210641987
+    - Sample: t#bar{t}#gamma decay
+      Yield: 14540.600173705308
+      Error: 546.8477424654202
+    - Sample: "h-fake #gamma"
+      Yield: 3913.7014748727843
+      Error: 958.45373390902728
+    - Sample: "e-fake #gamma"
+      Yield: 7167.9788713448706
+      Error: 698.74015166660104
+    - Sample: "Other #gamma"
+      Yield: 6684.5714707695588
+      Error: 798.13329235017716
+    - Sample: Lep. fakes
+      Yield: 652.61168084884127
+      Error: 91.290984793332356
+    - Sample: Total
+      Yield: 47751.967089135644
+      Error: 364.48101134872138
+    - Data: Data
+      Yield: 47767
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 14792.49667981411
+      Error: 740.10334630769933
+    - Sample: t#bar{t}#gamma decay
+      Yield: 14540.595718286637
+      Error: 546.84134287487757
+    - Sample: "h-fake #gamma"
+      Yield: 3913.6990945331863
+      Error: 958.45171542113667
+    - Sample: "e-fake #gamma"
+      Yield: 7167.9788713448706
+      Error: 698.74015166659547
+    - Sample: "Other #gamma"
+      Yield: 6685.4401406743063
+      Error: 798.78796496400093
+    - Sample: Lep. fakes
+      Yield: 652.92270900022265
+      Error: 94.592210280301941
+    - Sample: Total
+      Yield: 47753.133213653331
+      Error: 364.52477710209496
+    - Data: Data
+      Yield: 47767
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 14792.498978077734
+      Error: 740.09950892135885
+    - Sample: t#bar{t}#gamma decay
+      Yield: 14540.596078498662
+      Error: 546.84191220690468
+    - Sample: "h-fake #gamma"
+      Yield: 3913.6992107818546
+      Error: 958.45180960826349
+    - Sample: "e-fake #gamma"
+      Yield: 7167.9191519958804
+      Error: 698.72664243292445
+    - Sample: "Other #gamma"
+      Yield: 6686.2920637244042
+      Error: 799.40883549166574
+    - Sample: Lep. fakes
+      Yield: 652.81690516872038
+      Error: 93.866654594101576
+    - Sample: Total
+      Yield: 47753.822388247245
+      Error: 364.79835551478737
+    - Data: Data
+      Yield: 47767
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 14792.499552360068
+      Error: 740.10007870347818
+    - Sample: t#bar{t}#gamma decay
+      Yield: 14540.596502639261
+      Error: 546.84243426788873
+    - Sample: "h-fake #gamma"
+      Yield: 3913.6986659962017
+      Error: 958.4522575124538
+    - Sample: "e-fake #gamma"
+      Yield: 7167.9788713448897
+      Error: 698.74015166660604
+    - Sample: "Other #gamma"
+      Yield: 6684.0338786668663
+      Error: 797.99574339770083
+    - Sample: Lep. fakes
+      Yield: 658.8374317139037
+      Error: 122.63141744103054
+    - Sample: Total
+      Yield: 47757.644902721186
+      Error: 363.4413765100395
+    - Data: Data
+      Yield: 47767
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 14792.497940712461
+      Error: 740.10097698510845
+    - Sample: t#bar{t}#gamma decay
+      Yield: 14540.595873780068
+      Error: 546.84156461191878
+    - Sample: "h-fake #gamma"
+      Yield: 3913.6991212227153
+      Error: 958.45172407886321
+    - Sample: "e-fake #gamma"
+      Yield: 7167.9788713448743
+      Error: 698.74015166659967
+    - Sample: "Other #gamma"
+      Yield: 6685.4631049026002
+      Error: 798.913450954822
+    - Sample: Lep. fakes
+      Yield: 652.92270900023289
+      Error: 94.592210280255799
+    - Sample: Total
+      Yield: 47753.157620962957
+      Error: 364.75283084825929
+    - Data: Data
+      Yield: 47767
+- Region: ""
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 14792.497278770854
+      Error: 740.1028825560511
+    - Sample: t#bar{t}#gamma decay
+      Yield: 14540.596081544847
+      Error: 546.84183540846539
+    - Sample: "h-fake #gamma"
+      Yield: 3913.6990945331891
+      Error: 958.45171542113678
+    - Sample: "e-fake #gamma"
+      Yield: 7167.9788713448761
+      Error: 698.74015166660149
+    - Sample: "Other #gamma"
+      Yield: 6686.4881511548592
+      Error: 799.47977603546371
+    - Sample: Lep. fakes
+      Yield: 652.92270900023686
+      Error: 94.592210280251706
+    - Sample: Total
+      Yield: 47754.182186348866
+      Error: 364.9301328484562
+    - Data: Data
+      Yield: 47767

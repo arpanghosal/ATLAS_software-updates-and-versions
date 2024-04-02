@@ -1,0 +1,1 @@
+JET_EtaIntercalibration_NonClosure_negEta   0.041373 +0.999609 -0.999558  -0.000260692   0.00029551  -0.000260811   0.000295648 

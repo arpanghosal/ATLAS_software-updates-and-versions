@@ -1,0 +1,20 @@
+<!--
+This xml file created automatically on: 
+2024-2-22
+-->
+<!DOCTYPE Combination  SYSTEM 'HistFactorySchema.dtd'>
+
+<Combination OutputFilePrefix="ttgamma_4_70_0_ljets_fit_4classes_syst_v12_unblind_1NF_full_unblind/RooStats/ttgamma_4_70_0_ljets_fit_4classes_syst_v12_unblind_1NF_full_unblind" >
+
+
+  <Input>./ttgamma_4_70_0_ljets_fit_4classes_syst_v12_unblind_1NF_full_unblind/RooStats//ttgamma_4_70_0_ljets_fit_4classes_syst_v12_unblind_1NF_full_unblind_SR.xml</Input>
+  <Input>./ttgamma_4_70_0_ljets_fit_4classes_syst_v12_unblind_1NF_full_unblind/RooStats//ttgamma_4_70_0_ljets_fit_4classes_syst_v12_unblind_1NF_full_unblind_CR_tty_dec.xml</Input>
+  <Input>./ttgamma_4_70_0_ljets_fit_4classes_syst_v12_unblind_1NF_full_unblind/RooStats//ttgamma_4_70_0_ljets_fit_4classes_syst_v12_unblind_1NF_full_unblind_CR_fakes.xml</Input>
+  <Input>./ttgamma_4_70_0_ljets_fit_4classes_syst_v12_unblind_1NF_full_unblind/RooStats//ttgamma_4_70_0_ljets_fit_4classes_syst_v12_unblind_1NF_full_unblind_CR_photon.xml</Input>
+
+  <Measurement Name="ttgamma_4_70_0_ljets_fit_4classes_syst_v12_unblind_1NF_full_unblind" Lumi="1" LumiRelErr="0.1" ExportOnly="True"  >
+    <POI>mu_tty</POI>  
+    <ParamSetting Const="True">Lumi</ParamSetting>
+  </Measurement> 
+
+</Combination>

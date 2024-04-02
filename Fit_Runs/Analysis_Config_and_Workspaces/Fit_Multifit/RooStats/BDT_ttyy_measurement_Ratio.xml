@@ -1,0 +1,21 @@
+<!--
+This xml file created automatically on: 
+2024-2-23
+-->
+<!DOCTYPE Combination  SYSTEM 'HistFactorySchema.dtd'>
+
+<Combination OutputFilePrefix="BDT_ttyy_measurement_Ratio/RooStats/BDT_ttyy_measurement_Ratio" >
+
+
+  <Input>././Fit_Multifit/RooStats//BDT_ttyy_measurement_Ratio_BDT_Output.xml</Input>
+  <Input>././Fit_Multifit/RooStats//BDT_ttyy_measurement_Ratio_SR.xml</Input>
+  <Input>././Fit_Multifit/RooStats//BDT_ttyy_measurement_Ratio_CR_tty_dec.xml</Input>
+  <Input>././Fit_Multifit/RooStats//BDT_ttyy_measurement_Ratio_CR_fakes.xml</Input>
+  <Input>././Fit_Multifit/RooStats//BDT_ttyy_measurement_Ratio_CR_photon.xml</Input>
+
+  <Measurement Name="BDT_ttyy_measurement_Ratio" Lumi="1" LumiRelErr="0.1" ExportOnly="True"  >
+    <POI>mu_ttyy mu_tty mu_ttyy mu_tty</POI>  
+    <ParamSetting Const="True">Lumi</ParamSetting>
+  </Measurement> 
+
+</Combination>

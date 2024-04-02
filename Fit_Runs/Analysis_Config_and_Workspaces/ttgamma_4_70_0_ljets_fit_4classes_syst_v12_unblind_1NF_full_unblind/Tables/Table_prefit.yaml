@@ -1,0 +1,92 @@
+- Region: SR t#bar{t}#gamma production
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 2773.627292234627
+      Error: 194.90961342084157
+    - Sample: t#bar{t}#gamma decay
+      Yield: 214.23078641862662
+      Error: 83.570872599285806
+    - Sample: "h-fake #gamma"
+      Yield: 122.47969203894644
+      Error: 67.941562296860653
+    - Sample: "e-fake #gamma"
+      Yield: 170.27017753249604
+      Error: 37.736668009559011
+    - Sample: "Other #gamma"
+      Yield: 460.36458906924679
+      Error: 137.87568261709691
+    - Sample: Lep. fakes
+      Yield: 56.113553321685274
+      Error: 20.422438393861558
+    - Sample: Total
+      Yield: 3797.0860906156277
+      Error: 312.59396296570424
+- Region: CR t#bar{t}#gamma decay
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 4179.6202329165926
+      Error: 219.55858149729437
+    - Sample: t#bar{t}#gamma decay
+      Yield: 10137.819406786573
+      Error: 2216.2578790283769
+    - Sample: "h-fake #gamma"
+      Yield: 1565.9653620798942
+      Error: 475.7248780824516
+    - Sample: "e-fake #gamma"
+      Yield: 1466.852340269046
+      Error: 284.22062671653293
+    - Sample: "Other #gamma"
+      Yield: 2049.5644032466435
+      Error: 459.19677922018832
+    - Sample: Lep. fakes
+      Yield: 106.32386984218456
+      Error: 77.568513818144055
+    - Sample: Total
+      Yield: 19506.145615140937
+      Error: 2510.8601850576656
+- Region: "CR fake #gamma"
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 2255.3459532598431
+      Error: 187.84801782222709
+    - Sample: t#bar{t}#gamma decay
+      Yield: 710.42645440805211
+      Error: 223.19323167415848
+    - Sample: "h-fake #gamma"
+      Yield: 721.87853897871662
+      Error: 286.74254870890002
+    - Sample: "e-fake #gamma"
+      Yield: 3318.533504075122
+      Error: 368.69288536841731
+    - Sample: "Other #gamma"
+      Yield: 910.92459353485185
+      Error: 249.44707565320539
+    - Sample: Lep. fakes
+      Yield: 131.45778420448369
+      Error: 35.391600102883785
+    - Sample: Total
+      Yield: 8048.5668284610692
+      Error: 786.00679525744374
+- Region: "CR other #gamma"
+  Samples:
+    - Sample: t#bar{t}#gamma production
+      Yield: 3238.1148570782088
+      Error: 214.55932401900159
+    - Sample: t#bar{t}#gamma decay
+      Yield: 2927.8082597455232
+      Error: 671.71599420484301
+    - Sample: "h-fake #gamma"
+      Yield: 1152.6961959410794
+      Error: 399.42239815711326
+    - Sample: "e-fake #gamma"
+      Yield: 1966.1204873731726
+      Error: 320.04415876830507
+    - Sample: "Other #gamma"
+      Yield: 2917.5336830470546
+      Error: 882.87959090032143
+    - Sample: Lep. fakes
+      Yield: 348.09540649852778
+      Error: 71.937244446643476
+    - Sample: Total
+      Yield: 12550.368889683567
+      Error: 1453.0185412029821

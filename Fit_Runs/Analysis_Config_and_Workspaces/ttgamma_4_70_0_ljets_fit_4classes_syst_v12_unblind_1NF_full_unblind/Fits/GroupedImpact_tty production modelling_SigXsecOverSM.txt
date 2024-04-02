@@ -1,0 +1,1 @@
+tty production modelling    0.0492199  ( +0.0521077, -0.0475705 )
