@@ -1,4 +1,4 @@
-#This script is by Jan (untested)
+// This script is by Jan (untested)
 
     #include<glob.h>
 
