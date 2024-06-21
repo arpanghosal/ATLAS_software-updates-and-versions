@@ -1,0 +1,8 @@
+21.06.2024
+
+How to run the root injection script:
+Once you have the minintuples stores, you need to first setup the environment. In home directory is the file ~/SetupInjection.sh to setup the relevant paths.
+Then just do: 
+$ python3 rootinject.py <inp directory path with root files/minintuples for which bdt scores will be calculated>  <output_dir>
+
+v0 faulty_inject.py had a major flaw -> the try block was inside the tree iter, which makes less sense because you want try to be outside. 
