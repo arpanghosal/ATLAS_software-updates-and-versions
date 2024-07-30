@@ -1,0 +1,1104 @@
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16a_TOPQ1_Vgamma.merged.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16a_TOPQ1_Vgamma.merged.root:
+weight_mc: Sum=780.6405148665563, Average=0.09865291480684396
+weight_pileup: Sum=7891.732114361061, Average=0.997312285398845
+weight_jvt: Sum=7896.854421317577, Average=0.9979596134610865
+weight_leptonSF: Sum=7495.805148988962, Average=0.9472772840880781
+weight_photonSF: Sum=8267.554556846619, Average=1.0448065912860633
+weight_bTagSF_DL1r_Continuous: Sum=7924.011430978775, Average=1.0013915621102965
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16a_TOPQ1_Wgamma.merged.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16a_TOPQ1_Wgamma.merged.root:
+weight_mc: Sum=261.228976726532, Average=0.7506579790992298
+weight_pileup: Sum=348.95474757481134, Average=1.0027435275138257
+weight_jvt: Sum=347.6133001446724, Average=0.9988887935191736
+weight_leptonSF: Sum=325.69402265548706, Average=0.935902363952549
+weight_photonSF: Sum=346.44756829738617, Average=0.995538989360305
+weight_bTagSF_DL1r_Continuous: Sum=348.4133154153824, Average=1.0011876879752368
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16a_TOPQ1_Wjets.merged.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16a_TOPQ1_Wjets.merged.root:
+weight_mc: Sum=14.0, Average=0.7777777777777778
+weight_pileup: Sum=17.42818981409073, Average=0.9682327674494849
+weight_jvt: Sum=17.807416796684265, Average=0.9893009331491258
+weight_leptonSF: Sum=16.875069499015808, Average=0.9375038610564338
+weight_photonSF: Sum=17.641290724277496, Average=0.9800717069043053
+weight_bTagSF_DL1r_Continuous: Sum=18.343526601791382, Average=1.0190848112106323
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16a_TOPQ1_Wty_nominal.merged.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16a_TOPQ1_Wty_nominal.merged.root:
+weight_mc: Sum=0.08016220767785853, Average=2.3681597541464855e-05
+weight_pileup: Sum=3438.8910561589582, Average=1.015920548348289
+weight_jvt: Sum=3377.822492659092, Average=0.9978796137840744
+weight_leptonSF: Sum=3202.6347785294056, Average=0.946125488487269
+weight_photonSF: Sum=3320.601551219821, Average=0.9809753474800061
+weight_bTagSF_DL1r_Continuous: Sum=3385.5016201734543, Average=1.000148189120666
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16a_TOPQ1_Zgamma.merged.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16a_TOPQ1_Zgamma.merged.root:
+weight_mc: Sum=4370.7218635082245, Average=1.0001651861574885
+weight_pileup: Sum=4408.905989637329, Average=1.0089029724570546
+weight_jvt: Sum=4367.141952991486, Average=0.9993459846662438
+weight_leptonSF: Sum=4094.5035103559494, Average=0.9369573250242447
+weight_photonSF: Sum=4396.57202655077, Average=1.0060805552747758
+weight_bTagSF_DL1r_Continuous: Sum=4400.0183609128, Average=1.0068691901402287
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16a_TOPQ1_Zjets.merged.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16a_TOPQ1_Zjets.merged.root:
+weight_mc: Sum=113.16937410831451, Average=0.6817432175199669
+weight_pileup: Sum=164.5334403514862, Average=0.9911653033222061
+weight_jvt: Sum=166.22378355264664, Average=1.0013480936906425
+weight_leptonSF: Sum=155.89569276571274, Average=0.9391306793115225
+weight_photonSF: Sum=163.51248335838318, Average=0.9850149599902601
+weight_bTagSF_DL1r_Continuous: Sum=166.7114068865776, Average=1.004285583654082
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16a_TOPQ1_diboson.merged.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16a_TOPQ1_diboson.merged.root:
+weight_mc: Sum=262.239919019863, Average=0.22903049696057906
+weight_pileup: Sum=1159.9657305088695, Average=1.0130705069946457
+weight_jvt: Sum=1145.8570873737335, Average=1.000748547924658
+weight_leptonSF: Sum=1071.2864635586739, Average=0.9356213655534269
+weight_photonSF: Sum=1123.615559220314, Average=0.9813236325068245
+weight_bTagSF_DL1r_Continuous: Sum=1148.5085927248, Average=1.0030642731220962
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16a_TOPQ1_new_ttgamma_nominal410389.1.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16a_TOPQ1_new_ttgamma_nominal410389.1.root:
+weight_mc: Sum=1.2444563315366395, Average=0.0008414173979287623
+weight_pileup: Sum=1498.778359264994, Average=1.0133727919303543
+weight_jvt: Sum=1475.0420461297035, Average=0.9973238986678185
+weight_leptonSF: Sum=1388.5695694088936, Average=0.9388570449012127
+weight_photonSF: Sum=1445.6144324541092, Average=0.9774269320176533
+weight_bTagSF_DL1r_Continuous: Sum=1481.1394724845886, Average=1.0014465669266996
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16a_TOPQ1_overlap_singletop_Wt_inclusive_DR.merged.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16a_TOPQ1_overlap_singletop_Wt_inclusive_DR.merged.root:
+weight_mc: Sum=38.06700134277344, Average=38.06700134277344
+weight_pileup: Sum=0.8099275827407837, Average=0.8099275827407837
+weight_jvt: Sum=0.9899740219116211, Average=0.9899740219116211
+weight_leptonSF: Sum=0.9153319597244263, Average=0.9153319597244263
+weight_photonSF: Sum=0.9765892028808594, Average=0.9765892028808594
+weight_bTagSF_DL1r_Continuous: Sum=0.992900013923645, Average=0.992900013923645
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16a_TOPQ1_singletop_Wt_inclusive_DR.merged.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16a_TOPQ1_singletop_Wt_inclusive_DR.merged.root:
+weight_mc: Sum=2931.5320167541504, Average=38.07184437343052
+weight_pileup: Sum=78.53275269269943, Average=1.0199058791259668
+weight_jvt: Sum=77.02019953727722, Average=1.0002623316529509
+weight_leptonSF: Sum=71.69087845087051, Average=0.9310503694918248
+weight_photonSF: Sum=74.80232852697372, Average=0.9714588120386198
+weight_bTagSF_DL1r_Continuous: Sum=76.09753847122192, Average=0.9882797204054795
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16a_TOPQ1_singletop_schan.merged.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16a_TOPQ1_singletop_schan.merged.root:
+weight_mc: Sum=13.177600026130676, Average=1.6472000032663345
+weight_pileup: Sum=7.765329599380493, Average=0.9706661999225616
+weight_jvt: Sum=7.940731585025787, Average=0.9925914481282234
+weight_leptonSF: Sum=7.7191078662872314, Average=0.9648884832859039
+weight_photonSF: Sum=8.069409251213074, Average=1.0086761564016342
+weight_bTagSF_DL1r_Continuous: Sum=8.127242922782898, Average=1.0159053653478622
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16a_TOPQ1_singletop_tchan.merged.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16a_TOPQ1_singletop_tchan.merged.root:
+weight_mc: Sum=1274.0026874542236, Average=31.073236279371308
+weight_pileup: Sum=40.11569779779529, Average=0.9784316536047633
+weight_jvt: Sum=40.63748097419739, Average=0.9911580725413996
+weight_leptonSF: Sum=38.260018050670624, Average=0.9331711719675762
+weight_photonSF: Sum=39.38491588830948, Average=0.9606077045929141
+weight_bTagSF_DL1r_Continuous: Sum=41.43778723478317, Average=1.010677737433736
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16a_TOPQ1_ttH346189.1.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16a_TOPQ1_ttH346189.1.root:
+weight_mc: Sum=55876.22611874342, Average=0.464246347333755
+weight_pileup: Sum=121335.727456511, Average=1.0081151177436751
+weight_jvt: Sum=120260.11397653818, Average=0.9991784077346786
+weight_leptonSF: Sum=112690.08799301833, Average=0.9362830199072635
+weight_photonSF: Sum=119581.02805326134, Average=0.9935362378655633
+weight_bTagSF_DL1r_Continuous: Sum=120570.29432404041, Average=1.0017555340609379
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16a_TOPQ1_ttV.merged.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16a_TOPQ1_ttV.merged.root:
+weight_mc: Sum=48.01239547878504, Average=0.10150612151963011
+weight_pileup: Sum=478.7229660078883, Average=1.012099293885599
+weight_jvt: Sum=471.7206162214279, Average=0.9972951717154924
+weight_leptonSF: Sum=445.7120578289032, Average=0.9423087903359476
+weight_photonSF: Sum=471.16282337903976, Average=0.9961159056639318
+weight_bTagSF_DL1r_Continuous: Sum=474.0219107270241, Average=1.002160487794977
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16a_TOPQ1_ttbar_AFII410470.1.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16a_TOPQ1_ttbar_AFII410470.1.root:
+weight_mc: Sum=22814.534912109375, Average=735.9527391003024
+weight_pileup: Sum=30.816609274595976, Average=0.9940841701482573
+weight_jvt: Sum=30.76129525899887, Average=0.9922998470644797
+weight_leptonSF: Sum=29.06411498785019, Average=0.9375520963822642
+weight_photonSF: Sum=29.567072689533234, Average=0.9537765383720398
+weight_bTagSF_DL1r_Continuous: Sum=31.18114548921585, Average=1.0058434028779306
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16a_TOPQ1_ttbar_FS410470.1.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16a_TOPQ1_ttbar_FS410470.1.root:
+weight_mc: Sum=27974.397583007812, Average=736.1683574475741
+weight_pileup: Sum=37.676169633865356, Average=0.9914781482596147
+weight_jvt: Sum=38.14638286828995, Average=1.0038521807444722
+weight_leptonSF: Sum=34.768439531326294, Average=0.9149589350349024
+weight_photonSF: Sum=35.91281580924988, Average=0.9450741002434179
+weight_bTagSF_DL1r_Continuous: Sum=37.8623223900795, Average=0.9963769050020921
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16a_TOPQ1_ttbar_aMC410464.1.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16a_TOPQ1_ttbar_aMC410464.1.root:
+weight_mc: Sum=4059.5594482421875, Average=369.05085893110794
+weight_pileup: Sum=10.8309485912323, Average=0.9846316901120272
+weight_jvt: Sum=10.876283705234528, Average=0.9887530641122297
+weight_leptonSF: Sum=10.333642303943634, Average=0.9394220276312395
+weight_photonSF: Sum=10.535116016864777, Average=0.9577378197149797
+weight_bTagSF_DL1r_Continuous: Sum=11.074616014957428, Average=1.0067832740870388
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16a_TOPQ1_ttbar_hdamp_var410480.1.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16a_TOPQ1_ttbar_hdamp_var410480.1.root:
+weight_mc: Sum=4400.677062988281, Average=733.4461771647135
+weight_pileup: Sum=5.920556306838989, Average=0.9867593844731649
+weight_jvt: Sum=5.926985502243042, Average=0.987830917040507
+weight_leptonSF: Sum=5.876579165458679, Average=0.9794298609097799
+weight_photonSF: Sum=5.988341987133026, Average=0.9980569978555044
+weight_bTagSF_DL1r_Continuous: Sum=6.056878387928009, Average=1.0094797313213348
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16a_TOPQ1_ttbar_pThard1601497.1.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16a_TOPQ1_ttbar_pThard1601497.1.root:
+weight_mc: Sum=16190.712829589844, Average=735.9414922540838
+weight_pileup: Sum=22.13422006368637, Average=1.006100911985744
+weight_jvt: Sum=22.31738418340683, Average=1.0144265537912196
+weight_leptonSF: Sum=20.45968210697174, Average=0.9299855503168973
+weight_photonSF: Sum=21.053186237812042, Average=0.9569630108096383
+weight_bTagSF_DL1r_Continuous: Sum=21.921896159648895, Average=0.9964498254385862
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16a_TOPQ1_ttgamgam_Py8508781.1.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16a_TOPQ1_ttgamgam_Py8508781.1.root:
+weight_mc: Sum=3195.995268171653, Average=0.028083329831742762
+weight_pileup: Sum=114628.52849325642, Average=1.0072451626766759
+weight_jvt: Sum=112970.7083144784, Average=0.9926778348254753
+weight_leptonSF: Sum=106466.99294199795, Average=0.9355294448525354
+weight_photonSF: Sum=111589.6291499883, Average=0.9805422406065541
+weight_bTagSF_DL1r_Continuous: Sum=113751.06570911407, Average=0.9995348644082288
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16a_TOPQ1_ttgamma_LO_dec500800.1.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16a_TOPQ1_ttgamma_LO_dec500800.1.root:
+weight_mc: Sum=5198.43638920784, Average=2.2611728530699606
+weight_pileup: Sum=2340.348295384345, Average=1.0179853394451261
+weight_jvt: Sum=2293.1461665034294, Average=0.997453747935376
+weight_leptonSF: Sum=2150.0381878316402, Average=0.9352058233282472
+weight_photonSF: Sum=2221.808488368988, Average=0.966423874888642
+weight_bTagSF_DL1r_Continuous: Sum=2297.478940665722, Average=0.9993383821947464
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16a_TOPQ1_ttgamma_NLO_prod504554.1.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16a_TOPQ1_ttgamma_NLO_prod504554.1.root:
+weight_mc: Sum=6245.703616142273, Average=2.741748734039628
+weight_pileup: Sum=2281.804489678834, Average=1.0016701008247735
+weight_jvt: Sum=2269.6492057442665, Average=0.9963341552872109
+weight_leptonSF: Sum=2133.5730067789555, Average=0.9365992128090235
+weight_photonSF: Sum=2236.0402289032936, Average=0.9815804341103133
+weight_bTagSF_DL1r_Continuous: Sum=2279.4770455360413, Average=1.0006483957577004
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16a_TOPQ1_ttgammagamma_stat_Py8508781.1.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16a_TOPQ1_ttgammagamma_stat_Py8508781.1.root:
+weight_mc: Sum=3195.995268171653, Average=0.028083329831742762
+weight_pileup: Sum=114628.52849325642, Average=1.0072451626766759
+weight_jvt: Sum=112970.7083144784, Average=0.9926778348254753
+weight_leptonSF: Sum=106466.99294199795, Average=0.9355294448525354
+weight_photonSF: Sum=111589.6291499883, Average=0.9805422406065541
+weight_bTagSF_DL1r_Continuous: Sum=113751.06570911407, Average=0.9995348644082288
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16d_TOPQ1_Vgamma.merged.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16d_TOPQ1_Vgamma.merged.root:
+weight_mc: Sum=807.6555367135625, Average=0.07674415970292307
+weight_pileup: Sum=10411.97779709124, Average=0.9893555489444356
+weight_jvt: Sum=10505.170420110226, Average=0.9982107962856542
+weight_leptonSF: Sum=9979.251295417547, Average=0.9482374853114355
+weight_photonSF: Sum=11129.740111082792, Average=1.0575579733069929
+weight_bTagSF_DL1r_Continuous: Sum=10551.819491565228, Average=1.0026434332540124
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16d_TOPQ1_Wgamma.merged.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16d_TOPQ1_Wgamma.merged.root:
+weight_mc: Sum=368.6632174924016, Average=0.8359710147219991
+weight_pileup: Sum=438.0656922874041, Average=0.9933462410145217
+weight_jvt: Sum=440.1903421282768, Average=0.9981640411072037
+weight_leptonSF: Sum=409.41232857108116, Average=0.9283726271453088
+weight_photonSF: Sum=440.6784059405327, Average=0.9992707617699154
+weight_bTagSF_DL1r_Continuous: Sum=441.57852536439896, Average=1.001311848898864
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16d_TOPQ1_Wjets.merged.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16d_TOPQ1_Wjets.merged.root:
+weight_mc: Sum=10.441744565963745, Average=0.696116304397583
+weight_pileup: Sum=15.540338426828384, Average=1.036022561788559
+weight_jvt: Sum=15.556105852127075, Average=1.0370737234751384
+weight_leptonSF: Sum=13.990002274513245, Average=0.9326668183008829
+weight_photonSF: Sum=14.830764353275299, Average=0.9887176235516866
+weight_bTagSF_DL1r_Continuous: Sum=15.03758019208908, Average=1.0025053461392721
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16d_TOPQ1_Wty_nominal.merged.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16d_TOPQ1_Wty_nominal.merged.root:
+weight_mc: Sum=0.07850670900006662, Average=2.271606163196372e-05
+weight_pileup: Sum=3540.936891166726, Average=1.0245766467496313
+weight_jvt: Sum=3456.1619395017624, Average=1.000046857494723
+weight_leptonSF: Sum=3244.8000762462616, Average=0.9388889109508859
+weight_photonSF: Sum=3415.6638010442257, Average=0.988328646135482
+weight_bTagSF_DL1r_Continuous: Sum=3464.5702728033066, Average=1.0024798243065123
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16d_TOPQ1_Zgamma.merged.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16d_TOPQ1_Zgamma.merged.root:
+weight_mc: Sum=4828.927441716194, Average=0.9995709877284608
+weight_pileup: Sum=4901.029849318322, Average=1.0144959323780423
+weight_jvt: Sum=4826.254710376263, Average=0.9990177417462767
+weight_leptonSF: Sum=4579.589012444019, Average=0.9479588102761373
+weight_photonSF: Sum=4985.344592422247, Average=1.0319487875020177
+weight_bTagSF_DL1r_Continuous: Sum=4849.105632722378, Average=1.0037478022608937
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16d_TOPQ1_Zjets.merged.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16d_TOPQ1_Zjets.merged.root:
+weight_mc: Sum=153.0335949137807, Average=0.6596275642835374
+weight_pileup: Sum=240.5317326001823, Average=1.0367747094835444
+weight_jvt: Sum=234.00617164373398, Average=1.0086472915678188
+weight_leptonSF: Sum=221.7985236942768, Average=0.9560281193718828
+weight_photonSF: Sum=235.79625687003136, Average=1.0163631761639282
+weight_bTagSF_DL1r_Continuous: Sum=233.9863179922104, Average=1.0085617154836655
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16d_TOPQ1_diboson.merged.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16d_TOPQ1_diboson.merged.root:
+weight_mc: Sum=476.9772230805829, Average=0.23473288537430262
+weight_pileup: Sum=2056.6626563472673, Average=1.012137134029167
+weight_jvt: Sum=2036.0455794930458, Average=1.0019909347898848
+weight_leptonSF: Sum=1912.1701120138168, Average=0.9410285984319965
+weight_photonSF: Sum=2035.5785608291626, Average=1.001761102770257
+weight_bTagSF_DL1r_Continuous: Sum=2036.7914620637894, Average=1.0023580029841483
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16d_TOPQ1_new_ttgamma_nominal410389.1.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16d_TOPQ1_new_ttgamma_nominal410389.1.root:
+weight_mc: Sum=1.266319606162142, Average=0.0008414083761874698
+weight_pileup: Sum=1539.7061347290874, Average=1.0230605546372673
+weight_jvt: Sum=1501.1125092506409, Average=0.9974169496681999
+weight_leptonSF: Sum=1405.1504665911198, Average=0.933654795077156
+weight_photonSF: Sum=1486.865152567625, Average=0.987950267486794
+weight_bTagSF_DL1r_Continuous: Sum=1512.496836423874, Average=1.0049812866603813
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16d_TOPQ1_overlap_singletop_Wt_inclusive_DR.merged.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16d_TOPQ1_overlap_singletop_Wt_inclusive_DR.merged.root:
+weight_mc: Sum=38.07400131225586, Average=38.07400131225586
+weight_pileup: Sum=0.8301581144332886, Average=0.8301581144332886
+weight_jvt: Sum=1.0, Average=1.0
+weight_leptonSF: Sum=0.954108476638794, Average=0.954108476638794
+weight_photonSF: Sum=1.0264853239059448, Average=1.0264853239059448
+weight_bTagSF_DL1r_Continuous: Sum=1.0255999565124512, Average=1.0255999565124512
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16d_TOPQ1_singletop_Wt_inclusive_DR.merged.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16d_TOPQ1_singletop_Wt_inclusive_DR.merged.root:
+weight_mc: Sum=2504.9720191955566, Average=36.30394230718198
+weight_pileup: Sum=72.35675270855427, Average=1.0486485899790474
+weight_jvt: Sum=68.99827766418457, Average=0.9999750386113706
+weight_leptonSF: Sum=63.67284369468689, Average=0.9227948361548824
+weight_photonSF: Sum=67.6982644200325, Average=0.9811342669569928
+weight_bTagSF_DL1r_Continuous: Sum=69.97054088115692, Average=1.0140658098718394
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16d_TOPQ1_singletop_schan.merged.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16d_TOPQ1_singletop_schan.merged.root:
+weight_mc: Sum=9.883400082588196, Average=1.6472333470980327
+weight_pileup: Sum=6.328926384449005, Average=1.0548210640748341
+weight_jvt: Sum=5.9480472803115845, Average=0.991341213385264
+weight_leptonSF: Sum=5.462664186954498, Average=0.910444031159083
+weight_photonSF: Sum=5.679056882858276, Average=0.9465094804763794
+weight_bTagSF_DL1r_Continuous: Sum=6.099458813667297, Average=1.0165764689445496
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16d_TOPQ1_singletop_tchan.merged.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16d_TOPQ1_singletop_tchan.merged.root:
+weight_mc: Sum=1433.7006855010986, Average=31.16740620654562
+weight_pileup: Sum=48.10965186357498, Average=1.0458619970342387
+weight_jvt: Sum=45.9103147983551, Average=0.9980503217033718
+weight_leptonSF: Sum=42.234765231609344, Average=0.9181470702523771
+weight_photonSF: Sum=44.285292744636536, Average=0.9627237553181855
+weight_bTagSF_DL1r_Continuous: Sum=46.6729930639267, Average=1.0146302839984065
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16d_TOPQ1_ttH346189.1.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16d_TOPQ1_ttH346189.1.root:
+weight_mc: Sum=60458.39289969206, Average=0.4662876691914334
+weight_pileup: Sum=132431.47097485187, Average=1.021382788505633
+weight_jvt: Sum=129639.81644278765, Average=0.9998520460807784
+weight_leptonSF: Sum=120413.33252164721, Average=0.9286924357094164
+weight_photonSF: Sum=129222.2227640748, Average=0.996631338850946
+weight_bTagSF_DL1r_Continuous: Sum=130065.5586283803, Average=1.003135598981793
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16d_TOPQ1_ttV.merged.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16d_TOPQ1_ttV.merged.root:
+weight_mc: Sum=26.90192784368992, Average=0.06609810281004894
+weight_pileup: Sum=415.5943805873394, Average=1.021116414219507
+weight_jvt: Sum=407.83560782670975, Average=1.0020530904833163
+weight_leptonSF: Sum=383.33320900797844, Average=0.9418506363832394
+weight_photonSF: Sum=410.5072503089905, Average=1.0086173226265123
+weight_bTagSF_DL1r_Continuous: Sum=407.9458359479904, Average=1.0023239212481336
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16d_TOPQ1_ttbar_AFII410470.1.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16d_TOPQ1_ttbar_AFII410470.1.root:
+weight_mc: Sum=39011.24981689453, Average=736.0613172998968
+weight_pileup: Sum=54.61180702596903, Average=1.0304114533201703
+weight_jvt: Sum=52.91869401931763, Average=0.9984659248927854
+weight_leptonSF: Sum=49.41161689162254, Average=0.9322946583325008
+weight_photonSF: Sum=51.823394149541855, Average=0.9777998896139972
+weight_bTagSF_DL1r_Continuous: Sum=53.018016040325165, Average=1.000339925289154
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16d_TOPQ1_ttbar_FS410470.1.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16d_TOPQ1_ttbar_FS410470.1.root:
+weight_mc: Sum=32387.736694335938, Average=704.0812324855639
+weight_pileup: Sum=43.48342500254512, Average=0.9452918478814156
+weight_jvt: Sum=45.73705118894577, Average=0.994283721498821
+weight_leptonSF: Sum=43.30469191074371, Average=0.9414063458857329
+weight_photonSF: Sum=46.070019364356995, Average=1.0015221600947173
+weight_bTagSF_DL1r_Continuous: Sum=46.06393641233444, Average=1.0013899220072704
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16d_TOPQ1_ttbar_aMC410464.1.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16d_TOPQ1_ttbar_aMC410464.1.root:
+weight_mc: Sum=-2714.5406494140625, Average=-226.21172078450522
+weight_pileup: Sum=12.85698401927948, Average=1.0714153349399567
+weight_jvt: Sum=12.084125697612762, Average=1.0070104748010635
+weight_leptonSF: Sum=11.689591467380524, Average=0.9741326222817103
+weight_photonSF: Sum=12.153966665267944, Average=1.0128305554389954
+weight_bTagSF_DL1r_Continuous: Sum=12.09865140914917, Average=1.008220950762431
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16d_TOPQ1_ttbar_hdamp_var410480.1.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16d_TOPQ1_ttbar_hdamp_var410480.1.root:
+weight_mc: Sum=9532.601196289062, Average=733.2770150991587
+weight_pileup: Sum=13.472872972488403, Average=1.0363748440375695
+weight_jvt: Sum=13.259972870349884, Average=1.0199979131038373
+weight_leptonSF: Sum=12.259531319141388, Average=0.9430408707031837
+weight_photonSF: Sum=12.597890853881836, Average=0.9690685272216797
+weight_bTagSF_DL1r_Continuous: Sum=13.00029993057251, Average=1.0000230715825007
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16d_TOPQ1_ttbar_pThard1601497.1.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16d_TOPQ1_ttbar_pThard1601497.1.root:
+weight_mc: Sum=9568.543884277344, Average=736.0418372521034
+weight_pileup: Sum=11.999913036823273, Average=0.9230702336017902
+weight_jvt: Sum=13.004644632339478, Average=1.000357279410729
+weight_leptonSF: Sum=12.229434192180634, Average=0.9407257070908179
+weight_photonSF: Sum=12.685056626796722, Average=0.9757735866766709
+weight_bTagSF_DL1r_Continuous: Sum=12.945562958717346, Average=0.9958125352859497
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16d_TOPQ1_ttgamgam_Py8508781.1.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16d_TOPQ1_ttgamgam_Py8508781.1.root:
+weight_mc: Sum=3087.010485906154, Average=0.028078792133109157
+weight_pileup: Sum=111962.27526666899, Average=1.0183850907911425
+weight_jvt: Sum=109284.88840079308, Average=0.9940321481594043
+weight_leptonSF: Sum=102149.68093129992, Average=0.9291318155310568
+weight_photonSF: Sum=108791.24287194014, Average=0.9895420532098138
+weight_bTagSF_DL1r_Continuous: Sum=110082.55353397131, Average=1.0012875408989486
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16d_TOPQ1_ttgamma_LO_dec500800.1.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16d_TOPQ1_ttgamma_LO_dec500800.1.root:
+weight_mc: Sum=5180.140079498291, Average=2.2610825314265783
+weight_pileup: Sum=2356.0935633557383, Average=1.0284127295310947
+weight_jvt: Sum=2283.13328397274, Average=0.9965662522796771
+weight_leptonSF: Sum=2129.073045641184, Average=0.92932040403369
+weight_photonSF: Sum=2242.1189861893654, Average=0.9786638961978897
+weight_bTagSF_DL1r_Continuous: Sum=2295.9228678941727, Average=1.0021487856369151
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16d_TOPQ1_ttgamma_NLO_prod504554.1.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16d_TOPQ1_ttgamma_NLO_prod504554.1.root:
+weight_mc: Sum=6273.605272293091, Average=2.6437443203932114
+weight_pileup: Sum=2420.013379962882, Average=1.0198117909662376
+weight_jvt: Sum=2369.4523810744286, Average=0.9985050067738848
+weight_leptonSF: Sum=2207.063062399626, Average=0.9300729297933527
+weight_photonSF: Sum=2348.309631794691, Average=0.9895952936345095
+weight_bTagSF_DL1r_Continuous: Sum=2376.5893476605415, Average=1.0015125780280412
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16d_TOPQ1_ttgammagamma_stat_Py8508781.1.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16d_TOPQ1_ttgammagamma_stat_Py8508781.1.root:
+weight_mc: Sum=3087.010485906154, Average=0.028078792133109157
+weight_pileup: Sum=111962.27526666899, Average=1.0183850907911425
+weight_jvt: Sum=109284.88840079308, Average=0.9940321481594043
+weight_leptonSF: Sum=102149.68093129992, Average=0.9291318155310568
+weight_photonSF: Sum=108791.24287194014, Average=0.9895420532098138
+weight_bTagSF_DL1r_Continuous: Sum=110082.55353397131, Average=1.0012875408989486
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16e_TOPQ1_Vgamma.merged.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16e_TOPQ1_Vgamma.merged.root:
+weight_mc: Sum=1111.762261818169, Average=0.07699184638629979
+weight_pileup: Sum=14302.53327856899, Average=0.9904801439452209
+weight_jvt: Sum=14412.854996800423, Average=0.9981201521329932
+weight_leptonSF: Sum=13690.220563322306, Average=0.9480762162965586
+weight_photonSF: Sum=15296.903052657843, Average=1.0593423166660556
+weight_bTagSF_DL1r_Continuous: Sum=14470.788549721241, Average=1.0021321710333269
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16e_TOPQ1_Wgamma.merged.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16e_TOPQ1_Wgamma.merged.root:
+weight_mc: Sum=401.8098325044848, Average=0.730563331826336
+weight_pileup: Sum=554.5567764571604, Average=1.008285048103928
+weight_jvt: Sum=551.6577799916267, Average=1.0030141454393213
+weight_leptonSF: Sum=510.2745227217674, Average=0.9277718594941226
+weight_photonSF: Sum=551.296180665493, Average=1.0023566921190783
+weight_bTagSF_DL1r_Continuous: Sum=550.3882616758347, Average=1.0007059303196995
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16e_TOPQ1_Wjets.merged.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16e_TOPQ1_Wjets.merged.root:
+weight_mc: Sum=16.56294810771942, Average=0.7528612776236101
+weight_pileup: Sum=21.604627549648285, Average=0.9820285249840129
+weight_jvt: Sum=21.98706364631653, Average=0.9994119839234785
+weight_leptonSF: Sum=20.93487536907196, Average=0.9515852440487255
+weight_photonSF: Sum=22.137295961380005, Average=1.006240725517273
+weight_bTagSF_DL1r_Continuous: Sum=21.72750061750412, Average=0.9876136644320055
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16e_TOPQ1_Wty_nominal.merged.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16e_TOPQ1_Wty_nominal.merged.root:
+weight_mc: Sum=0.11271706741172238, Average=2.3487615630698557e-05
+weight_pileup: Sum=4924.865723510724, Average=1.026227489791774
+weight_jvt: Sum=4794.455404758453, Average=0.9990530120355186
+weight_leptonSF: Sum=4503.054805010557, Average=0.9383319035237668
+weight_photonSF: Sum=4748.059485584497, Average=0.989385181409564
+weight_bTagSF_DL1r_Continuous: Sum=4806.1451587677, Average=1.0014888849276309
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16e_TOPQ1_Zgamma.merged.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16e_TOPQ1_Zgamma.merged.root:
+weight_mc: Sum=6490.051194667816, Average=1.000316152075804
+weight_pileup: Sum=6629.669159733225, Average=1.0218355671598682
+weight_jvt: Sum=6485.2382073402405, Average=0.9995743229562639
+weight_leptonSF: Sum=6151.155189394951, Average=0.9480818725947828
+weight_photonSF: Sum=6707.481418058276, Average=1.0338288252247652
+weight_bTagSF_DL1r_Continuous: Sum=6519.385399222374, Average=1.004837453640933
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16e_TOPQ1_Zjets.merged.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16e_TOPQ1_Zjets.merged.root:
+weight_mc: Sum=168.21563287824392, Average=0.6161744794074869
+weight_pileup: Sum=261.6937133630854, Average=0.9585850306340125
+weight_jvt: Sum=273.31782978773117, Average=1.001164211676671
+weight_leptonSF: Sum=258.2705309987068, Average=0.9460459010941642
+weight_photonSF: Sum=275.99966937303543, Average=1.0109877999012287
+weight_bTagSF_DL1r_Continuous: Sum=271.9758735895157, Average=0.9962486212070172
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16e_TOPQ1_diboson.merged.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16e_TOPQ1_diboson.merged.root:
+weight_mc: Sum=350.83552343584597, Average=0.219959575821847
+weight_pileup: Sum=1641.8290562301408, Average=1.0293599098621573
+weight_jvt: Sum=1598.5656519532204, Average=1.0022355184659688
+weight_leptonSF: Sum=1496.4690219461918, Average=0.9382250921292739
+weight_photonSF: Sum=1600.6063717603683, Average=1.0035149666209207
+weight_bTagSF_DL1r_Continuous: Sum=1600.9943789243698, Average=1.0037582313005453
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16e_TOPQ1_new_ttgamma_nominal410389.1.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16e_TOPQ1_new_ttgamma_nominal410389.1.root:
+weight_mc: Sum=1.762255949608516, Average=0.0008415739969477153
+weight_pileup: Sum=2175.0749842505775, Average=1.0387177575217656
+weight_jvt: Sum=2092.1811245679855, Average=0.9991313870907286
+weight_leptonSF: Sum=1943.9494683742523, Average=0.9283426305512189
+weight_photonSF: Sum=2061.105078995228, Average=0.9842908686701184
+weight_bTagSF_DL1r_Continuous: Sum=2095.7944296598434, Average=1.000856938710527
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16e_TOPQ1_overlap_singletop_Wt_inclusive_DR.merged.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16e_TOPQ1_overlap_singletop_Wt_inclusive_DR.merged.root:
+weight_mc: Sum=342.4959945678711, Average=38.05511050754123
+weight_pileup: Sum=9.508325636386871, Average=1.056480626265208
+weight_jvt: Sum=9.363481879234314, Average=1.0403868754704793
+weight_leptonSF: Sum=8.583493769168854, Average=0.9537215299076505
+weight_photonSF: Sum=9.091073334217072, Average=1.0101192593574524
+weight_bTagSF_DL1r_Continuous: Sum=8.855622053146362, Average=0.9839580059051514
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16e_TOPQ1_singletop_Wt_inclusive_DR.merged.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16e_TOPQ1_singletop_Wt_inclusive_DR.merged.root:
+weight_mc: Sum=4727.202983856201, Average=38.12260470851775
+weight_pileup: Sum=129.22841431951383, Average=1.0421646316089825
+weight_jvt: Sum=123.75841349363327, Average=0.998051721722849
+weight_leptonSF: Sum=115.0021441578865, Average=0.9274366464345686
+weight_photonSF: Sum=122.37990361452103, Average=0.986934706568718
+weight_bTagSF_DL1r_Continuous: Sum=123.8324522972107, Average=0.9986488088484733
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16e_TOPQ1_singletop_schan.merged.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16e_TOPQ1_singletop_schan.merged.root:
+weight_mc: Sum=9.623600125312805, Average=1.3748000179018294
+weight_pileup: Sum=7.61024671792984, Average=1.0871781025614058
+weight_jvt: Sum=7.179036617279053, Average=1.0255766596112932
+weight_leptonSF: Sum=6.4859007596969604, Average=0.9265572513852801
+weight_photonSF: Sum=6.853408873081207, Average=0.9790584104401725
+weight_bTagSF_DL1r_Continuous: Sum=7.101714372634888, Average=1.0145306246621268
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16e_TOPQ1_singletop_tchan.merged.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16e_TOPQ1_singletop_tchan.merged.root:
+weight_mc: Sum=1956.5160293579102, Average=27.950228990827288
+weight_pileup: Sum=75.24866223707795, Average=1.0749808891011137
+weight_jvt: Sum=70.11043441295624, Average=1.0015776344708034
+weight_leptonSF: Sum=63.57654982805252, Average=0.908236426115036
+weight_photonSF: Sum=67.02268505096436, Average=0.9574669292994908
+weight_bTagSF_DL1r_Continuous: Sum=69.88333404064178, Average=0.9983333434377398
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16e_TOPQ1_ttH346189.1.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16e_TOPQ1_ttH346189.1.root:
+weight_mc: Sum=80092.39548915625, Average=0.4616781981263438
+weight_pileup: Sum=178612.4736832098, Average=1.029579456443125
+weight_jvt: Sum=173459.21337348223, Average=0.9998744149127698
+weight_leptonSF: Sum=161115.94006235898, Average=0.9287238375520027
+weight_photonSF: Sum=173234.44893303514, Average=0.998578800750717
+weight_bTagSF_DL1r_Continuous: Sum=174008.4688540697, Average=1.0030404992712154
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16e_TOPQ1_ttV.merged.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16e_TOPQ1_ttV.merged.root:
+weight_mc: Sum=45.225952818989754, Average=0.06936495831133398
+weight_pileup: Sum=680.2656233922044, Average=1.043352183116878
+weight_jvt: Sum=650.126699090004, Average=0.9971268390950981
+weight_leptonSF: Sum=613.3924443721771, Average=0.9407859576260386
+weight_photonSF: Sum=658.4156984686852, Average=1.0098400283262041
+weight_bTagSF_DL1r_Continuous: Sum=651.5149075984955, Average=0.9992559932492262
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16e_TOPQ1_ttbar_AFII410470.1.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16e_TOPQ1_ttbar_AFII410470.1.root:
+weight_mc: Sum=31643.830993652344, Average=735.903046364008
+weight_pileup: Sum=40.692928314208984, Average=0.9463471700978834
+weight_jvt: Sum=43.03812491893768, Average=1.0008866260218066
+weight_leptonSF: Sum=40.46882325410843, Average=0.9411354245141496
+weight_photonSF: Sum=42.20366030931473, Average=0.9814804723096449
+weight_bTagSF_DL1r_Continuous: Sum=42.87763798236847, Average=0.9971543716829877
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16e_TOPQ1_ttbar_FS410470.1.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16e_TOPQ1_ttbar_FS410470.1.root:
+weight_mc: Sum=33858.63098144531, Average=705.3881454467773
+weight_pileup: Sum=46.34808231703937, Average=0.9655850482716536
+weight_jvt: Sum=47.73448181152344, Average=0.9944683710734049
+weight_leptonSF: Sum=44.17731589078903, Average=0.9203607477247715
+weight_photonSF: Sum=46.922775357961655, Average=0.9775578199575344
+weight_bTagSF_DL1r_Continuous: Sum=48.051293313503265, Average=1.0010686106979847
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16e_TOPQ1_ttbar_aMC410464.1.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16e_TOPQ1_ttbar_aMC410464.1.root:
+weight_mc: Sum=14904.53515625, Average=1146.502704326923
+weight_pileup: Sum=13.620598375797272, Average=1.04773833659979
+weight_jvt: Sum=12.89674973487854, Average=0.9920576719137338
+weight_leptonSF: Sum=12.65569007396698, Average=0.973514621074383
+weight_photonSF: Sum=12.998756408691406, Average=0.9999043391301081
+weight_bTagSF_DL1r_Continuous: Sum=13.048313200473785, Average=1.0037164000364451
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16e_TOPQ1_ttbar_hdamp_var410480.1.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16e_TOPQ1_ttbar_hdamp_var410480.1.root:
+weight_mc: Sum=8065.663330078125, Average=733.2421209161931
+weight_pileup: Sum=12.49303925037384, Average=1.1357308409430764
+weight_jvt: Sum=10.875937938690186, Average=0.9887216307900168
+weight_leptonSF: Sum=10.154869377613068, Average=0.9231699434193698
+weight_photonSF: Sum=10.649241626262665, Average=0.9681128751147877
+weight_bTagSF_DL1r_Continuous: Sum=10.744979977607727, Average=0.9768163616007025
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16e_TOPQ1_ttbar_pThard1601497.1.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16e_TOPQ1_ttbar_pThard1601497.1.root:
+weight_mc: Sum=16191.829956054688, Average=674.6595815022787
+weight_pileup: Sum=23.6330296844244, Average=0.98470957018435
+weight_jvt: Sum=23.939729630947113, Average=0.9974887346227964
+weight_leptonSF: Sum=22.721344232559204, Average=0.9467226763566335
+weight_photonSF: Sum=23.748407065868378, Average=0.989516961077849
+weight_bTagSF_DL1r_Continuous: Sum=24.08859819173813, Average=1.003691591322422
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16e_TOPQ1_ttgamgam_Py8508781.1.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16e_TOPQ1_ttgamgam_Py8508781.1.root:
+weight_mc: Sum=4526.6662690173835, Average=0.02808558619266993
+weight_pileup: Sum=165693.70786575618, Average=1.028042412955912
+weight_jvt: Sum=160152.16309803724, Average=0.9936600388278335
+weight_leptonSF: Sum=149661.12076887488, Average=0.9285686324647578
+weight_photonSF: Sum=159694.3332233876, Average=0.9908194449687145
+weight_bTagSF_DL1r_Continuous: Sum=161317.99988114834, Average=1.0008934436146546
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16e_TOPQ1_ttgamma_LO_dec500800.1.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16e_TOPQ1_ttgamma_LO_dec500800.1.root:
+weight_mc: Sum=6765.978352308273, Average=2.2613564011725513
+weight_pileup: Sum=3109.484248478536, Average=1.0392661258283877
+weight_jvt: Sum=2985.615855515003, Average=0.9978662618699877
+weight_leptonSF: Sum=2779.4240057468414, Average=0.9289518735784897
+weight_photonSF: Sum=2932.1627380251884, Average=0.9800009151153705
+weight_bTagSF_DL1r_Continuous: Sum=2992.2000809311867, Average=1.0000668719689796
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16e_TOPQ1_ttgamma_NLO_prod504554.1.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16e_TOPQ1_ttgamma_NLO_prod504554.1.root:
+weight_mc: Sum=9623.747572898865, Average=2.886546962477164
+weight_pileup: Sum=3426.1571481754845, Average=1.0276416161294195
+weight_jvt: Sum=3325.0282737612724, Average=0.9973090203243169
+weight_leptonSF: Sum=3108.3061539530754, Average=0.9323053851089008
+weight_photonSF: Sum=3315.174530863762, Average=0.9943534885614163
+weight_bTagSF_DL1r_Continuous: Sum=3342.5608599185944, Average=1.002567744426693
+
+Processing file: /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16e_TOPQ1_ttgammagamma_stat_Py8508781.1.root
+Value for weight_mc:
+Value for weight_pileup:
+Value for weight_jvt:
+Value for weight_leptonSF:
+Value for weight_photonSF:
+Value for weight_bTagSF_DL1r_Continuous:
+
+Sums and Averages for /afs/cern.ch/user/a/aghosal/eos/ljets_ntuples/v2sys_minintup/mc16e_TOPQ1_ttgammagamma_stat_Py8508781.1.root:
+weight_mc: Sum=4526.6662690173835, Average=0.02808558619266993
+weight_pileup: Sum=165693.70786575618, Average=1.028042412955912
+weight_jvt: Sum=160152.16309803724, Average=0.9936600388278335
+weight_leptonSF: Sum=149661.12076887488, Average=0.9285686324647578
+weight_photonSF: Sum=159694.3332233876, Average=0.9908194449687145
+weight_bTagSF_DL1r_Continuous: Sum=161317.99988114834, Average=1.0008934436146546
+
