@@ -1,0 +1,7 @@
+[aghosal@lxplus934 DeletionCampaign2024]$ grep -v "tid" matched_lines.txt
+data18_hi.00366142.express_express.merge.AOD.x591_m2037 241 481141459202 2023-11-17 00:04:24
+data18_hi.00366142.physics_CosmicCalo.merge.AOD.x590_m2037 54 2501383786 2023-11-16 19:09:48
+data18_hi.00366142.physics_L1Calo.merge.AOD.x591_m2037 45 9575057517 2023-11-16 16:42:37
+data18_hi.00366142.physics_Standby.merge.AOD.x591_m2037 40 61035799899 2023-11-16 17:57:15
+data18_hi.00366142.physics_ZeroBias.merge.AOD.x590_m2037 46 71184487136 2023-11-17 06:50:40
+data18_hi.00365273.express_express.merge.AOD.x580_m2037 4 364160107 2023-11-05 00:36:33
