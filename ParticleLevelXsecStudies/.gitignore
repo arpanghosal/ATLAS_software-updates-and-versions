@@ -23,7 +23,7 @@ python/*.swp
 HTCondor_submission/*
 .idea
 
-run*
+#run*
 script/*.sh
 run11/*
 run21/*

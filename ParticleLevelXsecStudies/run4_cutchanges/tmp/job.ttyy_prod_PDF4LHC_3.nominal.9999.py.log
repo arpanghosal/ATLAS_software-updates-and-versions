@@ -1,0 +1,1630 @@
+nice: cannot set niceness: Permission denied
+Error in <TAxis::SetBinLabel>: Illegal bin number: 0
+Error in <TAxis::SetBinLabel>: Illegal bin number: 0
+Error in <TChain::LoadTree>: Cannot find tree with name nominal;2 in file /home/g051663/workspace/Py8_ttyy/particle_mini_nosys/mc16a_TOPQ1_ejets_ttgammagamma_Py8508781.1.root
+Reco level tree should be taken from the following files: 
+Added file: /home/g051663/workspace/Py8_ttyy/particle_mini_nosys/mc16a_TOPQ1_ejets_ttgammagamma_Py8508781.1.root
+Added file: /home/g051663/workspace/Py8_ttyy/particle_mini_nosys/mc16a_TOPQ1_mujets_ttgammagamma_Py8508781.1.root
+Added file: /home/g051663/workspace/Py8_ttyy/particle_mini_nosys/mc16d_TOPQ1_ejets_ttgammagamma_Py8508781.1.root
+Added file: /home/g051663/workspace/Py8_ttyy/particle_mini_nosys/mc16d_TOPQ1_mujets_ttgammagamma_Py8508781.1.root
+Added file: /home/g051663/workspace/Py8_ttyy/particle_mini_nosys/mc16e_TOPQ1_ejets_ttgammagamma_Py8508781.1.root
+Added file: /home/g051663/workspace/Py8_ttyy/particle_mini_nosys/mc16e_TOPQ1_mujets_ttgammagamma_Py8508781.1.root
+ treename nominal
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_index
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_flag
+Error in <TTree::SetBranchStatus>: unknown branch -> mass
+Error in <TTree::SetBranchStatus>: unknown branch -> mass1
+Error in <TTree::SetBranchStatus>: unknown branch -> mass2
+Error in <TTree::SetBranchStatus>: unknown branch -> mass3
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_all
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_lep
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_had
+Error in <TTree::SetBranchStatus>: unknown branch -> chi
+Error in <TTree::SetBranchStatus>: unknown branch -> chi1
+Error in <TTree::SetBranchStatus>: unknown branch -> chi2
+Error in <TTree::SetBranchStatus>: unknown branch -> chi3
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_mlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_drlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> W_pt
+Error in <TTree::SetBranchStatus>: unknown branch -> photon_conversion_type
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_prod
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_dec
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_fakes
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_other_photons
+Error in <TChain::SetBranchAddress>: The pointer type given "Double_t" (8) does not correspond to the type needed "vector<double>" by the branch: efakeSF
+Error in <TChain::SetBranchAddress>: The pointer type given "Double_t" (8) does not correspond to the type needed "vector<double>" by the branch: efakeSF_Up
+Error in <TChain::SetBranchAddress>: The pointer type given "Double_t" (8) does not correspond to the type needed "vector<double>" by the branch: efakeSF_Down
+Error in <TChain::SetBranchAddress>: The pointer type given "Double_t" (8) does not correspond to the type needed "vector<double>" by the branch: hfakeSF
+Error in <TChain::SetBranchAddress>: The pointer type given "Double_t" (8) does not correspond to the type needed "vector<double>" by the branch: hfakeSF_Up
+Error in <TChain::SetBranchAddress>: The pointer type given "Double_t" (8) does not correspond to the type needed "vector<double>" by the branch: hfakeSF_Down
+total entries : 344943
+Event 0
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_index
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_flag
+Error in <TTree::SetBranchStatus>: unknown branch -> mass
+Error in <TTree::SetBranchStatus>: unknown branch -> mass1
+Error in <TTree::SetBranchStatus>: unknown branch -> mass2
+Error in <TTree::SetBranchStatus>: unknown branch -> mass3
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_all
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_lep
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_had
+Error in <TTree::SetBranchStatus>: unknown branch -> chi
+Error in <TTree::SetBranchStatus>: unknown branch -> chi1
+Error in <TTree::SetBranchStatus>: unknown branch -> chi2
+Error in <TTree::SetBranchStatus>: unknown branch -> chi3
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_mlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_drlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> W_pt
+Error in <TTree::SetBranchStatus>: unknown branch -> photon_conversion_type
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_prod
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_dec
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_fakes
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_other_photons
+Event 10000
+Event 20000
+Event 30000
+Event 40000
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_index
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_flag
+Error in <TTree::SetBranchStatus>: unknown branch -> mass
+Error in <TTree::SetBranchStatus>: unknown branch -> mass1
+Error in <TTree::SetBranchStatus>: unknown branch -> mass2
+Error in <TTree::SetBranchStatus>: unknown branch -> mass3
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_all
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_lep
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_had
+Error in <TTree::SetBranchStatus>: unknown branch -> chi
+Error in <TTree::SetBranchStatus>: unknown branch -> chi1
+Error in <TTree::SetBranchStatus>: unknown branch -> chi2
+Error in <TTree::SetBranchStatus>: unknown branch -> chi3
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_mlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_drlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> W_pt
+Error in <TTree::SetBranchStatus>: unknown branch -> photon_conversion_type
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_prod
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_dec
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_fakes
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_other_photons
+Event 50000
+Event 60000
+Event 70000
+Event 80000
+Event 90000
+Event 100000
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_index
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_flag
+Error in <TTree::SetBranchStatus>: unknown branch -> mass
+Error in <TTree::SetBranchStatus>: unknown branch -> mass1
+Error in <TTree::SetBranchStatus>: unknown branch -> mass2
+Error in <TTree::SetBranchStatus>: unknown branch -> mass3
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_all
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_lep
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_had
+Error in <TTree::SetBranchStatus>: unknown branch -> chi
+Error in <TTree::SetBranchStatus>: unknown branch -> chi1
+Error in <TTree::SetBranchStatus>: unknown branch -> chi2
+Error in <TTree::SetBranchStatus>: unknown branch -> chi3
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_mlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_drlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> W_pt
+Error in <TTree::SetBranchStatus>: unknown branch -> photon_conversion_type
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_prod
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_dec
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_fakes
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_other_photons
+Event 110000
+Event 120000
+Event 130000
+Event 140000
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_index
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_flag
+Error in <TTree::SetBranchStatus>: unknown branch -> mass
+Error in <TTree::SetBranchStatus>: unknown branch -> mass1
+Error in <TTree::SetBranchStatus>: unknown branch -> mass2
+Error in <TTree::SetBranchStatus>: unknown branch -> mass3
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_all
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_lep
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_had
+Error in <TTree::SetBranchStatus>: unknown branch -> chi
+Error in <TTree::SetBranchStatus>: unknown branch -> chi1
+Error in <TTree::SetBranchStatus>: unknown branch -> chi2
+Error in <TTree::SetBranchStatus>: unknown branch -> chi3
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_mlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_drlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> W_pt
+Error in <TTree::SetBranchStatus>: unknown branch -> photon_conversion_type
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_prod
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_dec
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_fakes
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_other_photons
+Event 150000
+Event 160000
+Event 170000
+Event 180000
+Event 190000
+Event 200000
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_index
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_flag
+Error in <TTree::SetBranchStatus>: unknown branch -> mass
+Error in <TTree::SetBranchStatus>: unknown branch -> mass1
+Error in <TTree::SetBranchStatus>: unknown branch -> mass2
+Error in <TTree::SetBranchStatus>: unknown branch -> mass3
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_all
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_lep
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_had
+Error in <TTree::SetBranchStatus>: unknown branch -> chi
+Error in <TTree::SetBranchStatus>: unknown branch -> chi1
+Error in <TTree::SetBranchStatus>: unknown branch -> chi2
+Error in <TTree::SetBranchStatus>: unknown branch -> chi3
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_mlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_drlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> W_pt
+Error in <TTree::SetBranchStatus>: unknown branch -> photon_conversion_type
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_prod
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_dec
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_fakes
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_other_photons
+Event 210000
+Event 220000
+Event 230000
+Event 240000
+Event 250000
+Event 260000
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_index
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_flag
+Error in <TTree::SetBranchStatus>: unknown branch -> mass
+Error in <TTree::SetBranchStatus>: unknown branch -> mass1
+Error in <TTree::SetBranchStatus>: unknown branch -> mass2
+Error in <TTree::SetBranchStatus>: unknown branch -> mass3
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_all
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_lep
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_had
+Error in <TTree::SetBranchStatus>: unknown branch -> chi
+Error in <TTree::SetBranchStatus>: unknown branch -> chi1
+Error in <TTree::SetBranchStatus>: unknown branch -> chi2
+Error in <TTree::SetBranchStatus>: unknown branch -> chi3
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_mlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_drlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> W_pt
+Error in <TTree::SetBranchStatus>: unknown branch -> photon_conversion_type
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_prod
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_dec
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_fakes
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_other_photons
+Event 270000
+Event 280000
+Event 290000
+Event 300000
+Event 310000
+Event 320000
+Event 330000
+Event 340000
+Error in <TChain::LoadTree>: Cannot find tree with name particleLevel;2 in file /home/g051663/workspace/Py8_ttyy/particle_mini_nosys/mc16a_TOPQ1_ejets_ttgammagamma_Py8508781.1.root
+Particle level tree should be taken from the following files: 
+Added file: /home/g051663/workspace/Py8_ttyy/particle_mini_nosys/mc16a_TOPQ1_ejets_ttgammagamma_Py8508781.1.root
+Added file: /home/g051663/workspace/Py8_ttyy/particle_mini_nosys/mc16a_TOPQ1_mujets_ttgammagamma_Py8508781.1.root
+Added file: /home/g051663/workspace/Py8_ttyy/particle_mini_nosys/mc16d_TOPQ1_ejets_ttgammagamma_Py8508781.1.root
+Added file: /home/g051663/workspace/Py8_ttyy/particle_mini_nosys/mc16d_TOPQ1_mujets_ttgammagamma_Py8508781.1.root
+Added file: /home/g051663/workspace/Py8_ttyy/particle_mini_nosys/mc16e_TOPQ1_ejets_ttgammagamma_Py8508781.1.root
+Added file: /home/g051663/workspace/Py8_ttyy/particle_mini_nosys/mc16e_TOPQ1_mujets_ttgammagamma_Py8508781.1.root
+ treename particleLevel
+total entries : 3623132
+Event 0
+Event 10000
+Event 20000
+Event 30000
+Event 40000
+Event 50000
+Event 60000
+Event 70000
+Event 80000
+Event 90000
+Event 100000
+Event 110000
+Event 120000
+Event 130000
+Event 140000
+Event 150000
+Event 160000
+Event 170000
+Event 180000
+Event 190000
+Event 200000
+Event 210000
+Event 220000
+Event 230000
+Event 240000
+Event 250000
+Event 260000
+Event 270000
+Event 280000
+Event 290000
+Event 300000
+Event 310000
+Event 320000
+Event 330000
+Event 340000
+Event 350000
+Event 360000
+Event 370000
+Event 380000
+Event 390000
+Event 400000
+Event 410000
+Event 420000
+Event 430000
+Event 440000
+Event 450000
+Event 460000
+Event 470000
+Event 480000
+Event 490000
+Event 500000
+Event 510000
+Event 520000
+Event 530000
+Event 540000
+Event 550000
+Event 560000
+Event 570000
+Event 580000
+Event 590000
+Event 600000
+Event 610000
+Event 620000
+Event 630000
+Event 640000
+Event 650000
+Event 660000
+Event 670000
+Event 680000
+Event 690000
+Event 700000
+Event 710000
+Event 720000
+Event 730000
+Event 740000
+Event 750000
+Event 760000
+Event 770000
+Event 780000
+Event 790000
+Event 800000
+Event 810000
+Event 820000
+Event 830000
+Event 840000
+Event 850000
+Event 860000
+Event 870000
+Event 880000
+Event 890000
+Event 900000
+Event 910000
+Event 920000
+Event 930000
+Event 940000
+Event 950000
+Event 960000
+Event 970000
+Event 980000
+Event 990000
+Event 1000000
+Event 1010000
+Event 1020000
+Event 1030000
+Event 1040000
+Event 1050000
+Event 1060000
+Event 1070000
+Event 1080000
+Event 1090000
+Event 1100000
+Event 1110000
+Event 1120000
+Event 1130000
+Event 1140000
+Event 1150000
+Event 1160000
+Event 1170000
+Event 1180000
+Event 1190000
+Event 1200000
+Event 1210000
+Event 1220000
+Event 1230000
+Event 1240000
+Event 1250000
+Event 1260000
+Event 1270000
+Event 1280000
+Event 1290000
+Event 1300000
+Event 1310000
+Event 1320000
+Event 1330000
+Event 1340000
+Event 1350000
+Event 1360000
+Event 1370000
+Event 1380000
+Event 1390000
+Event 1400000
+Event 1410000
+Event 1420000
+Event 1430000
+Event 1440000
+Event 1450000
+Event 1460000
+Event 1470000
+Event 1480000
+Event 1490000
+Event 1500000
+Event 1510000
+Event 1520000
+Event 1530000
+Event 1540000
+Event 1550000
+Event 1560000
+Event 1570000
+Event 1580000
+Event 1590000
+Event 1600000
+Event 1610000
+Event 1620000
+Event 1630000
+Event 1640000
+Event 1650000
+Event 1660000
+Event 1670000
+Event 1680000
+Event 1690000
+Event 1700000
+Event 1710000
+Event 1720000
+Event 1730000
+Event 1740000
+Event 1750000
+Event 1760000
+Event 1770000
+Event 1780000
+Event 1790000
+Event 1800000
+Event 1810000
+Event 1820000
+Event 1830000
+Event 1840000
+Event 1850000
+Event 1860000
+Event 1870000
+Event 1880000
+Event 1890000
+Event 1900000
+Event 1910000
+Event 1920000
+Event 1930000
+Event 1940000
+Event 1950000
+Event 1960000
+Event 1970000
+Event 1980000
+Event 1990000
+Event 2000000
+Event 2010000
+Event 2020000
+Event 2030000
+Event 2040000
+Event 2050000
+Event 2060000
+Event 2070000
+Event 2080000
+Event 2090000
+Event 2100000
+Event 2110000
+Event 2120000
+Event 2130000
+Event 2140000
+Event 2150000
+Event 2160000
+Event 2170000
+Event 2180000
+Event 2190000
+Event 2200000
+Event 2210000
+Event 2220000
+Event 2230000
+Event 2240000
+Event 2250000
+Event 2260000
+Event 2270000
+Event 2280000
+Event 2290000
+Event 2300000
+Event 2310000
+Event 2320000
+Event 2330000
+Event 2340000
+Event 2350000
+Event 2360000
+Event 2370000
+Event 2380000
+Event 2390000
+Event 2400000
+Event 2410000
+Event 2420000
+Event 2430000
+Event 2440000
+Event 2450000
+Event 2460000
+Event 2470000
+Event 2480000
+Event 2490000
+Event 2500000
+Event 2510000
+Event 2520000
+Event 2530000
+Event 2540000
+Event 2550000
+Event 2560000
+Event 2570000
+Event 2580000
+Event 2590000
+Event 2600000
+Event 2610000
+Event 2620000
+Event 2630000
+Event 2640000
+Event 2650000
+Event 2660000
+Event 2670000
+Event 2680000
+Event 2690000
+Event 2700000
+Event 2710000
+Event 2720000
+Event 2730000
+Event 2740000
+Event 2750000
+Event 2760000
+Event 2770000
+Event 2780000
+Event 2790000
+Event 2800000
+Event 2810000
+Event 2820000
+Event 2830000
+Event 2840000
+Event 2850000
+Event 2860000
+Event 2870000
+Event 2880000
+Event 2890000
+Event 2900000
+Event 2910000
+Event 2920000
+Event 2930000
+Event 2940000
+Event 2950000
+Event 2960000
+Event 2970000
+Event 2980000
+Event 2990000
+Event 3000000
+Event 3010000
+Event 3020000
+Event 3030000
+Event 3040000
+Event 3050000
+Event 3060000
+Event 3070000
+Event 3080000
+Event 3090000
+Event 3100000
+Event 3110000
+Event 3120000
+Event 3130000
+Event 3140000
+Event 3150000
+Event 3160000
+Event 3170000
+Event 3180000
+Event 3190000
+Event 3200000
+Event 3210000
+Event 3220000
+Event 3230000
+Event 3240000
+Event 3250000
+Event 3260000
+Event 3270000
+Event 3280000
+Event 3290000
+Event 3300000
+Event 3310000
+Event 3320000
+Event 3330000
+Event 3340000
+Event 3350000
+Event 3360000
+Event 3370000
+Event 3380000
+Event 3390000
+Event 3400000
+Event 3410000
+Event 3420000
+Event 3430000
+Event 3440000
+Event 3450000
+Event 3460000
+Event 3470000
+Event 3480000
+Event 3490000
+Event 3500000
+Event 3510000
+Event 3520000
+Event 3530000
+Event 3540000
+Event 3550000
+Event 3560000
+Event 3570000
+Event 3580000
+Event 3590000
+Event 3600000
+Event 3610000
+Event 3620000
+ particle trees should be taken from the following files
+Added file: /home/g051663/workspace/Py8_ttyy/particle_mini_nosys/mc16a_TOPQ1_ejets_ttgammagamma_Py8508781.1.root
+Added file: /home/g051663/workspace/Py8_ttyy/particle_mini_nosys/mc16a_TOPQ1_mujets_ttgammagamma_Py8508781.1.root
+Added file: /home/g051663/workspace/Py8_ttyy/particle_mini_nosys/mc16d_TOPQ1_ejets_ttgammagamma_Py8508781.1.root
+Added file: /home/g051663/workspace/Py8_ttyy/particle_mini_nosys/mc16d_TOPQ1_mujets_ttgammagamma_Py8508781.1.root
+Added file: /home/g051663/workspace/Py8_ttyy/particle_mini_nosys/mc16e_TOPQ1_ejets_ttgammagamma_Py8508781.1.root
+Added file: /home/g051663/workspace/Py8_ttyy/particle_mini_nosys/mc16e_TOPQ1_mujets_ttgammagamma_Py8508781.1.root
+ reco trees should be taken from the following files
+Added file: /home/g051663/workspace/Py8_ttyy/particle_mini_nosys/mc16a_TOPQ1_ejets_ttgammagamma_Py8508781.1.root
+Added file: /home/g051663/workspace/Py8_ttyy/particle_mini_nosys/mc16a_TOPQ1_mujets_ttgammagamma_Py8508781.1.root
+Added file: /home/g051663/workspace/Py8_ttyy/particle_mini_nosys/mc16d_TOPQ1_ejets_ttgammagamma_Py8508781.1.root
+Added file: /home/g051663/workspace/Py8_ttyy/particle_mini_nosys/mc16d_TOPQ1_mujets_ttgammagamma_Py8508781.1.root
+Added file: /home/g051663/workspace/Py8_ttyy/particle_mini_nosys/mc16e_TOPQ1_ejets_ttgammagamma_Py8508781.1.root
+Added file: /home/g051663/workspace/Py8_ttyy/particle_mini_nosys/mc16e_TOPQ1_mujets_ttgammagamma_Py8508781.1.root
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_index
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_flag
+Error in <TTree::SetBranchStatus>: unknown branch -> mass
+Error in <TTree::SetBranchStatus>: unknown branch -> mass1
+Error in <TTree::SetBranchStatus>: unknown branch -> mass2
+Error in <TTree::SetBranchStatus>: unknown branch -> mass3
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_all
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_lep
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_had
+Error in <TTree::SetBranchStatus>: unknown branch -> chi
+Error in <TTree::SetBranchStatus>: unknown branch -> chi1
+Error in <TTree::SetBranchStatus>: unknown branch -> chi2
+Error in <TTree::SetBranchStatus>: unknown branch -> chi3
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_mlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_drlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> W_pt
+Error in <TTree::SetBranchStatus>: unknown branch -> photon_conversion_type
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_prod
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_dec
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_fakes
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_other_photons
+Error in <TChain::SetBranchAddress>: The pointer type given "Double_t" (8) does not correspond to the type needed "vector<double>" by the branch: efakeSF
+Error in <TChain::SetBranchAddress>: The pointer type given "Double_t" (8) does not correspond to the type needed "vector<double>" by the branch: efakeSF_Up
+Error in <TChain::SetBranchAddress>: The pointer type given "Double_t" (8) does not correspond to the type needed "vector<double>" by the branch: efakeSF_Down
+Error in <TChain::SetBranchAddress>: The pointer type given "Double_t" (8) does not correspond to the type needed "vector<double>" by the branch: hfakeSF
+Error in <TChain::SetBranchAddress>: The pointer type given "Double_t" (8) does not correspond to the type needed "vector<double>" by the branch: hfakeSF_Up
+Error in <TChain::SetBranchAddress>: The pointer type given "Double_t" (8) does not correspond to the type needed "vector<double>" by the branch: hfakeSF_Down
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_index
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_flag
+Error in <TTree::SetBranchStatus>: unknown branch -> mass
+Error in <TTree::SetBranchStatus>: unknown branch -> mass1
+Error in <TTree::SetBranchStatus>: unknown branch -> mass2
+Error in <TTree::SetBranchStatus>: unknown branch -> mass3
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_all
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_lep
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_had
+Error in <TTree::SetBranchStatus>: unknown branch -> chi
+Error in <TTree::SetBranchStatus>: unknown branch -> chi1
+Error in <TTree::SetBranchStatus>: unknown branch -> chi2
+Error in <TTree::SetBranchStatus>: unknown branch -> chi3
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_mlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_drlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> W_pt
+Error in <TTree::SetBranchStatus>: unknown branch -> photon_conversion_type
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_prod
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_dec
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_fakes
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_other_photons
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_index
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_flag
+Error in <TTree::SetBranchStatus>: unknown branch -> mass
+Error in <TTree::SetBranchStatus>: unknown branch -> mass1
+Error in <TTree::SetBranchStatus>: unknown branch -> mass2
+Error in <TTree::SetBranchStatus>: unknown branch -> mass3
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_all
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_lep
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_had
+Error in <TTree::SetBranchStatus>: unknown branch -> chi
+Error in <TTree::SetBranchStatus>: unknown branch -> chi1
+Error in <TTree::SetBranchStatus>: unknown branch -> chi2
+Error in <TTree::SetBranchStatus>: unknown branch -> chi3
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_mlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_drlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> W_pt
+Error in <TTree::SetBranchStatus>: unknown branch -> photon_conversion_type
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_prod
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_dec
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_fakes
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_other_photons
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_index
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_flag
+Error in <TTree::SetBranchStatus>: unknown branch -> mass
+Error in <TTree::SetBranchStatus>: unknown branch -> mass1
+Error in <TTree::SetBranchStatus>: unknown branch -> mass2
+Error in <TTree::SetBranchStatus>: unknown branch -> mass3
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_all
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_lep
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_had
+Error in <TTree::SetBranchStatus>: unknown branch -> chi
+Error in <TTree::SetBranchStatus>: unknown branch -> chi1
+Error in <TTree::SetBranchStatus>: unknown branch -> chi2
+Error in <TTree::SetBranchStatus>: unknown branch -> chi3
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_mlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_drlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> W_pt
+Error in <TTree::SetBranchStatus>: unknown branch -> photon_conversion_type
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_prod
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_dec
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_fakes
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_other_photons
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_index
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_flag
+Error in <TTree::SetBranchStatus>: unknown branch -> mass
+Error in <TTree::SetBranchStatus>: unknown branch -> mass1
+Error in <TTree::SetBranchStatus>: unknown branch -> mass2
+Error in <TTree::SetBranchStatus>: unknown branch -> mass3
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_all
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_lep
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_had
+Error in <TTree::SetBranchStatus>: unknown branch -> chi
+Error in <TTree::SetBranchStatus>: unknown branch -> chi1
+Error in <TTree::SetBranchStatus>: unknown branch -> chi2
+Error in <TTree::SetBranchStatus>: unknown branch -> chi3
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_mlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_drlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> W_pt
+Error in <TTree::SetBranchStatus>: unknown branch -> photon_conversion_type
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_prod
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_dec
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_fakes
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_other_photons
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_index
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_flag
+Error in <TTree::SetBranchStatus>: unknown branch -> mass
+Error in <TTree::SetBranchStatus>: unknown branch -> mass1
+Error in <TTree::SetBranchStatus>: unknown branch -> mass2
+Error in <TTree::SetBranchStatus>: unknown branch -> mass3
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_all
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_lep
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_had
+Error in <TTree::SetBranchStatus>: unknown branch -> chi
+Error in <TTree::SetBranchStatus>: unknown branch -> chi1
+Error in <TTree::SetBranchStatus>: unknown branch -> chi2
+Error in <TTree::SetBranchStatus>: unknown branch -> chi3
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_mlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_drlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> W_pt
+Error in <TTree::SetBranchStatus>: unknown branch -> photon_conversion_type
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_prod
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_dec
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_fakes
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_other_photons
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_index
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_flag
+Error in <TTree::SetBranchStatus>: unknown branch -> mass
+Error in <TTree::SetBranchStatus>: unknown branch -> mass1
+Error in <TTree::SetBranchStatus>: unknown branch -> mass2
+Error in <TTree::SetBranchStatus>: unknown branch -> mass3
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_all
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_lep
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_had
+Error in <TTree::SetBranchStatus>: unknown branch -> chi
+Error in <TTree::SetBranchStatus>: unknown branch -> chi1
+Error in <TTree::SetBranchStatus>: unknown branch -> chi2
+Error in <TTree::SetBranchStatus>: unknown branch -> chi3
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_mlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_drlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> W_pt
+Error in <TTree::SetBranchStatus>: unknown branch -> photon_conversion_type
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_prod
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_dec
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_fakes
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_other_photons
+total entries nominal : 344943 
+total entries particle : 3623132 
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_index
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_flag
+Error in <TTree::SetBranchStatus>: unknown branch -> mass
+Error in <TTree::SetBranchStatus>: unknown branch -> mass1
+Error in <TTree::SetBranchStatus>: unknown branch -> mass2
+Error in <TTree::SetBranchStatus>: unknown branch -> mass3
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_all
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_lep
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_had
+Error in <TTree::SetBranchStatus>: unknown branch -> chi
+Error in <TTree::SetBranchStatus>: unknown branch -> chi1
+Error in <TTree::SetBranchStatus>: unknown branch -> chi2
+Error in <TTree::SetBranchStatus>: unknown branch -> chi3
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_mlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_drlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> W_pt
+Error in <TTree::SetBranchStatus>: unknown branch -> photon_conversion_type
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_prod
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_dec
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_fakes
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_other_photons
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_index
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_flag
+Error in <TTree::SetBranchStatus>: unknown branch -> mass
+Error in <TTree::SetBranchStatus>: unknown branch -> mass1
+Error in <TTree::SetBranchStatus>: unknown branch -> mass2
+Error in <TTree::SetBranchStatus>: unknown branch -> mass3
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_all
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_lep
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_had
+Error in <TTree::SetBranchStatus>: unknown branch -> chi
+Error in <TTree::SetBranchStatus>: unknown branch -> chi1
+Error in <TTree::SetBranchStatus>: unknown branch -> chi2
+Error in <TTree::SetBranchStatus>: unknown branch -> chi3
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_mlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_drlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> W_pt
+Error in <TTree::SetBranchStatus>: unknown branch -> photon_conversion_type
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_prod
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_dec
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_fakes
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_other_photons
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_index
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_flag
+Error in <TTree::SetBranchStatus>: unknown branch -> mass
+Error in <TTree::SetBranchStatus>: unknown branch -> mass1
+Error in <TTree::SetBranchStatus>: unknown branch -> mass2
+Error in <TTree::SetBranchStatus>: unknown branch -> mass3
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_all
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_lep
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_had
+Error in <TTree::SetBranchStatus>: unknown branch -> chi
+Error in <TTree::SetBranchStatus>: unknown branch -> chi1
+Error in <TTree::SetBranchStatus>: unknown branch -> chi2
+Error in <TTree::SetBranchStatus>: unknown branch -> chi3
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_mlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_drlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> W_pt
+Error in <TTree::SetBranchStatus>: unknown branch -> photon_conversion_type
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_prod
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_dec
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_fakes
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_other_photons
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_index
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_flag
+Error in <TTree::SetBranchStatus>: unknown branch -> mass
+Error in <TTree::SetBranchStatus>: unknown branch -> mass1
+Error in <TTree::SetBranchStatus>: unknown branch -> mass2
+Error in <TTree::SetBranchStatus>: unknown branch -> mass3
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_all
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_lep
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_had
+Error in <TTree::SetBranchStatus>: unknown branch -> chi
+Error in <TTree::SetBranchStatus>: unknown branch -> chi1
+Error in <TTree::SetBranchStatus>: unknown branch -> chi2
+Error in <TTree::SetBranchStatus>: unknown branch -> chi3
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_mlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_drlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> W_pt
+Error in <TTree::SetBranchStatus>: unknown branch -> photon_conversion_type
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_prod
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_dec
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_fakes
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_other_photons
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_index
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_flag
+Error in <TTree::SetBranchStatus>: unknown branch -> mass
+Error in <TTree::SetBranchStatus>: unknown branch -> mass1
+Error in <TTree::SetBranchStatus>: unknown branch -> mass2
+Error in <TTree::SetBranchStatus>: unknown branch -> mass3
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_all
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_lep
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_had
+Error in <TTree::SetBranchStatus>: unknown branch -> chi
+Error in <TTree::SetBranchStatus>: unknown branch -> chi1
+Error in <TTree::SetBranchStatus>: unknown branch -> chi2
+Error in <TTree::SetBranchStatus>: unknown branch -> chi3
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_mlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_drlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> W_pt
+Error in <TTree::SetBranchStatus>: unknown branch -> photon_conversion_type
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_prod
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_dec
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_fakes
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_other_photons
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_index
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_flag
+Error in <TTree::SetBranchStatus>: unknown branch -> mass
+Error in <TTree::SetBranchStatus>: unknown branch -> mass1
+Error in <TTree::SetBranchStatus>: unknown branch -> mass2
+Error in <TTree::SetBranchStatus>: unknown branch -> mass3
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_all
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_lep
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_had
+Error in <TTree::SetBranchStatus>: unknown branch -> chi
+Error in <TTree::SetBranchStatus>: unknown branch -> chi1
+Error in <TTree::SetBranchStatus>: unknown branch -> chi2
+Error in <TTree::SetBranchStatus>: unknown branch -> chi3
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_mlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_drlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> W_pt
+Error in <TTree::SetBranchStatus>: unknown branch -> photon_conversion_type
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_prod
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_dec
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_fakes
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_other_photons
+Error in <TChainIndex::TChainIndex>: The indices in files of this chain aren't sorted.
+Error in <TChainIndex::TChainIndex>: The indices in files of this chain aren't sorted.
+Error in <TChainIndex::TChainIndex>: The indices in files of this chain aren't sorted.
+Error in <TTreePlayer::BuildIndex>: Creating a TChainIndex unsuccessful - switching to TTreeIndex
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_index
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_flag
+Error in <TTree::SetBranchStatus>: unknown branch -> mass
+Error in <TTree::SetBranchStatus>: unknown branch -> mass1
+Error in <TTree::SetBranchStatus>: unknown branch -> mass2
+Error in <TTree::SetBranchStatus>: unknown branch -> mass3
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_all
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_lep
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_had
+Error in <TTree::SetBranchStatus>: unknown branch -> chi
+Error in <TTree::SetBranchStatus>: unknown branch -> chi1
+Error in <TTree::SetBranchStatus>: unknown branch -> chi2
+Error in <TTree::SetBranchStatus>: unknown branch -> chi3
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_mlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_drlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> W_pt
+Error in <TTree::SetBranchStatus>: unknown branch -> photon_conversion_type
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_prod
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_dec
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_fakes
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_other_photons
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_index
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_flag
+Error in <TTree::SetBranchStatus>: unknown branch -> mass
+Error in <TTree::SetBranchStatus>: unknown branch -> mass1
+Error in <TTree::SetBranchStatus>: unknown branch -> mass2
+Error in <TTree::SetBranchStatus>: unknown branch -> mass3
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_all
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_lep
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_had
+Error in <TTree::SetBranchStatus>: unknown branch -> chi
+Error in <TTree::SetBranchStatus>: unknown branch -> chi1
+Error in <TTree::SetBranchStatus>: unknown branch -> chi2
+Error in <TTree::SetBranchStatus>: unknown branch -> chi3
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_mlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_drlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> W_pt
+Error in <TTree::SetBranchStatus>: unknown branch -> photon_conversion_type
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_prod
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_dec
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_fakes
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_other_photons
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_index
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_flag
+Error in <TTree::SetBranchStatus>: unknown branch -> mass
+Error in <TTree::SetBranchStatus>: unknown branch -> mass1
+Error in <TTree::SetBranchStatus>: unknown branch -> mass2
+Error in <TTree::SetBranchStatus>: unknown branch -> mass3
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_all
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_lep
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_had
+Error in <TTree::SetBranchStatus>: unknown branch -> chi
+Error in <TTree::SetBranchStatus>: unknown branch -> chi1
+Error in <TTree::SetBranchStatus>: unknown branch -> chi2
+Error in <TTree::SetBranchStatus>: unknown branch -> chi3
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_mlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_drlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> W_pt
+Error in <TTree::SetBranchStatus>: unknown branch -> photon_conversion_type
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_prod
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_dec
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_fakes
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_other_photons
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_index
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_flag
+Error in <TTree::SetBranchStatus>: unknown branch -> mass
+Error in <TTree::SetBranchStatus>: unknown branch -> mass1
+Error in <TTree::SetBranchStatus>: unknown branch -> mass2
+Error in <TTree::SetBranchStatus>: unknown branch -> mass3
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_all
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_lep
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_had
+Error in <TTree::SetBranchStatus>: unknown branch -> chi
+Error in <TTree::SetBranchStatus>: unknown branch -> chi1
+Error in <TTree::SetBranchStatus>: unknown branch -> chi2
+Error in <TTree::SetBranchStatus>: unknown branch -> chi3
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_mlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_drlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> W_pt
+Error in <TTree::SetBranchStatus>: unknown branch -> photon_conversion_type
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_prod
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_dec
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_fakes
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_other_photons
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_index
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_flag
+Error in <TTree::SetBranchStatus>: unknown branch -> mass
+Error in <TTree::SetBranchStatus>: unknown branch -> mass1
+Error in <TTree::SetBranchStatus>: unknown branch -> mass2
+Error in <TTree::SetBranchStatus>: unknown branch -> mass3
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_all
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_lep
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_had
+Error in <TTree::SetBranchStatus>: unknown branch -> chi
+Error in <TTree::SetBranchStatus>: unknown branch -> chi1
+Error in <TTree::SetBranchStatus>: unknown branch -> chi2
+Error in <TTree::SetBranchStatus>: unknown branch -> chi3
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_mlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_drlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> W_pt
+Error in <TTree::SetBranchStatus>: unknown branch -> photon_conversion_type
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_prod
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_dec
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_fakes
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_other_photons
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_index
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_flag
+Error in <TTree::SetBranchStatus>: unknown branch -> mass
+Error in <TTree::SetBranchStatus>: unknown branch -> mass1
+Error in <TTree::SetBranchStatus>: unknown branch -> mass2
+Error in <TTree::SetBranchStatus>: unknown branch -> mass3
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_all
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_lep
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_had
+Error in <TTree::SetBranchStatus>: unknown branch -> chi
+Error in <TTree::SetBranchStatus>: unknown branch -> chi1
+Error in <TTree::SetBranchStatus>: unknown branch -> chi2
+Error in <TTree::SetBranchStatus>: unknown branch -> chi3
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_mlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_drlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> W_pt
+Error in <TTree::SetBranchStatus>: unknown branch -> photon_conversion_type
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_prod
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_dec
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_fakes
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_other_photons
+Error in <TChainIndex::TChainIndex>: The indices in files of this chain aren't sorted.
+Error in <TChainIndex::TChainIndex>: The indices in files of this chain aren't sorted.
+Error in <TChainIndex::TChainIndex>: The indices in files of this chain aren't sorted.
+Error in <TTreePlayer::BuildIndex>: Creating a TChainIndex unsuccessful - switching to TTreeIndex
+Event processed particle: 0
+Event processed particle: 10000
+Event processed particle: 20000
+Event processed particle: 30000
+Event processed particle: 40000
+Event processed particle: 50000
+Event processed particle: 60000
+Event processed particle: 70000
+Event processed particle: 80000
+Event processed particle: 90000
+Event processed particle: 100000
+Event processed particle: 110000
+Event processed particle: 120000
+Event processed particle: 130000
+Event processed particle: 140000
+Event processed particle: 150000
+Event processed particle: 160000
+Event processed particle: 170000
+Event processed particle: 180000
+Event processed particle: 190000
+Event processed particle: 200000
+Event processed particle: 210000
+Event processed particle: 220000
+Event processed particle: 230000
+Event processed particle: 240000
+Event processed particle: 250000
+Event processed particle: 260000
+Event processed particle: 270000
+Event processed particle: 280000
+Event processed particle: 290000
+Event processed particle: 300000
+Event processed particle: 310000
+Event processed particle: 320000
+Event processed particle: 330000
+Event processed particle: 340000
+Event processed particle: 350000
+Event processed particle: 360000
+Event processed particle: 370000
+Event processed particle: 380000
+Event processed particle: 390000
+Event processed particle: 400000
+Event processed particle: 410000
+Event processed particle: 420000
+Event processed particle: 430000
+Event processed particle: 440000
+Event processed particle: 450000
+Event processed particle: 460000
+Event processed particle: 470000
+Event processed particle: 480000
+Event processed particle: 490000
+Event processed particle: 500000
+Event processed particle: 510000
+Event processed particle: 520000
+Event processed particle: 530000
+Event processed particle: 540000
+Event processed particle: 550000
+Event processed particle: 560000
+Event processed particle: 570000
+Event processed particle: 580000
+Event processed particle: 590000
+Event processed particle: 600000
+Event processed particle: 610000
+Event processed particle: 620000
+Event processed particle: 630000
+Event processed particle: 640000
+Event processed particle: 650000
+Event processed particle: 660000
+Event processed particle: 670000
+Event processed particle: 680000
+Event processed particle: 690000
+Event processed particle: 700000
+Event processed particle: 710000
+Event processed particle: 720000
+Event processed particle: 730000
+Event processed particle: 740000
+Event processed particle: 750000
+Event processed particle: 760000
+Event processed particle: 770000
+Event processed particle: 780000
+Event processed particle: 790000
+Event processed particle: 800000
+Event processed particle: 810000
+Event processed particle: 820000
+Event processed particle: 830000
+Event processed particle: 840000
+Event processed particle: 850000
+Event processed particle: 860000
+Event processed particle: 870000
+Event processed particle: 880000
+Event processed particle: 890000
+Event processed particle: 900000
+Event processed particle: 910000
+Event processed particle: 920000
+Event processed particle: 930000
+Event processed particle: 940000
+Event processed particle: 950000
+Event processed particle: 960000
+Event processed particle: 970000
+Event processed particle: 980000
+Event processed particle: 990000
+Event processed particle: 1000000
+Event processed particle: 1010000
+Event processed particle: 1020000
+Event processed particle: 1030000
+Event processed particle: 1040000
+Event processed particle: 1050000
+Event processed particle: 1060000
+Event processed particle: 1070000
+Event processed particle: 1080000
+Event processed particle: 1090000
+Event processed particle: 1100000
+Event processed particle: 1110000
+Event processed particle: 1120000
+Event processed particle: 1130000
+Event processed particle: 1140000
+Event processed particle: 1150000
+Event processed particle: 1160000
+Event processed particle: 1170000
+Event processed particle: 1180000
+Event processed particle: 1190000
+Event processed particle: 1200000
+Event processed particle: 1210000
+Event processed particle: 1220000
+Event processed particle: 1230000
+Event processed particle: 1240000
+Event processed particle: 1250000
+Event processed particle: 1260000
+Event processed particle: 1270000
+Event processed particle: 1280000
+Event processed particle: 1290000
+Event processed particle: 1300000
+Event processed particle: 1310000
+Event processed particle: 1320000
+Event processed particle: 1330000
+Event processed particle: 1340000
+Event processed particle: 1350000
+Event processed particle: 1360000
+Event processed particle: 1370000
+Event processed particle: 1380000
+Event processed particle: 1390000
+Event processed particle: 1400000
+Event processed particle: 1410000
+Event processed particle: 1420000
+Event processed particle: 1430000
+Event processed particle: 1440000
+Event processed particle: 1450000
+Event processed particle: 1460000
+Event processed particle: 1470000
+Event processed particle: 1480000
+Event processed particle: 1490000
+Event processed particle: 1500000
+Event processed particle: 1510000
+Event processed particle: 1520000
+Event processed particle: 1530000
+Event processed particle: 1540000
+Event processed particle: 1550000
+Event processed particle: 1560000
+Event processed particle: 1570000
+Event processed particle: 1580000
+Event processed particle: 1590000
+Event processed particle: 1600000
+Event processed particle: 1610000
+Event processed particle: 1620000
+Event processed particle: 1630000
+Event processed particle: 1640000
+Event processed particle: 1650000
+Event processed particle: 1660000
+Event processed particle: 1670000
+Event processed particle: 1680000
+Event processed particle: 1690000
+Event processed particle: 1700000
+Event processed particle: 1710000
+Event processed particle: 1720000
+Event processed particle: 1730000
+Event processed particle: 1740000
+Event processed particle: 1750000
+Event processed particle: 1760000
+Event processed particle: 1770000
+Event processed particle: 1780000
+Event processed particle: 1790000
+Event processed particle: 1800000
+Event processed particle: 1810000
+Event processed particle: 1820000
+Event processed particle: 1830000
+Event processed particle: 1840000
+Event processed particle: 1850000
+Event processed particle: 1860000
+Event processed particle: 1870000
+Event processed particle: 1880000
+Event processed particle: 1890000
+Event processed particle: 1900000
+Event processed particle: 1910000
+Event processed particle: 1920000
+Event processed particle: 1930000
+Event processed particle: 1940000
+Event processed particle: 1950000
+Event processed particle: 1960000
+Event processed particle: 1970000
+Event processed particle: 1980000
+Event processed particle: 1990000
+Event processed particle: 2000000
+Event processed particle: 2010000
+Event processed particle: 2020000
+Event processed particle: 2030000
+Event processed particle: 2040000
+Event processed particle: 2050000
+Event processed particle: 2060000
+Event processed particle: 2070000
+Event processed particle: 2080000
+Event processed particle: 2090000
+Event processed particle: 2100000
+Event processed particle: 2110000
+Event processed particle: 2120000
+Event processed particle: 2130000
+Event processed particle: 2140000
+Event processed particle: 2150000
+Event processed particle: 2160000
+Event processed particle: 2170000
+Event processed particle: 2180000
+Event processed particle: 2190000
+Event processed particle: 2200000
+Event processed particle: 2210000
+Event processed particle: 2220000
+Event processed particle: 2230000
+Event processed particle: 2240000
+Event processed particle: 2250000
+Event processed particle: 2260000
+Event processed particle: 2270000
+Event processed particle: 2280000
+Event processed particle: 2290000
+Event processed particle: 2300000
+Event processed particle: 2310000
+Event processed particle: 2320000
+Event processed particle: 2330000
+Event processed particle: 2340000
+Event processed particle: 2350000
+Event processed particle: 2360000
+Event processed particle: 2370000
+Event processed particle: 2380000
+Event processed particle: 2390000
+Event processed particle: 2400000
+Event processed particle: 2410000
+Event processed particle: 2420000
+Event processed particle: 2430000
+Event processed particle: 2440000
+Event processed particle: 2450000
+Event processed particle: 2460000
+Event processed particle: 2470000
+Event processed particle: 2480000
+Event processed particle: 2490000
+Event processed particle: 2500000
+Event processed particle: 2510000
+Event processed particle: 2520000
+Event processed particle: 2530000
+Event processed particle: 2540000
+Event processed particle: 2550000
+Event processed particle: 2560000
+Event processed particle: 2570000
+Event processed particle: 2580000
+Event processed particle: 2590000
+Event processed particle: 2600000
+Event processed particle: 2610000
+Event processed particle: 2620000
+Event processed particle: 2630000
+Event processed particle: 2640000
+Event processed particle: 2650000
+Event processed particle: 2660000
+Event processed particle: 2670000
+Event processed particle: 2680000
+Event processed particle: 2690000
+Event processed particle: 2700000
+Event processed particle: 2710000
+Event processed particle: 2720000
+Event processed particle: 2730000
+Event processed particle: 2740000
+Event processed particle: 2750000
+Event processed particle: 2760000
+Event processed particle: 2770000
+Event processed particle: 2780000
+Event processed particle: 2790000
+Event processed particle: 2800000
+Event processed particle: 2810000
+Event processed particle: 2820000
+Event processed particle: 2830000
+Event processed particle: 2840000
+Event processed particle: 2850000
+Event processed particle: 2860000
+Event processed particle: 2870000
+Event processed particle: 2880000
+Event processed particle: 2890000
+Event processed particle: 2900000
+Event processed particle: 2910000
+Event processed particle: 2920000
+Event processed particle: 2930000
+Event processed particle: 2940000
+Event processed particle: 2950000
+Event processed particle: 2960000
+Event processed particle: 2970000
+Event processed particle: 2980000
+Event processed particle: 2990000
+Event processed particle: 3000000
+Event processed particle: 3010000
+Event processed particle: 3020000
+Event processed particle: 3030000
+Event processed particle: 3040000
+Event processed particle: 3050000
+Event processed particle: 3060000
+Event processed particle: 3070000
+Event processed particle: 3080000
+Event processed particle: 3090000
+Event processed particle: 3100000
+Event processed particle: 3110000
+Event processed particle: 3120000
+Event processed particle: 3130000
+Event processed particle: 3140000
+Event processed particle: 3150000
+Event processed particle: 3160000
+Event processed particle: 3170000
+Event processed particle: 3180000
+Event processed particle: 3190000
+Event processed particle: 3200000
+Event processed particle: 3210000
+Event processed particle: 3220000
+Event processed particle: 3230000
+Event processed particle: 3240000
+Event processed particle: 3250000
+Event processed particle: 3260000
+Event processed particle: 3270000
+Event processed particle: 3280000
+Event processed particle: 3290000
+Event processed particle: 3300000
+Event processed particle: 3310000
+Event processed particle: 3320000
+Event processed particle: 3330000
+Event processed particle: 3340000
+Event processed particle: 3350000
+Event processed particle: 3360000
+Event processed particle: 3370000
+Event processed particle: 3380000
+Event processed particle: 3390000
+Event processed particle: 3400000
+Event processed particle: 3410000
+Event processed particle: 3420000
+Event processed particle: 3430000
+Event processed particle: 3440000
+Event processed particle: 3450000
+Event processed particle: 3460000
+Event processed particle: 3470000
+Event processed particle: 3480000
+Event processed particle: 3490000
+Event processed particle: 3500000
+Event processed particle: 3510000
+Event processed particle: 3520000
+Event processed particle: 3530000
+Event processed particle: 3540000
+Event processed particle: 3550000
+Event processed particle: 3560000
+Event processed particle: 3570000
+Event processed particle: 3580000
+Event processed particle: 3590000
+Event processed particle: 3600000
+Event processed particle: 3610000
+Event processed particle: 3620000
+Event processed nominal: 0
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_index
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_flag
+Error in <TTree::SetBranchStatus>: unknown branch -> mass
+Error in <TTree::SetBranchStatus>: unknown branch -> mass1
+Error in <TTree::SetBranchStatus>: unknown branch -> mass2
+Error in <TTree::SetBranchStatus>: unknown branch -> mass3
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_all
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_lep
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_had
+Error in <TTree::SetBranchStatus>: unknown branch -> chi
+Error in <TTree::SetBranchStatus>: unknown branch -> chi1
+Error in <TTree::SetBranchStatus>: unknown branch -> chi2
+Error in <TTree::SetBranchStatus>: unknown branch -> chi3
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_mlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_drlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> W_pt
+Error in <TTree::SetBranchStatus>: unknown branch -> photon_conversion_type
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_prod
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_dec
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_fakes
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_other_photons
+ *** Break *** bus error
+
+
+
+===========================================================
+There was a crash.
+This is the entire stack trace of all threads:
+===========================================================
+#0  0x0000155553eca68b in waitpid () from /lib64/libc.so.6
+#1  0x0000155553e2cce7 in do_system () from /lib64/libc.so.6
+#2  0x000015555212f2bf in TUnixSystem::StackTrace() () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libCore.so
+#3  0x0000155552511433 in (anonymous namespace)::TExceptionHandlerImp::HandleException(int) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy_backend.so
+#4  0x000015555212eaf1 in TUnixSystem::DispatchSignals(ESignals) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libCore.so
+#5  <signal handler called>
+#6  0x000015555042d86b in int TStreamerInfoActions::VectorLooper::ReadCollectionBasicType<double>(TBuffer&, void*, TStreamerInfoActions::TConfiguration const*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libRIO.so
+#7  0x00001555502d7025 in TBufferFile::ApplySequence(TStreamerInfoActions::TActionSequence const&, void*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libRIO.so
+#8  0x0000155534e42e67 in TBranchElement::ReadLeavesMember(TBuffer&) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libTree.so
+#9  0x0000155534e3b729 in TBranch::GetEntry(long long, int) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libTree.so
+#10 0x0000155534e4e014 in TBranchElement::GetEntry(long long, int) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libTree.so
+#11 0x0000155534eb29c0 in TTree::GetEntry(long long, int) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libTree.so
+#12 0x00001555317170e4 in Algorithm::execute(TChain*, TChain*) () from /home/g051663/BD_updated_folder/ljet_analysis/build/libAnalysis.so
+#13 0x000015553170bc26 in EventLoop::execute_nominal_particle() () from /home/g051663/BD_updated_folder/ljet_analysis/build/libAnalysis.so
+#14 0x0000155552511b4f in WrapperCall(long, unsigned long, void*, void*, void*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy_backend.so
+#15 0x00001555353e3665 in CPyCppyy::(anonymous namespace)::VoidExecutor::Execute(long, void*, CPyCppyy::CallContext*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy.so
+#16 0x00001555353cb187 in CPyCppyy::CPPMethod::ExecuteFast(void*, long, CPyCppyy::CallContext*) [clone .isra.0] () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy.so
+#17 0x00001555353ccde6 in CPyCppyy::CPPMethod::Execute(void*, long, CPyCppyy::CallContext*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy.so
+#18 0x00001555353cd5eb in CPyCppyy::CPPMethod::Call(CPyCppyy::CPPInstance*&, _object* const*, unsigned long, _object*, CPyCppyy::CallContext*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy.so
+#19 0x00001555353d38c4 in CPyCppyy::(anonymous namespace)::mp_vectorcall(CPyCppyy::CPPOverload*, _object* const*, unsigned long, _object*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy.so
+#20 0x0000155554d3eb48 in _PyObject_VectorcallTstate (kwnames=<optimized out>, nargsf=<optimized out>, args=<optimized out>, callable=0x1555332682c0, tstate=0x1555552e1698 <_PyRuntime+166328>) at ./Include/internal/pycore_call.h:92
+#21 PyObject_Vectorcall (callable=0x1555332682c0, args=<optimized out>, nargsf=<optimized out>, kwnames=<optimized out>) at Objects/call.c:299
+#22 0x0000155554dbbf4a in _PyEval_EvalFrameDefault (tstate=<optimized out>, frame=0x155555540088, throwflag=<optimized out>) at Python/ceval.c:4772
+#23 0x0000155554dba69c in _PyEval_EvalFrame (throwflag=0, frame=0x155555540020, tstate=0x1555552e1698 <_PyRuntime+166328>) at ./Include/internal/pycore_ceval.h:73
+#24 _PyEval_Vector (tstate=<optimized out>, func=<optimized out>, locals=<optimized out>, args=<optimized out>, argcount=0, kwnames=<optimized out>) at Python/ceval.c:6435
+#25 0x0000155554e4796a in PyEval_EvalCode (co=co
+entry=0x7777d0, globals=globals
+entry=0x155553cd6080, locals=locals
+entry=0x155553cd6080) at Python/ceval.c:1154
+#26 0x0000155554e5c57d in run_eval_code_obj (tstate=0x1555552e1698 <_PyRuntime+166328>, co=0x7777d0, globals=0x155553cd6080, locals=0x155553cd6080) at Python/pythonrun.c:1714
+#27 0x0000155554e5c50b in run_mod (mod=<optimized out>, filename=<optimized out>, globals=0x155553cd6080, locals=0x155553cd6080, flags=<optimized out>, arena=<optimized out>) at Python/pythonrun.c:1735
+#28 0x0000155554e5cd41 in pyrun_file (fp=fp
+entry=0x602370, filename=filename
+entry=0x15555547c530, start=start
+entry=257, globals=globals
+entry=0x155553cd6080, locals=locals
+entry=0x155553cd6080, closeit=closeit
+entry=1, flags=0x7fffffffb228) at Python/pythonrun.c:1630
+#29 0x0000155554e5c850 in _PyRun_SimpleFileObject (fp=0x602370, filename=0x15555547c530, closeit=1, flags=0x7fffffffb228) at Python/pythonrun.c:440
+#30 0x0000155554e5c693 in _PyRun_AnyFileObject (fp=fp
+entry=0x602370, filename=filename
+entry=0x15555547c530, closeit=closeit
+entry=1, flags=flags
+entry=0x7fffffffb228) at Python/pythonrun.c:79
+#31 0x0000155554e64a06 in pymain_run_file_obj (skip_source_first_line=<optimized out>, filename=0x15555547c530, program_name=0x155553cd6270) at Modules/main.c:360
+#32 pymain_run_file (config=0x1555552c76e0 <_PyRuntime+59904>) at Modules/main.c:379
+#33 pymain_run_python (exitcode=0x7fffffffb224) at Modules/main.c:601
+#34 Py_RunMain () at Modules/main.c:680
+#35 0x0000155554e64639 in Py_BytesMain (argc=<optimized out>, argv=<optimized out>) at Modules/main.c:734
+#36 0x0000155553e0bd85 in __libc_start_main () from /lib64/libc.so.6
+#37 0x000000000040062e in _start ()
+===========================================================
+
+
+The lines below might hint at the cause of the crash. If you see question
+marks as part of the stack trace, try to recompile with debugging information
+enabled and export CLING_DEBUG=1 environment variable before running.
+You may get help by asking at the ROOT forum https://root.cern/forum
+preferably using the command (.forum bug) in the ROOT prompt.
+Only if you are really convinced it is a bug in ROOT then please submit a
+report at https://root.cern/bugs or (preferably) using the command (.gh bug) in
+the ROOT prompt. Please post the ENTIRE stack trace
+from above as an attachment in addition to anything else
+that might help us fixing this issue.
+===========================================================
+#6  0x000015555042d86b in int TStreamerInfoActions::VectorLooper::ReadCollectionBasicType<double>(TBuffer&, void*, TStreamerInfoActions::TConfiguration const*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libRIO.so
+#7  0x00001555502d7025 in TBufferFile::ApplySequence(TStreamerInfoActions::TActionSequence const&, void*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libRIO.so
+#8  0x0000155534e42e67 in TBranchElement::ReadLeavesMember(TBuffer&) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libTree.so
+#9  0x0000155534e3b729 in TBranch::GetEntry(long long, int) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libTree.so
+#10 0x0000155534e4e014 in TBranchElement::GetEntry(long long, int) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libTree.so
+#11 0x0000155534eb29c0 in TTree::GetEntry(long long, int) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libTree.so
+#12 0x00001555317170e4 in Algorithm::execute(TChain*, TChain*) () from /home/g051663/BD_updated_folder/ljet_analysis/build/libAnalysis.so
+#13 0x000015553170bc26 in EventLoop::execute_nominal_particle() () from /home/g051663/BD_updated_folder/ljet_analysis/build/libAnalysis.so
+#14 0x0000155552511b4f in WrapperCall(long, unsigned long, void*, void*, void*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy_backend.so
+#15 0x00001555353e3665 in CPyCppyy::(anonymous namespace)::VoidExecutor::Execute(long, void*, CPyCppyy::CallContext*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy.so
+#16 0x00001555353cb187 in CPyCppyy::CPPMethod::ExecuteFast(void*, long, CPyCppyy::CallContext*) [clone .isra.0] () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy.so
+#17 0x00001555353ccde6 in CPyCppyy::CPPMethod::Execute(void*, long, CPyCppyy::CallContext*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy.so
+#18 0x00001555353cd5eb in CPyCppyy::CPPMethod::Call(CPyCppyy::CPPInstance*&, _object* const*, unsigned long, _object*, CPyCppyy::CallContext*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy.so
+#19 0x00001555353d38c4 in CPyCppyy::(anonymous namespace)::mp_vectorcall(CPyCppyy::CPPOverload*, _object* const*, unsigned long, _object*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy.so
+#20 0x0000155554d3eb48 in _PyObject_VectorcallTstate (kwnames=<optimized out>, nargsf=<optimized out>, args=<optimized out>, callable=0x1555332682c0, tstate=0x1555552e1698 <_PyRuntime+166328>) at ./Include/internal/pycore_call.h:92
+#21 PyObject_Vectorcall (callable=0x1555332682c0, args=<optimized out>, nargsf=<optimized out>, kwnames=<optimized out>) at Objects/call.c:299
+#22 0x0000155554dbbf4a in _PyEval_EvalFrameDefault (tstate=<optimized out>, frame=0x155555540088, throwflag=<optimized out>) at Python/ceval.c:4772
+#23 0x0000155554dba69c in _PyEval_EvalFrame (throwflag=0, frame=0x155555540020, tstate=0x1555552e1698 <_PyRuntime+166328>) at ./Include/internal/pycore_ceval.h:73
+#24 _PyEval_Vector (tstate=<optimized out>, func=<optimized out>, locals=<optimized out>, args=<optimized out>, argcount=0, kwnames=<optimized out>) at Python/ceval.c:6435
+#25 0x0000155554e4796a in PyEval_EvalCode (co=co
+entry=0x7777d0, globals=globals
+entry=0x155553cd6080, locals=locals
+entry=0x155553cd6080) at Python/ceval.c:1154
+#26 0x0000155554e5c57d in run_eval_code_obj (tstate=0x1555552e1698 <_PyRuntime+166328>, co=0x7777d0, globals=0x155553cd6080, locals=0x155553cd6080) at Python/pythonrun.c:1714
+#27 0x0000155554e5c50b in run_mod (mod=<optimized out>, filename=<optimized out>, globals=0x155553cd6080, locals=0x155553cd6080, flags=<optimized out>, arena=<optimized out>) at Python/pythonrun.c:1735
+#28 0x0000155554e5cd41 in pyrun_file (fp=fp
+entry=0x602370, filename=filename
+entry=0x15555547c530, start=start
+entry=257, globals=globals
+entry=0x155553cd6080, locals=locals
+entry=0x155553cd6080, closeit=closeit
+entry=1, flags=0x7fffffffb228) at Python/pythonrun.c:1630
+#29 0x0000155554e5c850 in _PyRun_SimpleFileObject (fp=0x602370, filename=0x15555547c530, closeit=1, flags=0x7fffffffb228) at Python/pythonrun.c:440
+#30 0x0000155554e5c693 in _PyRun_AnyFileObject (fp=fp
+entry=0x602370, filename=filename
+entry=0x15555547c530, closeit=closeit
+entry=1, flags=flags
+entry=0x7fffffffb228) at Python/pythonrun.c:79
+#31 0x0000155554e64a06 in pymain_run_file_obj (skip_source_first_line=<optimized out>, filename=0x15555547c530, program_name=0x155553cd6270) at Modules/main.c:360
+#32 pymain_run_file (config=0x1555552c76e0 <_PyRuntime+59904>) at Modules/main.c:379
+#33 pymain_run_python (exitcode=0x7fffffffb224) at Modules/main.c:601
+#34 Py_RunMain () at Modules/main.c:680
+#35 0x0000155554e64639 in Py_BytesMain (argc=<optimized out>, argv=<optimized out>) at Modules/main.c:734
+#36 0x0000155553e0bd85 in __libc_start_main () from /lib64/libc.so.6
+#37 0x000000000040062e in _start ()
+===========================================================
+
+
+ *** Break *** bus error
+
+
+
+===========================================================
+There was a crash.
+This is the entire stack trace of all threads:
+===========================================================
+#0  0x0000155553eca68b in waitpid () from /lib64/libc.so.6
+#1  0x0000155553e2cce7 in do_system () from /lib64/libc.so.6
+#2  0x000015555212f2bf in TUnixSystem::StackTrace() () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libCore.so
+#3  0x00001555525112b3 in (anonymous namespace)::TExceptionHandlerImp::HandleException(int) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy_backend.so
+#4  0x000015555212eaf1 in TUnixSystem::DispatchSignals(ESignals) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libCore.so
+#5  <signal handler called>
+#6  0x000015555042d86b in int TStreamerInfoActions::VectorLooper::ReadCollectionBasicType<double>(TBuffer&, void*, TStreamerInfoActions::TConfiguration const*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libRIO.so
+#7  0x00001555502d7025 in TBufferFile::ApplySequence(TStreamerInfoActions::TActionSequence const&, void*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libRIO.so
+#8  0x0000155534e42e67 in TBranchElement::ReadLeavesMember(TBuffer&) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libTree.so
+#9  0x0000155534e3b729 in TBranch::GetEntry(long long, int) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libTree.so
+#10 0x0000155534e4e014 in TBranchElement::GetEntry(long long, int) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libTree.so
+#11 0x0000155534eb29c0 in TTree::GetEntry(long long, int) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libTree.so
+#12 0x00001555317170e4 in Algorithm::execute(TChain*, TChain*) () from /home/g051663/BD_updated_folder/ljet_analysis/build/libAnalysis.so
+#13 0x000015553170bc26 in EventLoop::execute_nominal_particle() () from /home/g051663/BD_updated_folder/ljet_analysis/build/libAnalysis.so
+#14 0x0000155552511b4f in WrapperCall(long, unsigned long, void*, void*, void*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy_backend.so
+#15 0x00001555353e3665 in CPyCppyy::(anonymous namespace)::VoidExecutor::Execute(long, void*, CPyCppyy::CallContext*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy.so
+#16 0x00001555353cb187 in CPyCppyy::CPPMethod::ExecuteFast(void*, long, CPyCppyy::CallContext*) [clone .isra.0] () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy.so
+#17 0x00001555353ccde6 in CPyCppyy::CPPMethod::Execute(void*, long, CPyCppyy::CallContext*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy.so
+#18 0x00001555353cd5eb in CPyCppyy::CPPMethod::Call(CPyCppyy::CPPInstance*&, _object* const*, unsigned long, _object*, CPyCppyy::CallContext*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy.so
+#19 0x00001555353d38c4 in CPyCppyy::(anonymous namespace)::mp_vectorcall(CPyCppyy::CPPOverload*, _object* const*, unsigned long, _object*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy.so
+#20 0x0000155554d3eb48 in _PyObject_VectorcallTstate (kwnames=<optimized out>, nargsf=<optimized out>, args=<optimized out>, callable=0x1555332682c0, tstate=0x1555552e1698 <_PyRuntime+166328>) at ./Include/internal/pycore_call.h:92
+#21 PyObject_Vectorcall (callable=0x1555332682c0, args=<optimized out>, nargsf=<optimized out>, kwnames=<optimized out>) at Objects/call.c:299
+#22 0x0000155554dbbf4a in _PyEval_EvalFrameDefault (tstate=<optimized out>, frame=0x155555540088, throwflag=<optimized out>) at Python/ceval.c:4772
+#23 0x0000155554dba69c in _PyEval_EvalFrame (throwflag=0, frame=0x155555540020, tstate=0x1555552e1698 <_PyRuntime+166328>) at ./Include/internal/pycore_ceval.h:73
+#24 _PyEval_Vector (tstate=<optimized out>, func=<optimized out>, locals=<optimized out>, args=<optimized out>, argcount=0, kwnames=<optimized out>) at Python/ceval.c:6435
+#25 0x0000155554e4796a in PyEval_EvalCode (co=co
+entry=0x7777d0, globals=globals
+entry=0x155553cd6080, locals=locals
+entry=0x155553cd6080) at Python/ceval.c:1154
+#26 0x0000155554e5c57d in run_eval_code_obj (tstate=0x1555552e1698 <_PyRuntime+166328>, co=0x7777d0, globals=0x155553cd6080, locals=0x155553cd6080) at Python/pythonrun.c:1714
+#27 0x0000155554e5c50b in run_mod (mod=<optimized out>, filename=<optimized out>, globals=0x155553cd6080, locals=0x155553cd6080, flags=<optimized out>, arena=<optimized out>) at Python/pythonrun.c:1735
+#28 0x0000155554e5cd41 in pyrun_file (fp=fp
+entry=0x602370, filename=filename
+entry=0x15555547c530, start=start
+entry=257, globals=globals
+entry=0x155553cd6080, locals=locals
+entry=0x155553cd6080, closeit=closeit
+entry=1, flags=0x7fffffffb228) at Python/pythonrun.c:1630
+#29 0x0000155554e5c850 in _PyRun_SimpleFileObject (fp=0x602370, filename=0x15555547c530, closeit=1, flags=0x7fffffffb228) at Python/pythonrun.c:440
+#30 0x0000155554e5c693 in _PyRun_AnyFileObject (fp=fp
+entry=0x602370, filename=filename
+entry=0x15555547c530, closeit=closeit
+entry=1, flags=flags
+entry=0x7fffffffb228) at Python/pythonrun.c:79
+#31 0x0000155554e64a06 in pymain_run_file_obj (skip_source_first_line=<optimized out>, filename=0x15555547c530, program_name=0x155553cd6270) at Modules/main.c:360
+#32 pymain_run_file (config=0x1555552c76e0 <_PyRuntime+59904>) at Modules/main.c:379
+#33 pymain_run_python (exitcode=0x7fffffffb224) at Modules/main.c:601
+#34 Py_RunMain () at Modules/main.c:680
+#35 0x0000155554e64639 in Py_BytesMain (argc=<optimized out>, argv=<optimized out>) at Modules/main.c:734
+#36 0x0000155553e0bd85 in __libc_start_main () from /lib64/libc.so.6
+#37 0x000000000040062e in _start ()
+===========================================================
+
+
+The lines below might hint at the cause of the crash. If you see question
+marks as part of the stack trace, try to recompile with debugging information
+enabled and export CLING_DEBUG=1 environment variable before running.
+You may get help by asking at the ROOT forum https://root.cern/forum
+preferably using the command (.forum bug) in the ROOT prompt.
+Only if you are really convinced it is a bug in ROOT then please submit a
+report at https://root.cern/bugs or (preferably) using the command (.gh bug) in
+the ROOT prompt. Please post the ENTIRE stack trace
+from above as an attachment in addition to anything else
+that might help us fixing this issue.
+===========================================================
+#6  0x000015555042d86b in int TStreamerInfoActions::VectorLooper::ReadCollectionBasicType<double>(TBuffer&, void*, TStreamerInfoActions::TConfiguration const*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libRIO.so
+#7  0x00001555502d7025 in TBufferFile::ApplySequence(TStreamerInfoActions::TActionSequence const&, void*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libRIO.so
+#8  0x0000155534e42e67 in TBranchElement::ReadLeavesMember(TBuffer&) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libTree.so
+#9  0x0000155534e3b729 in TBranch::GetEntry(long long, int) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libTree.so
+#10 0x0000155534e4e014 in TBranchElement::GetEntry(long long, int) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libTree.so
+#11 0x0000155534eb29c0 in TTree::GetEntry(long long, int) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libTree.so
+#12 0x00001555317170e4 in Algorithm::execute(TChain*, TChain*) () from /home/g051663/BD_updated_folder/ljet_analysis/build/libAnalysis.so
+#13 0x000015553170bc26 in EventLoop::execute_nominal_particle() () from /home/g051663/BD_updated_folder/ljet_analysis/build/libAnalysis.so
+#14 0x0000155552511b4f in WrapperCall(long, unsigned long, void*, void*, void*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy_backend.so
+#15 0x00001555353e3665 in CPyCppyy::(anonymous namespace)::VoidExecutor::Execute(long, void*, CPyCppyy::CallContext*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy.so
+#16 0x00001555353cb187 in CPyCppyy::CPPMethod::ExecuteFast(void*, long, CPyCppyy::CallContext*) [clone .isra.0] () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy.so
+#17 0x00001555353ccde6 in CPyCppyy::CPPMethod::Execute(void*, long, CPyCppyy::CallContext*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy.so
+#18 0x00001555353cd5eb in CPyCppyy::CPPMethod::Call(CPyCppyy::CPPInstance*&, _object* const*, unsigned long, _object*, CPyCppyy::CallContext*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy.so
+#19 0x00001555353d38c4 in CPyCppyy::(anonymous namespace)::mp_vectorcall(CPyCppyy::CPPOverload*, _object* const*, unsigned long, _object*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy.so
+#20 0x0000155554d3eb48 in _PyObject_VectorcallTstate (kwnames=<optimized out>, nargsf=<optimized out>, args=<optimized out>, callable=0x1555332682c0, tstate=0x1555552e1698 <_PyRuntime+166328>) at ./Include/internal/pycore_call.h:92
+#21 PyObject_Vectorcall (callable=0x1555332682c0, args=<optimized out>, nargsf=<optimized out>, kwnames=<optimized out>) at Objects/call.c:299
+#22 0x0000155554dbbf4a in _PyEval_EvalFrameDefault (tstate=<optimized out>, frame=0x155555540088, throwflag=<optimized out>) at Python/ceval.c:4772
+#23 0x0000155554dba69c in _PyEval_EvalFrame (throwflag=0, frame=0x155555540020, tstate=0x1555552e1698 <_PyRuntime+166328>) at ./Include/internal/pycore_ceval.h:73
+#24 _PyEval_Vector (tstate=<optimized out>, func=<optimized out>, locals=<optimized out>, args=<optimized out>, argcount=0, kwnames=<optimized out>) at Python/ceval.c:6435
+#25 0x0000155554e4796a in PyEval_EvalCode (co=co
+entry=0x7777d0, globals=globals
+entry=0x155553cd6080, locals=locals
+entry=0x155553cd6080) at Python/ceval.c:1154
+#26 0x0000155554e5c57d in run_eval_code_obj (tstate=0x1555552e1698 <_PyRuntime+166328>, co=0x7777d0, globals=0x155553cd6080, locals=0x155553cd6080) at Python/pythonrun.c:1714
+#27 0x0000155554e5c50b in run_mod (mod=<optimized out>, filename=<optimized out>, globals=0x155553cd6080, locals=0x155553cd6080, flags=<optimized out>, arena=<optimized out>) at Python/pythonrun.c:1735
+#28 0x0000155554e5cd41 in pyrun_file (fp=fp
+entry=0x602370, filename=filename
+entry=0x15555547c530, start=start
+entry=257, globals=globals
+entry=0x155553cd6080, locals=locals
+entry=0x155553cd6080, closeit=closeit
+entry=1, flags=0x7fffffffb228) at Python/pythonrun.c:1630
+#29 0x0000155554e5c850 in _PyRun_SimpleFileObject (fp=0x602370, filename=0x15555547c530, closeit=1, flags=0x7fffffffb228) at Python/pythonrun.c:440
+#30 0x0000155554e5c693 in _PyRun_AnyFileObject (fp=fp
+entry=0x602370, filename=filename
+entry=0x15555547c530, closeit=closeit
+entry=1, flags=flags
+entry=0x7fffffffb228) at Python/pythonrun.c:79
+#31 0x0000155554e64a06 in pymain_run_file_obj (skip_source_first_line=<optimized out>, filename=0x15555547c530, program_name=0x155553cd6270) at Modules/main.c:360
+#32 pymain_run_file (config=0x1555552c76e0 <_PyRuntime+59904>) at Modules/main.c:379
+#33 pymain_run_python (exitcode=0x7fffffffb224) at Modules/main.c:601
+#34 Py_RunMain () at Modules/main.c:680
+#35 0x0000155554e64639 in Py_BytesMain (argc=<optimized out>, argv=<optimized out>) at Modules/main.c:734
+#36 0x0000155553e0bd85 in __libc_start_main () from /lib64/libc.so.6
+#37 0x000000000040062e in _start ()
+===========================================================
+
+

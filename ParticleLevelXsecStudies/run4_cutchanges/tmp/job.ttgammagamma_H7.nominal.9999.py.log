@@ -1,0 +1,300 @@
+nice: cannot set niceness: Permission denied
+Error in <TAxis::SetBinLabel>: Illegal bin number: 0
+Error in <TAxis::SetBinLabel>: Illegal bin number: 0
+Error in <TChain::LoadTree>: Cannot find tree with name nominal;2 in file /home/g051663/workspace/Py8_ttyy/particle_mini_nosys/mc16a_TOPQ1_ejets_ttgammagamma_H7508780.1.root
+Reco level tree should be taken from the following files: 
+Added file: /home/g051663/workspace/Py8_ttyy/particle_mini_nosys/mc16a_TOPQ1_ejets_ttgammagamma_H7508780.1.root
+Added file: /home/g051663/workspace/Py8_ttyy/particle_mini_nosys/mc16a_TOPQ1_mujets_ttgammagamma_H7508780.1.root
+Added file: /home/g051663/workspace/Py8_ttyy/particle_mini_nosys/mc16d_TOPQ1_ejets_ttgammagamma_H7508780.1.root
+Added file: /home/g051663/workspace/Py8_ttyy/particle_mini_nosys/mc16d_TOPQ1_mujets_ttgammagamma_H7508780.1.root
+Added file: /home/g051663/workspace/Py8_ttyy/particle_mini_nosys/mc16e_TOPQ1_ejets_ttgammagamma_H7508780.1.root
+Added file: /home/g051663/workspace/Py8_ttyy/particle_mini_nosys/mc16e_TOPQ1_mujets_ttgammagamma_H7508780.1.root
+ treename nominal
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_index
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_flag
+Error in <TTree::SetBranchStatus>: unknown branch -> mass
+Error in <TTree::SetBranchStatus>: unknown branch -> mass1
+Error in <TTree::SetBranchStatus>: unknown branch -> mass2
+Error in <TTree::SetBranchStatus>: unknown branch -> mass3
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_all
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_lep
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_had
+Error in <TTree::SetBranchStatus>: unknown branch -> chi
+Error in <TTree::SetBranchStatus>: unknown branch -> chi1
+Error in <TTree::SetBranchStatus>: unknown branch -> chi2
+Error in <TTree::SetBranchStatus>: unknown branch -> chi3
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_mlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_drlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> W_pt
+Error in <TTree::SetBranchStatus>: unknown branch -> photon_conversion_type
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_prod
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_dec
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_fakes
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_other_photons
+Error in <TChain::SetBranchAddress>: The pointer type given "Double_t" (8) does not correspond to the type needed "vector<double>" by the branch: efakeSF
+Error in <TChain::SetBranchAddress>: The pointer type given "Double_t" (8) does not correspond to the type needed "vector<double>" by the branch: efakeSF_Up
+Error in <TChain::SetBranchAddress>: The pointer type given "Double_t" (8) does not correspond to the type needed "vector<double>" by the branch: efakeSF_Down
+Error in <TChain::SetBranchAddress>: The pointer type given "Double_t" (8) does not correspond to the type needed "vector<double>" by the branch: hfakeSF
+Error in <TChain::SetBranchAddress>: The pointer type given "Double_t" (8) does not correspond to the type needed "vector<double>" by the branch: hfakeSF_Up
+Error in <TChain::SetBranchAddress>: The pointer type given "Double_t" (8) does not correspond to the type needed "vector<double>" by the branch: hfakeSF_Down
+total entries : 325556
+Event 0
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_index
+Error in <TTree::SetBranchStatus>: unknown branch -> jet_DL1r_flag
+Error in <TTree::SetBranchStatus>: unknown branch -> mass
+Error in <TTree::SetBranchStatus>: unknown branch -> mass1
+Error in <TTree::SetBranchStatus>: unknown branch -> mass2
+Error in <TTree::SetBranchStatus>: unknown branch -> mass3
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_all
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_lep
+Error in <TTree::SetBranchStatus>: unknown branch -> mass_W_had
+Error in <TTree::SetBranchStatus>: unknown branch -> chi
+Error in <TTree::SetBranchStatus>: unknown branch -> chi1
+Error in <TTree::SetBranchStatus>: unknown branch -> chi2
+Error in <TTree::SetBranchStatus>: unknown branch -> chi3
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_mlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> lep_drlb70
+Error in <TTree::SetBranchStatus>: unknown branch -> W_pt
+Error in <TTree::SetBranchStatus>: unknown branch -> photon_conversion_type
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_prod
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_tty_dec
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_fakes
+Error in <TTree::SetBranchStatus>: unknown branch -> MyModel_other_photons
+ *** Break *** bus error
+
+
+
+===========================================================
+There was a crash.
+This is the entire stack trace of all threads:
+===========================================================
+#0  0x0000155553eca68b in waitpid () from /lib64/libc.so.6
+#1  0x0000155553e2cce7 in do_system () from /lib64/libc.so.6
+#2  0x000015555212f2bf in TUnixSystem::StackTrace() () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libCore.so
+#3  0x0000155552511433 in (anonymous namespace)::TExceptionHandlerImp::HandleException(int) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy_backend.so
+#4  0x000015555212eaf1 in TUnixSystem::DispatchSignals(ESignals) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libCore.so
+#5  <signal handler called>
+#6  0x000015555042d86b in int TStreamerInfoActions::VectorLooper::ReadCollectionBasicType<double>(TBuffer&, void*, TStreamerInfoActions::TConfiguration const*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libRIO.so
+#7  0x00001555502d7025 in TBufferFile::ApplySequence(TStreamerInfoActions::TActionSequence const&, void*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libRIO.so
+#8  0x0000155534e42e67 in TBranchElement::ReadLeavesMember(TBuffer&) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libTree.so
+#9  0x0000155534e3b729 in TBranch::GetEntry(long long, int) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libTree.so
+#10 0x0000155534e4e014 in TBranchElement::GetEntry(long long, int) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libTree.so
+#11 0x0000155534eb29c0 in TTree::GetEntry(long long, int) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libTree.so
+#12 0x000015553170b06a in EventLoop::execute() () from /home/g051663/BD_updated_folder/ljet_analysis/build/libAnalysis.so
+#13 0x0000155552511b4f in WrapperCall(long, unsigned long, void*, void*, void*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy_backend.so
+#14 0x00001555353e3665 in CPyCppyy::(anonymous namespace)::VoidExecutor::Execute(long, void*, CPyCppyy::CallContext*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy.so
+#15 0x00001555353cb187 in CPyCppyy::CPPMethod::ExecuteFast(void*, long, CPyCppyy::CallContext*) [clone .isra.0] () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy.so
+#16 0x00001555353ccde6 in CPyCppyy::CPPMethod::Execute(void*, long, CPyCppyy::CallContext*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy.so
+#17 0x00001555353cd5eb in CPyCppyy::CPPMethod::Call(CPyCppyy::CPPInstance*&, _object* const*, unsigned long, _object*, CPyCppyy::CallContext*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy.so
+#18 0x00001555353d38c4 in CPyCppyy::(anonymous namespace)::mp_vectorcall(CPyCppyy::CPPOverload*, _object* const*, unsigned long, _object*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy.so
+#19 0x0000155554d3eb48 in _PyObject_VectorcallTstate (kwnames=<optimized out>, nargsf=<optimized out>, args=<optimized out>, callable=0x155533288440, tstate=0x1555552e1698 <_PyRuntime+166328>) at ./Include/internal/pycore_call.h:92
+#20 PyObject_Vectorcall (callable=0x155533288440, args=<optimized out>, nargsf=<optimized out>, kwnames=<optimized out>) at Objects/call.c:299
+#21 0x0000155554dbbf4a in _PyEval_EvalFrameDefault (tstate=<optimized out>, frame=0x155555540088, throwflag=<optimized out>) at Python/ceval.c:4772
+#22 0x0000155554dba69c in _PyEval_EvalFrame (throwflag=0, frame=0x155555540020, tstate=0x1555552e1698 <_PyRuntime+166328>) at ./Include/internal/pycore_ceval.h:73
+#23 _PyEval_Vector (tstate=<optimized out>, func=<optimized out>, locals=<optimized out>, args=<optimized out>, argcount=0, kwnames=<optimized out>) at Python/ceval.c:6435
+#24 0x0000155554e4796a in PyEval_EvalCode (co=co
+entry=0x777650, globals=globals
+entry=0x155553cd6080, locals=locals
+entry=0x155553cd6080) at Python/ceval.c:1154
+#25 0x0000155554e5c57d in run_eval_code_obj (tstate=0x1555552e1698 <_PyRuntime+166328>, co=0x777650, globals=0x155553cd6080, locals=0x155553cd6080) at Python/pythonrun.c:1714
+#26 0x0000155554e5c50b in run_mod (mod=<optimized out>, filename=<optimized out>, globals=0x155553cd6080, locals=0x155553cd6080, flags=<optimized out>, arena=<optimized out>) at Python/pythonrun.c:1735
+#27 0x0000155554e5cd41 in pyrun_file (fp=fp
+entry=0x61dfc0, filename=filename
+entry=0x15555547c530, start=start
+entry=257, globals=globals
+entry=0x155553cd6080, locals=locals
+entry=0x155553cd6080, closeit=closeit
+entry=1, flags=0x7fffffffb248) at Python/pythonrun.c:1630
+#28 0x0000155554e5c850 in _PyRun_SimpleFileObject (fp=0x61dfc0, filename=0x15555547c530, closeit=1, flags=0x7fffffffb248) at Python/pythonrun.c:440
+#29 0x0000155554e5c693 in _PyRun_AnyFileObject (fp=fp
+entry=0x61dfc0, filename=filename
+entry=0x15555547c530, closeit=closeit
+entry=1, flags=flags
+entry=0x7fffffffb248) at Python/pythonrun.c:79
+#30 0x0000155554e64a06 in pymain_run_file_obj (skip_source_first_line=<optimized out>, filename=0x15555547c530, program_name=0x155553cd6270) at Modules/main.c:360
+#31 pymain_run_file (config=0x1555552c76e0 <_PyRuntime+59904>) at Modules/main.c:379
+#32 pymain_run_python (exitcode=0x7fffffffb244) at Modules/main.c:601
+#33 Py_RunMain () at Modules/main.c:680
+#34 0x0000155554e64639 in Py_BytesMain (argc=<optimized out>, argv=<optimized out>) at Modules/main.c:734
+#35 0x0000155553e0bd85 in __libc_start_main () from /lib64/libc.so.6
+#36 0x000000000040062e in _start ()
+===========================================================
+
+
+The lines below might hint at the cause of the crash. If you see question
+marks as part of the stack trace, try to recompile with debugging information
+enabled and export CLING_DEBUG=1 environment variable before running.
+You may get help by asking at the ROOT forum https://root.cern/forum
+preferably using the command (.forum bug) in the ROOT prompt.
+Only if you are really convinced it is a bug in ROOT then please submit a
+report at https://root.cern/bugs or (preferably) using the command (.gh bug) in
+the ROOT prompt. Please post the ENTIRE stack trace
+from above as an attachment in addition to anything else
+that might help us fixing this issue.
+===========================================================
+#6  0x000015555042d86b in int TStreamerInfoActions::VectorLooper::ReadCollectionBasicType<double>(TBuffer&, void*, TStreamerInfoActions::TConfiguration const*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libRIO.so
+#7  0x00001555502d7025 in TBufferFile::ApplySequence(TStreamerInfoActions::TActionSequence const&, void*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libRIO.so
+#8  0x0000155534e42e67 in TBranchElement::ReadLeavesMember(TBuffer&) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libTree.so
+#9  0x0000155534e3b729 in TBranch::GetEntry(long long, int) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libTree.so
+#10 0x0000155534e4e014 in TBranchElement::GetEntry(long long, int) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libTree.so
+#11 0x0000155534eb29c0 in TTree::GetEntry(long long, int) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libTree.so
+#12 0x000015553170b06a in EventLoop::execute() () from /home/g051663/BD_updated_folder/ljet_analysis/build/libAnalysis.so
+#13 0x0000155552511b4f in WrapperCall(long, unsigned long, void*, void*, void*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy_backend.so
+#14 0x00001555353e3665 in CPyCppyy::(anonymous namespace)::VoidExecutor::Execute(long, void*, CPyCppyy::CallContext*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy.so
+#15 0x00001555353cb187 in CPyCppyy::CPPMethod::ExecuteFast(void*, long, CPyCppyy::CallContext*) [clone .isra.0] () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy.so
+#16 0x00001555353ccde6 in CPyCppyy::CPPMethod::Execute(void*, long, CPyCppyy::CallContext*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy.so
+#17 0x00001555353cd5eb in CPyCppyy::CPPMethod::Call(CPyCppyy::CPPInstance*&, _object* const*, unsigned long, _object*, CPyCppyy::CallContext*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy.so
+#18 0x00001555353d38c4 in CPyCppyy::(anonymous namespace)::mp_vectorcall(CPyCppyy::CPPOverload*, _object* const*, unsigned long, _object*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy.so
+#19 0x0000155554d3eb48 in _PyObject_VectorcallTstate (kwnames=<optimized out>, nargsf=<optimized out>, args=<optimized out>, callable=0x155533288440, tstate=0x1555552e1698 <_PyRuntime+166328>) at ./Include/internal/pycore_call.h:92
+#20 PyObject_Vectorcall (callable=0x155533288440, args=<optimized out>, nargsf=<optimized out>, kwnames=<optimized out>) at Objects/call.c:299
+#21 0x0000155554dbbf4a in _PyEval_EvalFrameDefault (tstate=<optimized out>, frame=0x155555540088, throwflag=<optimized out>) at Python/ceval.c:4772
+#22 0x0000155554dba69c in _PyEval_EvalFrame (throwflag=0, frame=0x155555540020, tstate=0x1555552e1698 <_PyRuntime+166328>) at ./Include/internal/pycore_ceval.h:73
+#23 _PyEval_Vector (tstate=<optimized out>, func=<optimized out>, locals=<optimized out>, args=<optimized out>, argcount=0, kwnames=<optimized out>) at Python/ceval.c:6435
+#24 0x0000155554e4796a in PyEval_EvalCode (co=co
+entry=0x777650, globals=globals
+entry=0x155553cd6080, locals=locals
+entry=0x155553cd6080) at Python/ceval.c:1154
+#25 0x0000155554e5c57d in run_eval_code_obj (tstate=0x1555552e1698 <_PyRuntime+166328>, co=0x777650, globals=0x155553cd6080, locals=0x155553cd6080) at Python/pythonrun.c:1714
+#26 0x0000155554e5c50b in run_mod (mod=<optimized out>, filename=<optimized out>, globals=0x155553cd6080, locals=0x155553cd6080, flags=<optimized out>, arena=<optimized out>) at Python/pythonrun.c:1735
+#27 0x0000155554e5cd41 in pyrun_file (fp=fp
+entry=0x61dfc0, filename=filename
+entry=0x15555547c530, start=start
+entry=257, globals=globals
+entry=0x155553cd6080, locals=locals
+entry=0x155553cd6080, closeit=closeit
+entry=1, flags=0x7fffffffb248) at Python/pythonrun.c:1630
+#28 0x0000155554e5c850 in _PyRun_SimpleFileObject (fp=0x61dfc0, filename=0x15555547c530, closeit=1, flags=0x7fffffffb248) at Python/pythonrun.c:440
+#29 0x0000155554e5c693 in _PyRun_AnyFileObject (fp=fp
+entry=0x61dfc0, filename=filename
+entry=0x15555547c530, closeit=closeit
+entry=1, flags=flags
+entry=0x7fffffffb248) at Python/pythonrun.c:79
+#30 0x0000155554e64a06 in pymain_run_file_obj (skip_source_first_line=<optimized out>, filename=0x15555547c530, program_name=0x155553cd6270) at Modules/main.c:360
+#31 pymain_run_file (config=0x1555552c76e0 <_PyRuntime+59904>) at Modules/main.c:379
+#32 pymain_run_python (exitcode=0x7fffffffb244) at Modules/main.c:601
+#33 Py_RunMain () at Modules/main.c:680
+#34 0x0000155554e64639 in Py_BytesMain (argc=<optimized out>, argv=<optimized out>) at Modules/main.c:734
+#35 0x0000155553e0bd85 in __libc_start_main () from /lib64/libc.so.6
+#36 0x000000000040062e in _start ()
+===========================================================
+
+
+ *** Break *** bus error
+
+
+
+===========================================================
+There was a crash.
+This is the entire stack trace of all threads:
+===========================================================
+#0  0x0000155553eca68b in waitpid () from /lib64/libc.so.6
+#1  0x0000155553e2cce7 in do_system () from /lib64/libc.so.6
+#2  0x000015555212f2bf in TUnixSystem::StackTrace() () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libCore.so
+#3  0x00001555525112b3 in (anonymous namespace)::TExceptionHandlerImp::HandleException(int) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy_backend.so
+#4  0x000015555212eaf1 in TUnixSystem::DispatchSignals(ESignals) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libCore.so
+#5  <signal handler called>
+#6  0x000015555042d86b in int TStreamerInfoActions::VectorLooper::ReadCollectionBasicType<double>(TBuffer&, void*, TStreamerInfoActions::TConfiguration const*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libRIO.so
+#7  0x00001555502d7025 in TBufferFile::ApplySequence(TStreamerInfoActions::TActionSequence const&, void*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libRIO.so
+#8  0x0000155534e42e67 in TBranchElement::ReadLeavesMember(TBuffer&) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libTree.so
+#9  0x0000155534e3b729 in TBranch::GetEntry(long long, int) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libTree.so
+#10 0x0000155534e4e014 in TBranchElement::GetEntry(long long, int) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libTree.so
+#11 0x0000155534eb29c0 in TTree::GetEntry(long long, int) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libTree.so
+#12 0x000015553170b06a in EventLoop::execute() () from /home/g051663/BD_updated_folder/ljet_analysis/build/libAnalysis.so
+#13 0x0000155552511b4f in WrapperCall(long, unsigned long, void*, void*, void*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy_backend.so
+#14 0x00001555353e3665 in CPyCppyy::(anonymous namespace)::VoidExecutor::Execute(long, void*, CPyCppyy::CallContext*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy.so
+#15 0x00001555353cb187 in CPyCppyy::CPPMethod::ExecuteFast(void*, long, CPyCppyy::CallContext*) [clone .isra.0] () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy.so
+#16 0x00001555353ccde6 in CPyCppyy::CPPMethod::Execute(void*, long, CPyCppyy::CallContext*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy.so
+#17 0x00001555353cd5eb in CPyCppyy::CPPMethod::Call(CPyCppyy::CPPInstance*&, _object* const*, unsigned long, _object*, CPyCppyy::CallContext*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy.so
+#18 0x00001555353d38c4 in CPyCppyy::(anonymous namespace)::mp_vectorcall(CPyCppyy::CPPOverload*, _object* const*, unsigned long, _object*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy.so
+#19 0x0000155554d3eb48 in _PyObject_VectorcallTstate (kwnames=<optimized out>, nargsf=<optimized out>, args=<optimized out>, callable=0x155533288440, tstate=0x1555552e1698 <_PyRuntime+166328>) at ./Include/internal/pycore_call.h:92
+#20 PyObject_Vectorcall (callable=0x155533288440, args=<optimized out>, nargsf=<optimized out>, kwnames=<optimized out>) at Objects/call.c:299
+#21 0x0000155554dbbf4a in _PyEval_EvalFrameDefault (tstate=<optimized out>, frame=0x155555540088, throwflag=<optimized out>) at Python/ceval.c:4772
+#22 0x0000155554dba69c in _PyEval_EvalFrame (throwflag=0, frame=0x155555540020, tstate=0x1555552e1698 <_PyRuntime+166328>) at ./Include/internal/pycore_ceval.h:73
+#23 _PyEval_Vector (tstate=<optimized out>, func=<optimized out>, locals=<optimized out>, args=<optimized out>, argcount=0, kwnames=<optimized out>) at Python/ceval.c:6435
+#24 0x0000155554e4796a in PyEval_EvalCode (co=co
+entry=0x777650, globals=globals
+entry=0x155553cd6080, locals=locals
+entry=0x155553cd6080) at Python/ceval.c:1154
+#25 0x0000155554e5c57d in run_eval_code_obj (tstate=0x1555552e1698 <_PyRuntime+166328>, co=0x777650, globals=0x155553cd6080, locals=0x155553cd6080) at Python/pythonrun.c:1714
+#26 0x0000155554e5c50b in run_mod (mod=<optimized out>, filename=<optimized out>, globals=0x155553cd6080, locals=0x155553cd6080, flags=<optimized out>, arena=<optimized out>) at Python/pythonrun.c:1735
+#27 0x0000155554e5cd41 in pyrun_file (fp=fp
+entry=0x61dfc0, filename=filename
+entry=0x15555547c530, start=start
+entry=257, globals=globals
+entry=0x155553cd6080, locals=locals
+entry=0x155553cd6080, closeit=closeit
+entry=1, flags=0x7fffffffb248) at Python/pythonrun.c:1630
+#28 0x0000155554e5c850 in _PyRun_SimpleFileObject (fp=0x61dfc0, filename=0x15555547c530, closeit=1, flags=0x7fffffffb248) at Python/pythonrun.c:440
+#29 0x0000155554e5c693 in _PyRun_AnyFileObject (fp=fp
+entry=0x61dfc0, filename=filename
+entry=0x15555547c530, closeit=closeit
+entry=1, flags=flags
+entry=0x7fffffffb248) at Python/pythonrun.c:79
+#30 0x0000155554e64a06 in pymain_run_file_obj (skip_source_first_line=<optimized out>, filename=0x15555547c530, program_name=0x155553cd6270) at Modules/main.c:360
+#31 pymain_run_file (config=0x1555552c76e0 <_PyRuntime+59904>) at Modules/main.c:379
+#32 pymain_run_python (exitcode=0x7fffffffb244) at Modules/main.c:601
+#33 Py_RunMain () at Modules/main.c:680
+#34 0x0000155554e64639 in Py_BytesMain (argc=<optimized out>, argv=<optimized out>) at Modules/main.c:734
+#35 0x0000155553e0bd85 in __libc_start_main () from /lib64/libc.so.6
+#36 0x000000000040062e in _start ()
+===========================================================
+
+
+The lines below might hint at the cause of the crash. If you see question
+marks as part of the stack trace, try to recompile with debugging information
+enabled and export CLING_DEBUG=1 environment variable before running.
+You may get help by asking at the ROOT forum https://root.cern/forum
+preferably using the command (.forum bug) in the ROOT prompt.
+Only if you are really convinced it is a bug in ROOT then please submit a
+report at https://root.cern/bugs or (preferably) using the command (.gh bug) in
+the ROOT prompt. Please post the ENTIRE stack trace
+from above as an attachment in addition to anything else
+that might help us fixing this issue.
+===========================================================
+#6  0x000015555042d86b in int TStreamerInfoActions::VectorLooper::ReadCollectionBasicType<double>(TBuffer&, void*, TStreamerInfoActions::TConfiguration const*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libRIO.so
+#7  0x00001555502d7025 in TBufferFile::ApplySequence(TStreamerInfoActions::TActionSequence const&, void*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libRIO.so
+#8  0x0000155534e42e67 in TBranchElement::ReadLeavesMember(TBuffer&) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libTree.so
+#9  0x0000155534e3b729 in TBranch::GetEntry(long long, int) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libTree.so
+#10 0x0000155534e4e014 in TBranchElement::GetEntry(long long, int) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libTree.so
+#11 0x0000155534eb29c0 in TTree::GetEntry(long long, int) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libTree.so
+#12 0x000015553170b06a in EventLoop::execute() () from /home/g051663/BD_updated_folder/ljet_analysis/build/libAnalysis.so
+#13 0x0000155552511b4f in WrapperCall(long, unsigned long, void*, void*, void*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy_backend.so
+#14 0x00001555353e3665 in CPyCppyy::(anonymous namespace)::VoidExecutor::Execute(long, void*, CPyCppyy::CallContext*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy.so
+#15 0x00001555353cb187 in CPyCppyy::CPPMethod::ExecuteFast(void*, long, CPyCppyy::CallContext*) [clone .isra.0] () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy.so
+#16 0x00001555353ccde6 in CPyCppyy::CPPMethod::Execute(void*, long, CPyCppyy::CallContext*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy.so
+#17 0x00001555353cd5eb in CPyCppyy::CPPMethod::Call(CPyCppyy::CPPInstance*&, _object* const*, unsigned long, _object*, CPyCppyy::CallContext*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy.so
+#18 0x00001555353d38c4 in CPyCppyy::(anonymous namespace)::mp_vectorcall(CPyCppyy::CPPOverload*, _object* const*, unsigned long, _object*) () from /cm/shared/omni/apps/cern/root/6.32.02/lib/libcppyy.so
+#19 0x0000155554d3eb48 in _PyObject_VectorcallTstate (kwnames=<optimized out>, nargsf=<optimized out>, args=<optimized out>, callable=0x155533288440, tstate=0x1555552e1698 <_PyRuntime+166328>) at ./Include/internal/pycore_call.h:92
+#20 PyObject_Vectorcall (callable=0x155533288440, args=<optimized out>, nargsf=<optimized out>, kwnames=<optimized out>) at Objects/call.c:299
+#21 0x0000155554dbbf4a in _PyEval_EvalFrameDefault (tstate=<optimized out>, frame=0x155555540088, throwflag=<optimized out>) at Python/ceval.c:4772
+#22 0x0000155554dba69c in _PyEval_EvalFrame (throwflag=0, frame=0x155555540020, tstate=0x1555552e1698 <_PyRuntime+166328>) at ./Include/internal/pycore_ceval.h:73
+#23 _PyEval_Vector (tstate=<optimized out>, func=<optimized out>, locals=<optimized out>, args=<optimized out>, argcount=0, kwnames=<optimized out>) at Python/ceval.c:6435
+#24 0x0000155554e4796a in PyEval_EvalCode (co=co
+entry=0x777650, globals=globals
+entry=0x155553cd6080, locals=locals
+entry=0x155553cd6080) at Python/ceval.c:1154
+#25 0x0000155554e5c57d in run_eval_code_obj (tstate=0x1555552e1698 <_PyRuntime+166328>, co=0x777650, globals=0x155553cd6080, locals=0x155553cd6080) at Python/pythonrun.c:1714
+#26 0x0000155554e5c50b in run_mod (mod=<optimized out>, filename=<optimized out>, globals=0x155553cd6080, locals=0x155553cd6080, flags=<optimized out>, arena=<optimized out>) at Python/pythonrun.c:1735
+#27 0x0000155554e5cd41 in pyrun_file (fp=fp
+entry=0x61dfc0, filename=filename
+entry=0x15555547c530, start=start
+entry=257, globals=globals
+entry=0x155553cd6080, locals=locals
+entry=0x155553cd6080, closeit=closeit
+entry=1, flags=0x7fffffffb248) at Python/pythonrun.c:1630
+#28 0x0000155554e5c850 in _PyRun_SimpleFileObject (fp=0x61dfc0, filename=0x15555547c530, closeit=1, flags=0x7fffffffb248) at Python/pythonrun.c:440
+#29 0x0000155554e5c693 in _PyRun_AnyFileObject (fp=fp
+entry=0x61dfc0, filename=filename
+entry=0x15555547c530, closeit=closeit
+entry=1, flags=flags
+entry=0x7fffffffb248) at Python/pythonrun.c:79
+#30 0x0000155554e64a06 in pymain_run_file_obj (skip_source_first_line=<optimized out>, filename=0x15555547c530, program_name=0x155553cd6270) at Modules/main.c:360
+#31 pymain_run_file (config=0x1555552c76e0 <_PyRuntime+59904>) at Modules/main.c:379
+#32 pymain_run_python (exitcode=0x7fffffffb244) at Modules/main.c:601
+#33 Py_RunMain () at Modules/main.c:680
+#34 0x0000155554e64639 in Py_BytesMain (argc=<optimized out>, argv=<optimized out>) at Modules/main.c:734
+#35 0x0000155553e0bd85 in __libc_start_main () from /lib64/libc.so.6
+#36 0x000000000040062e in _start ()
+===========================================================
+
+
