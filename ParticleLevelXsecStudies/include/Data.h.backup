@@ -1,0 +1,590 @@
+//////////////////////////////////////////////////////////
+// This class has been automatically generated on
+// Fri Mar 11 20:58:47 2022 by ROOT version 6.20/06
+// from TTree nominal/tree
+// found on file: mc16a_TOPQ1_ttgamma_NLO_prod412112.1.root
+//////////////////////////////////////////////////////////
+
+#ifndef Data_h
+#define Data_h
+
+#include <TROOT.h>
+#include <TChain.h>
+#include <TFile.h>
+
+// Header file for the classes stored in the TTree if any.
+#include <vector>
+using namespace std;
+class Data {
+public :
+
+   Data(TTree* tree);
+
+// Fixed size dimensions of array or collections stored in the TTree if any.
+
+   // Declaration of leaf types
+   vector<float>   *mc_generator_weights;
+   Float_t         weight_mc;
+   Float_t         weight_pileup;
+   Float_t         weight_leptonSF;
+   Float_t         weight_photonSF;
+   Float_t         weight_bTagSF_DL1r_85;
+   Float_t         weight_bTagSF_DL1r_77;
+   Float_t         weight_bTagSF_DL1r_70;
+   Float_t         weight_bTagSF_DL1r_60;
+   Float_t         weight_bTagSF_DL1r_Continuous;
+   Float_t         weight_jvt;
+   Float_t         weight_pileup_UP;
+   Float_t         weight_pileup_DOWN;
+   Float_t         weight_leptonSF_EL_SF_Trigger_UP;
+   Float_t         weight_leptonSF_EL_SF_Trigger_DOWN;
+   Float_t         weight_leptonSF_EL_SF_Reco_UP;
+   Float_t         weight_leptonSF_EL_SF_Reco_DOWN;
+   Float_t         weight_leptonSF_EL_SF_ID_UP;
+   Float_t         weight_leptonSF_EL_SF_ID_DOWN;
+   Float_t         weight_leptonSF_EL_SF_Isol_UP;
+   Float_t         weight_leptonSF_EL_SF_Isol_DOWN;
+   Float_t         weight_leptonSF_MU_SF_Trigger_STAT_UP;
+   Float_t         weight_leptonSF_MU_SF_Trigger_STAT_DOWN;
+   Float_t         weight_leptonSF_MU_SF_Trigger_SYST_UP;
+   Float_t         weight_leptonSF_MU_SF_Trigger_SYST_DOWN;
+   Float_t         weight_leptonSF_MU_SF_ID_STAT_UP;
+   Float_t         weight_leptonSF_MU_SF_ID_STAT_DOWN;
+   Float_t         weight_leptonSF_MU_SF_ID_SYST_UP;
+   Float_t         weight_leptonSF_MU_SF_ID_SYST_DOWN;
+   Float_t         weight_leptonSF_MU_SF_ID_STAT_LOWPT_UP;
+   Float_t         weight_leptonSF_MU_SF_ID_STAT_LOWPT_DOWN;
+   Float_t         weight_leptonSF_MU_SF_ID_SYST_LOWPT_UP;
+   Float_t         weight_leptonSF_MU_SF_ID_SYST_LOWPT_DOWN;
+   Float_t         weight_leptonSF_MU_SF_Isol_STAT_UP;
+   Float_t         weight_leptonSF_MU_SF_Isol_STAT_DOWN;
+   Float_t         weight_leptonSF_MU_SF_Isol_SYST_UP;
+   Float_t         weight_leptonSF_MU_SF_Isol_SYST_DOWN;
+   Float_t         weight_leptonSF_MU_SF_TTVA_STAT_UP;
+   Float_t         weight_leptonSF_MU_SF_TTVA_STAT_DOWN;
+   Float_t         weight_leptonSF_MU_SF_TTVA_SYST_UP;
+   Float_t         weight_leptonSF_MU_SF_TTVA_SYST_DOWN;
+   Float_t         weight_photonSF_ID_UP;
+   Float_t         weight_photonSF_ID_DOWN;
+   Float_t         weight_photonSF_effIso_UP;
+   Float_t         weight_photonSF_effIso_DOWN;
+   Float_t         weight_jvt_UP;
+   Float_t         weight_jvt_DOWN;
+   vector<float>   *weight_bTagSF_DL1r_85_eigenvars_B_up;
+   vector<float>   *weight_bTagSF_DL1r_85_eigenvars_C_up;
+   vector<float>   *weight_bTagSF_DL1r_85_eigenvars_Light_up;
+   vector<float>   *weight_bTagSF_DL1r_85_eigenvars_B_down;
+   vector<float>   *weight_bTagSF_DL1r_85_eigenvars_C_down;
+   vector<float>   *weight_bTagSF_DL1r_85_eigenvars_Light_down;
+   Float_t         weight_bTagSF_DL1r_85_extrapolation_up;
+   Float_t         weight_bTagSF_DL1r_85_extrapolation_down;
+   Float_t         weight_bTagSF_DL1r_85_extrapolation_from_charm_up;
+   Float_t         weight_bTagSF_DL1r_85_extrapolation_from_charm_down;
+   vector<float>   *weight_bTagSF_DL1r_77_eigenvars_B_up;
+   vector<float>   *weight_bTagSF_DL1r_77_eigenvars_C_up;
+   vector<float>   *weight_bTagSF_DL1r_77_eigenvars_Light_up;
+   vector<float>   *weight_bTagSF_DL1r_77_eigenvars_B_down;
+   vector<float>   *weight_bTagSF_DL1r_77_eigenvars_C_down;
+   vector<float>   *weight_bTagSF_DL1r_77_eigenvars_Light_down;
+   Float_t         weight_bTagSF_DL1r_77_extrapolation_up;
+   Float_t         weight_bTagSF_DL1r_77_extrapolation_down;
+   Float_t         weight_bTagSF_DL1r_77_extrapolation_from_charm_up;
+   Float_t         weight_bTagSF_DL1r_77_extrapolation_from_charm_down;
+   vector<float>   *weight_bTagSF_DL1r_70_eigenvars_B_up;
+   vector<float>   *weight_bTagSF_DL1r_70_eigenvars_C_up;
+   vector<float>   *weight_bTagSF_DL1r_70_eigenvars_Light_up;
+   vector<float>   *weight_bTagSF_DL1r_70_eigenvars_B_down;
+   vector<float>   *weight_bTagSF_DL1r_70_eigenvars_C_down;
+   vector<float>   *weight_bTagSF_DL1r_70_eigenvars_Light_down;
+   Float_t         weight_bTagSF_DL1r_70_extrapolation_up;
+   Float_t         weight_bTagSF_DL1r_70_extrapolation_down;
+   Float_t         weight_bTagSF_DL1r_70_extrapolation_from_charm_up;
+   Float_t         weight_bTagSF_DL1r_70_extrapolation_from_charm_down;
+   vector<float>   *weight_bTagSF_DL1r_60_eigenvars_B_up;
+   vector<float>   *weight_bTagSF_DL1r_60_eigenvars_C_up;
+   vector<float>   *weight_bTagSF_DL1r_60_eigenvars_Light_up;
+   vector<float>   *weight_bTagSF_DL1r_60_eigenvars_B_down;
+   vector<float>   *weight_bTagSF_DL1r_60_eigenvars_C_down;
+   vector<float>   *weight_bTagSF_DL1r_60_eigenvars_Light_down;
+   Float_t         weight_bTagSF_DL1r_60_extrapolation_up;
+   Float_t         weight_bTagSF_DL1r_60_extrapolation_down;
+   Float_t         weight_bTagSF_DL1r_60_extrapolation_from_charm_up;
+   Float_t         weight_bTagSF_DL1r_60_extrapolation_from_charm_down;
+   vector<float>   *weight_bTagSF_DL1r_Continuous_eigenvars_B_up;
+   vector<float>   *weight_bTagSF_DL1r_Continuous_eigenvars_C_up;
+   vector<float>   *weight_bTagSF_DL1r_Continuous_eigenvars_Light_up;
+   vector<float>   *weight_bTagSF_DL1r_Continuous_eigenvars_B_down;
+   vector<float>   *weight_bTagSF_DL1r_Continuous_eigenvars_C_down;
+   vector<float>   *weight_bTagSF_DL1r_Continuous_eigenvars_Light_down;
+   ULong64_t       eventNumber;
+   UInt_t          runNumber;
+   UInt_t          randomRunNumber;
+   UInt_t          mcChannelNumber;
+   Float_t         mu;
+   Float_t         mu_actual;
+   UInt_t          backgroundFlags;
+   UInt_t          hasBadMuon;
+   vector<float>   *el_pt;
+   vector<float>   *el_eta;
+   vector<float>   *el_cl_eta;
+   vector<float>   *el_phi;
+   vector<float>   *el_e;
+   vector<float>   *el_charge;
+   vector<float>   *el_topoetcone20;
+   vector<float>   *el_ptvarcone20;
+   vector<char>    *el_CF;
+   vector<float>   *el_d0sig;
+   vector<float>   *el_delta_z0_sintheta;
+   vector<int>     *el_true_type;
+   vector<int>     *el_true_origin;
+   vector<char>    *el_true_isPrompt;
+   vector<char>    *el_true_isChargeFl;
+   vector<float>   *mu_pt;
+   vector<float>   *mu_eta;
+   vector<float>   *mu_phi;
+   vector<float>   *mu_e;
+   vector<float>   *mu_charge;
+   vector<float>   *mu_topoetcone20;
+   vector<float>   *mu_ptvarcone30;
+   vector<float>   *mu_d0sig;
+   vector<float>   *mu_delta_z0_sintheta;
+   vector<int>     *mu_true_type;
+   vector<int>     *mu_true_origin;
+   vector<char>    *mu_true_isPrompt;
+   vector<float>   *ph_pt;
+   vector<float>   *ph_eta;
+   vector<float>   *ph_phi;
+   vector<float>   *ph_e;
+   vector<float>   *ph_iso;
+   vector<float>   *jet_pt;
+   vector<float>   *jet_eta;
+   vector<float>   *jet_phi;
+   vector<float>   *jet_e;
+   vector<float>   *jet_jvt;
+   vector<int>     *jet_truthflav;
+   vector<int>     *jet_truthPartonLabel;
+   vector<char>    *jet_isTrueHS;
+   vector<int>     *jet_truthflavExtended;
+   vector<char>    *jet_isbtagged_DL1r_85;
+   vector<char>    *jet_isbtagged_DL1r_77;
+   vector<char>    *jet_isbtagged_DL1r_70;
+   vector<char>    *jet_isbtagged_DL1r_60;
+   vector<int>     *jet_tagWeightBin_DL1r_Continuous;
+   vector<float>   *jet_DL1r;
+   vector<float>   *jet_DL1r_pb;
+   vector<float>   *jet_DL1r_pc;
+   vector<float>   *jet_DL1r_pu;
+   Float_t         met_met;
+   Float_t         met_phi;
+   Int_t           emu_2015;
+   Int_t           emu_2016;
+   Int_t           emu_2017;
+   Int_t           emu_2018;
+   Int_t           ee_2015;
+   Int_t           ee_2016;
+   Int_t           ee_2017;
+   Int_t           ee_2018;
+   Int_t           mumu_2015;
+   Int_t           mumu_2016;
+   Int_t           mumu_2017;
+   Int_t           mumu_2018;
+   Int_t           PL_emu;
+   Int_t           PL_ee;
+   Int_t           PL_mumu;
+   Float_t         event_dphill;
+   Float_t         event_detall;
+   Float_t         event_drll;
+   Float_t         event_mll;
+   Float_t         event_mwt;
+   Float_t         event_HT;
+   Float_t         event_ST;
+   Int_t           event_njets;
+   Int_t           event_nbjets70;
+   Int_t           event_nbjets77;
+   Int_t           event_nbjets85;
+   Char_t          event_in_overlap;
+   Char_t          event_in_overlap_TTH;
+   Char_t          event_in_overlap_REL20;
+   vector<int>     *ph_good_index;
+   vector<int>     *ph_true_category;
+   vector<char>    *ph_true_topparent;
+   vector<int>     *ph_true_parent;
+   vector<int>     *ph_true_barcode;
+   vector<int>     *ph_true_origin;
+   vector<int>     *ph_true_pdgid;
+   vector<int>     *ph_true_type;
+   vector<float>   *ph_true_eta;
+   vector<float>   *ph_true_phi;
+   vector<float>   *ph_true_pt;
+   vector<int>     *ph_conversion_type;
+   vector<float>   *ph_drmuph;
+   vector<float>   *ph_drelph;
+   vector<float>   *ph_drlph_leading;
+   vector<float>   *ph_drlph_subleading;
+   vector<float>   *ph_drlph_closest;
+   vector<float>   *ph_mlph_closest;
+   vector<float>   *ph_mllph;
+   vector<char>    *ph_id_loose;
+   vector<char>    *ph_id_tight;
+   vector<char>    *ph_id_tight_relaxed;
+   vector<char>    *ph_id_fail_deltaE;
+   vector<char>    *ph_id_fail_fside;
+   vector<char>    *ph_id_fail_ws3;
+   vector<char>    *ph_id_fail_Eratio;
+   vector<int>     *ph_id_fail_count;
+   vector<float>   *ph_iso_ptcone20;
+   vector<float>   *ph_iso_topoetcone20;
+   vector<float>   *ph_iso_topoetcone40;
+   vector<char>    *ph_iso_FCL;
+   vector<char>    *ph_iso_FCT;
+   vector<char>    *ph_iso_FCTCO;
+   vector<float>   *ph_ss_deltaE;
+   vector<float>   *ph_ss_e277;
+   vector<float>   *ph_ss_emaxs1;
+   vector<float>   *ph_ss_eratio;
+   vector<float>   *ph_ss_f1;
+   vector<float>   *ph_ss_fracs1;
+   vector<float>   *ph_ss_reta;
+   vector<float>   *ph_ss_rhad;
+   vector<float>   *ph_ss_rhad1;
+   vector<float>   *ph_ss_rphi;
+   vector<float>   *ph_ss_weta1;
+   vector<float>   *ph_ss_weta2;
+   vector<float>   *ph_ss_wtots1;
+   vector<float>   *ph_drphb70_leading_pt;
+   vector<float>   *ph_drphb77_leading_pt;
+   vector<float>   *ph_drphb85_leading_pt;
+   vector<float>   *ph_drphb70_subleading_pt;
+   vector<float>   *ph_drphb77_subleading_pt;
+   vector<float>   *ph_drphb85_subleading_pt;
+   vector<float>   *ph_drphb70_leading_score;
+   vector<float>   *ph_drphb77_leading_score;
+   vector<float>   *ph_drphb85_leading_score;
+   vector<float>   *ph_drphb70_subleading_score;
+   vector<float>   *ph_drphb77_subleading_score;
+   vector<float>   *ph_drphb85_subleading_score;
+   vector<float>   *ph_drphb70_closest;
+   vector<float>   *ph_drphb77_closest;
+   vector<float>   *ph_drphb85_closest;
+   vector<float>   *ph_mphb70_closest;
+   vector<float>   *ph_mphb77_closest;
+   vector<float>   *ph_mphb85_closest;
+   vector<float>   *el_mlb70;
+   vector<float>   *el_mlb77;
+   vector<float>   *el_mlb85;
+   vector<float>   *el_drlb70;
+   vector<float>   *el_drlb77;
+   vector<float>   *el_drlb85;
+   vector<float>   *mu_mlb70;
+   vector<float>   *mu_mlb77;
+   vector<float>   *mu_mlb85;
+   vector<float>   *mu_drlb70;
+   vector<float>   *mu_drlb77;
+   vector<float>   *mu_drlb85;
+   vector<int>     *jet_mv2c10_ranked_index;
+   Float_t         event_PV_z;
+   vector<float>   *ph_z;
+   vector<float>   *ph_dz;
+   vector<float>   *ph_dz_ratio;
+   Float_t         event_lumi;
+   Float_t         event_norm;
+   vector<int>     *ph_medium_index;
+   Double_t        efakeSF;
+   Double_t        efakeSF_Up;
+   Double_t        efakeSF_Down;
+   Double_t        hfakeSF;
+   Double_t        hfakeSF_Up;
+   Double_t        hfakeSF_Down;
+   Double_t        weight_leptonFake_nominal;
+   Double_t        weight_leptonFake_Up;
+   Double_t        weight_leptonFake_Down;
+   Int_t           nTruthBJets;
+   Int_t           nTruthCJets;
+
+   // List of branches
+   TBranch        *b_mc_generator_weights;   //!
+   TBranch        *b_weight_mc;   //!
+   TBranch        *b_weight_pileup;   //!
+   TBranch        *b_weight_leptonSF;   //!
+   TBranch        *b_weight_photonSF;   //!
+   TBranch        *b_weight_bTagSF_DL1r_85;   //!
+   TBranch        *b_weight_bTagSF_DL1r_77;   //!
+   TBranch        *b_weight_bTagSF_DL1r_70;   //!
+   TBranch        *b_weight_bTagSF_DL1r_60;   //!
+   TBranch        *b_weight_bTagSF_DL1r_Continuous;   //!
+   TBranch        *b_weight_jvt;   //!
+   TBranch        *b_weight_pileup_UP;   //!
+   TBranch        *b_weight_pileup_DOWN;   //!
+   TBranch        *b_weight_leptonSF_EL_SF_Trigger_UP;   //!
+   TBranch        *b_weight_leptonSF_EL_SF_Trigger_DOWN;   //!
+   TBranch        *b_weight_leptonSF_EL_SF_Reco_UP;   //!
+   TBranch        *b_weight_leptonSF_EL_SF_Reco_DOWN;   //!
+   TBranch        *b_weight_leptonSF_EL_SF_ID_UP;   //!
+   TBranch        *b_weight_leptonSF_EL_SF_ID_DOWN;   //!
+   TBranch        *b_weight_leptonSF_EL_SF_Isol_UP;   //!
+   TBranch        *b_weight_leptonSF_EL_SF_Isol_DOWN;   //!
+   TBranch        *b_weight_leptonSF_MU_SF_Trigger_STAT_UP;   //!
+   TBranch        *b_weight_leptonSF_MU_SF_Trigger_STAT_DOWN;   //!
+   TBranch        *b_weight_leptonSF_MU_SF_Trigger_SYST_UP;   //!
+   TBranch        *b_weight_leptonSF_MU_SF_Trigger_SYST_DOWN;   //!
+   TBranch        *b_weight_leptonSF_MU_SF_ID_STAT_UP;   //!
+   TBranch        *b_weight_leptonSF_MU_SF_ID_STAT_DOWN;   //!
+   TBranch        *b_weight_leptonSF_MU_SF_ID_SYST_UP;   //!
+   TBranch        *b_weight_leptonSF_MU_SF_ID_SYST_DOWN;   //!
+   TBranch        *b_weight_leptonSF_MU_SF_ID_STAT_LOWPT_UP;   //!
+   TBranch        *b_weight_leptonSF_MU_SF_ID_STAT_LOWPT_DOWN;   //!
+   TBranch        *b_weight_leptonSF_MU_SF_ID_SYST_LOWPT_UP;   //!
+   TBranch        *b_weight_leptonSF_MU_SF_ID_SYST_LOWPT_DOWN;   //!
+   TBranch        *b_weight_leptonSF_MU_SF_Isol_STAT_UP;   //!
+   TBranch        *b_weight_leptonSF_MU_SF_Isol_STAT_DOWN;   //!
+   TBranch        *b_weight_leptonSF_MU_SF_Isol_SYST_UP;   //!
+   TBranch        *b_weight_leptonSF_MU_SF_Isol_SYST_DOWN;   //!
+   TBranch        *b_weight_leptonSF_MU_SF_TTVA_STAT_UP;   //!
+   TBranch        *b_weight_leptonSF_MU_SF_TTVA_STAT_DOWN;   //!
+   TBranch        *b_weight_leptonSF_MU_SF_TTVA_SYST_UP;   //!
+   TBranch        *b_weight_leptonSF_MU_SF_TTVA_SYST_DOWN;   //!
+   TBranch        *b_weight_photonSF_ID_UP;   //!
+   TBranch        *b_weight_photonSF_ID_DOWN;   //!
+   TBranch        *b_weight_photonSF_effIso_UP;   //!
+   TBranch        *b_weight_photonSF_effIso_DOWN;   //!
+   TBranch        *b_weight_jvt_UP;   //!
+   TBranch        *b_weight_jvt_DOWN;   //!
+   TBranch        *b_weight_bTagSF_DL1r_85_eigenvars_B_up;   //!
+   TBranch        *b_weight_bTagSF_DL1r_85_eigenvars_C_up;   //!
+   TBranch        *b_weight_bTagSF_DL1r_85_eigenvars_Light_up;   //!
+   TBranch        *b_weight_bTagSF_DL1r_85_eigenvars_B_down;   //!
+   TBranch        *b_weight_bTagSF_DL1r_85_eigenvars_C_down;   //!
+   TBranch        *b_weight_bTagSF_DL1r_85_eigenvars_Light_down;   //!
+   TBranch        *b_weight_bTagSF_DL1r_85_extrapolation_up;   //!
+   TBranch        *b_weight_bTagSF_DL1r_85_extrapolation_down;   //!
+   TBranch        *b_weight_bTagSF_DL1r_85_extrapolation_from_charm_up;   //!
+   TBranch        *b_weight_bTagSF_DL1r_85_extrapolation_from_charm_down;   //!
+   TBranch        *b_weight_bTagSF_DL1r_77_eigenvars_B_up;   //!
+   TBranch        *b_weight_bTagSF_DL1r_77_eigenvars_C_up;   //!
+   TBranch        *b_weight_bTagSF_DL1r_77_eigenvars_Light_up;   //!
+   TBranch        *b_weight_bTagSF_DL1r_77_eigenvars_B_down;   //!
+   TBranch        *b_weight_bTagSF_DL1r_77_eigenvars_C_down;   //!
+   TBranch        *b_weight_bTagSF_DL1r_77_eigenvars_Light_down;   //!
+   TBranch        *b_weight_bTagSF_DL1r_77_extrapolation_up;   //!
+   TBranch        *b_weight_bTagSF_DL1r_77_extrapolation_down;   //!
+   TBranch        *b_weight_bTagSF_DL1r_77_extrapolation_from_charm_up;   //!
+   TBranch        *b_weight_bTagSF_DL1r_77_extrapolation_from_charm_down;   //!
+   TBranch        *b_weight_bTagSF_DL1r_70_eigenvars_B_up;   //!
+   TBranch        *b_weight_bTagSF_DL1r_70_eigenvars_C_up;   //!
+   TBranch        *b_weight_bTagSF_DL1r_70_eigenvars_Light_up;   //!
+   TBranch        *b_weight_bTagSF_DL1r_70_eigenvars_B_down;   //!
+   TBranch        *b_weight_bTagSF_DL1r_70_eigenvars_C_down;   //!
+   TBranch        *b_weight_bTagSF_DL1r_70_eigenvars_Light_down;   //!
+   TBranch        *b_weight_bTagSF_DL1r_70_extrapolation_up;   //!
+   TBranch        *b_weight_bTagSF_DL1r_70_extrapolation_down;   //!
+   TBranch        *b_weight_bTagSF_DL1r_70_extrapolation_from_charm_up;   //!
+   TBranch        *b_weight_bTagSF_DL1r_70_extrapolation_from_charm_down;   //!
+   TBranch        *b_weight_bTagSF_DL1r_60_eigenvars_B_up;   //!
+   TBranch        *b_weight_bTagSF_DL1r_60_eigenvars_C_up;   //!
+   TBranch        *b_weight_bTagSF_DL1r_60_eigenvars_Light_up;   //!
+   TBranch        *b_weight_bTagSF_DL1r_60_eigenvars_B_down;   //!
+   TBranch        *b_weight_bTagSF_DL1r_60_eigenvars_C_down;   //!
+   TBranch        *b_weight_bTagSF_DL1r_60_eigenvars_Light_down;   //!
+   TBranch        *b_weight_bTagSF_DL1r_60_extrapolation_up;   //!
+   TBranch        *b_weight_bTagSF_DL1r_60_extrapolation_down;   //!
+   TBranch        *b_weight_bTagSF_DL1r_60_extrapolation_from_charm_up;   //!
+   TBranch        *b_weight_bTagSF_DL1r_60_extrapolation_from_charm_down;   //!
+   TBranch        *b_weight_bTagSF_DL1r_Continuous_eigenvars_B_up;   //!
+   TBranch        *b_weight_bTagSF_DL1r_Continuous_eigenvars_C_up;   //!
+   TBranch        *b_weight_bTagSF_DL1r_Continuous_eigenvars_Light_up;   //!
+   TBranch        *b_weight_bTagSF_DL1r_Continuous_eigenvars_B_down;   //!
+   TBranch        *b_weight_bTagSF_DL1r_Continuous_eigenvars_C_down;   //!
+   TBranch        *b_weight_bTagSF_DL1r_Continuous_eigenvars_Light_down;   //!
+   TBranch        *b_eventNumber;   //!
+   TBranch        *b_runNumber;   //!
+   TBranch        *b_randomRunNumber;   //!
+   TBranch        *b_mcChannelNumber;   //!
+   TBranch        *b_mu;   //!
+   TBranch        *b_mu_actual;   //!
+   TBranch        *b_backgroundFlags;   //!
+   TBranch        *b_hasBadMuon;   //!
+   TBranch        *b_el_pt;   //!
+   TBranch        *b_el_eta;   //!
+   TBranch        *b_el_cl_eta;   //!
+   TBranch        *b_el_phi;   //!
+   TBranch        *b_el_e;   //!
+   TBranch        *b_el_charge;   //!
+   TBranch        *b_el_topoetcone20;   //!
+   TBranch        *b_el_ptvarcone20;   //!
+   TBranch        *b_el_CF;   //!
+   TBranch        *b_el_d0sig;   //!
+   TBranch        *b_el_delta_z0_sintheta;   //!
+   TBranch        *b_el_true_type;   //!
+   TBranch        *b_el_true_origin;   //!
+   TBranch        *b_el_true_isPrompt;   //!
+   TBranch        *b_el_true_isChargeFl;   //!
+   TBranch        *b_mu_pt;   //!
+   TBranch        *b_mu_eta;   //!
+   TBranch        *b_mu_phi;   //!
+   TBranch        *b_mu_e;   //!
+   TBranch        *b_mu_charge;   //!
+   TBranch        *b_mu_topoetcone20;   //!
+   TBranch        *b_mu_ptvarcone30;   //!
+   TBranch        *b_mu_d0sig;   //!
+   TBranch        *b_mu_delta_z0_sintheta;   //!
+   TBranch        *b_mu_true_type;   //!
+   TBranch        *b_mu_true_origin;   //!
+   TBranch        *b_mu_true_isPrompt;   //!
+   TBranch        *b_ph_pt;   //!
+   TBranch        *b_ph_eta;   //!
+   TBranch        *b_ph_phi;   //!
+   TBranch        *b_ph_e;   //!
+   TBranch        *b_ph_iso;   //!
+   TBranch        *b_jet_pt;   //!
+   TBranch        *b_jet_eta;   //!
+   TBranch        *b_jet_phi;   //!
+   TBranch        *b_jet_e;   //!
+   TBranch        *b_jet_jvt;   //!
+   TBranch        *b_jet_truthflav;   //!
+   TBranch        *b_jet_truthPartonLabel;   //!
+   TBranch        *b_jet_isTrueHS;   //!
+   TBranch        *b_jet_truthflavExtended;   //!
+   TBranch        *b_jet_isbtagged_DL1r_85;   //!
+   TBranch        *b_jet_isbtagged_DL1r_77;   //!
+   TBranch        *b_jet_isbtagged_DL1r_70;   //!
+   TBranch        *b_jet_isbtagged_DL1r_60;   //!
+   TBranch        *b_jet_tagWeightBin_DL1r_Continuous;   //!
+   TBranch        *b_jet_DL1r;   //!
+   TBranch        *b_jet_DL1r_pb;   //!
+   TBranch        *b_jet_DL1r_pc;   //!
+   TBranch        *b_jet_DL1r_pu;   //!
+   TBranch        *b_met_met;   //!
+   TBranch        *b_met_phi;   //!
+   TBranch        *b_emu_2015;   //!
+   TBranch        *b_emu_2016;   //!
+   TBranch        *b_emu_2017;   //!
+   TBranch        *b_emu_2018;   //!
+   TBranch        *b_ee_2015;   //!
+   TBranch        *b_ee_2016;   //!
+   TBranch        *b_ee_2017;   //!
+   TBranch        *b_ee_2018;   //!
+   TBranch        *b_mumu_2015;   //!
+   TBranch        *b_mumu_2016;   //!
+   TBranch        *b_mumu_2017;   //!
+   TBranch        *b_mumu_2018;   //!
+   TBranch        *b_PL_emu;   //!
+   TBranch        *b_PL_ee;   //!
+   TBranch        *b_PL_mumu;   //!
+   TBranch        *b_event_dphill;   //!
+   TBranch        *b_event_detall;   //!
+   TBranch        *b_event_drll;   //!
+   TBranch        *b_event_mll;   //!
+   TBranch        *b_event_mwt;   //!
+   TBranch        *b_event_HT;   //!
+   TBranch        *b_event_ST;   //!
+   TBranch        *b_event_njets;   //!
+   TBranch        *b_event_nbjets70;   //!
+   TBranch        *b_event_nbjets77;   //!
+   TBranch        *b_event_nbjets85;   //!
+   TBranch        *b_event_in_overlap;   //!
+   TBranch        *b_event_in_overlap_TTH;   //!
+   TBranch        *b_event_in_overlap_REL20;   //!
+   TBranch        *b_ph_good_index;   //!
+   TBranch        *b_ph_true_category;   //!
+   TBranch        *b_ph_true_topparent;   //!
+   TBranch        *b_ph_true_parent;   //!
+   TBranch        *b_ph_true_barcode;   //!
+   TBranch        *b_ph_true_origin;   //!
+   TBranch        *b_ph_true_pdgid;   //!
+   TBranch        *b_ph_true_type;   //!
+   TBranch        *b_ph_true_eta;   //!
+   TBranch        *b_ph_true_phi;   //!
+   TBranch        *b_ph_true_pt;   //!
+   TBranch        *b_ph_conversion_type;   //!
+   TBranch        *b_ph_drmuph;   //!
+   TBranch        *b_ph_drelph;   //!
+   TBranch        *b_ph_drlph_leading;   //!
+   TBranch        *b_ph_drlph_subleading;   //!
+   TBranch        *b_ph_drlph_closest;   //!
+   TBranch        *b_ph_mlph_closest;   //!
+   TBranch        *b_ph_mllph;   //!
+   TBranch        *b_ph_id_loose;   //!
+   TBranch        *b_ph_id_tight;   //!
+   TBranch        *b_ph_id_tight_relaxed;   //!
+   TBranch        *b_ph_id_fail_deltaE;   //!
+   TBranch        *b_ph_id_fail_fside;   //!
+   TBranch        *b_ph_id_fail_ws3;   //!
+   TBranch        *b_ph_id_fail_Eratio;   //!
+   TBranch        *b_ph_id_fail_count;   //!
+   TBranch        *b_ph_iso_ptcone20;   //!
+   TBranch        *b_ph_iso_topoetcone20;   //!
+   TBranch        *b_ph_iso_topoetcone40;   //!
+   TBranch        *b_ph_iso_FCL;   //!
+   TBranch        *b_ph_iso_FCT;   //!
+   TBranch        *b_ph_iso_FCTCO;   //!
+   TBranch        *b_ph_ss_deltaE;   //!
+   TBranch        *b_ph_ss_e277;   //!
+   TBranch        *b_ph_ss_emaxs1;   //!
+   TBranch        *b_ph_ss_eratio;   //!
+   TBranch        *b_ph_ss_f1;   //!
+   TBranch        *b_ph_ss_fracs1;   //!
+   TBranch        *b_ph_ss_reta;   //!
+   TBranch        *b_ph_ss_rhad;   //!
+   TBranch        *b_ph_ss_rhad1;   //!
+   TBranch        *b_ph_ss_rphi;   //!
+   TBranch        *b_ph_ss_weta1;   //!
+   TBranch        *b_ph_ss_weta2;   //!
+   TBranch        *b_ph_ss_wtots1;   //!
+   TBranch        *b_ph_drphb70_leading_pt;   //!
+   TBranch        *b_ph_drphb77_leading_pt;   //!
+   TBranch        *b_ph_drphb85_leading_pt;   //!
+   TBranch        *b_ph_drphb70_subleading_pt;   //!
+   TBranch        *b_ph_drphb77_subleading_pt;   //!
+   TBranch        *b_ph_drphb85_subleading_pt;   //!
+   TBranch        *b_ph_drphb70_leading_score;   //!
+   TBranch        *b_ph_drphb77_leading_score;   //!
+   TBranch        *b_ph_drphb85_leading_score;   //!
+   TBranch        *b_ph_drphb70_subleading_score;   //!
+   TBranch        *b_ph_drphb77_subleading_score;   //!
+   TBranch        *b_ph_drphb85_subleading_score;   //!
+   TBranch        *b_ph_drphb70_closest;   //!
+   TBranch        *b_ph_drphb77_closest;   //!
+   TBranch        *b_ph_drphb85_closest;   //!
+   TBranch        *b_ph_mphb70_closest;   //!
+   TBranch        *b_ph_mphb77_closest;   //!
+   TBranch        *b_ph_mphb85_closest;   //!
+   TBranch        *b_el_mlb70;   //!
+   TBranch        *b_el_mlb77;   //!
+   TBranch        *b_el_mlb85;   //!
+   TBranch        *b_el_drlb70;   //!
+   TBranch        *b_el_drlb77;   //!
+   TBranch        *b_el_drlb85;   //!
+   TBranch        *b_mu_mlb70;   //!
+   TBranch        *b_mu_mlb77;   //!
+   TBranch        *b_mu_mlb85;   //!
+   TBranch        *b_mu_drlb70;   //!
+   TBranch        *b_mu_drlb77;   //!
+   TBranch        *b_mu_drlb85;   //!
+   TBranch        *b_jet_mv2c10_ranked_index;   //!
+   TBranch        *b_event_PV_z;   //!
+   TBranch        *b_ph_z;   //!
+   TBranch        *b_ph_dz;   //!
+   TBranch        *b_ph_dz_ratio;   //!
+   TBranch        *b_event_lumi;   //!
+   TBranch        *b_event_norm;   //!
+   TBranch        *b_ph_medium_index;   //!
+   TBranch        *b_efakeSF;   //!
+   TBranch        *b_efakeSF_Up;   //!
+   TBranch        *b_efakeSF_Down;   //!
+   TBranch        *b_hfakeSF;   //!
+   TBranch        *b_hfakeSF_Up;   //!
+   TBranch        *b_hfakeSF_Down;   //!
+   TBranch        *b_weight_leptonFake_nominal;   //!
+   TBranch        *b_weight_leptonFake_Up;   //!
+   TBranch        *b_weight_leptonFake_Down;   //!
+   TBranch        *b_nTruthBJets;   //!
+   TBranch        *b_nTruthCJets;   //!
+
+
+ protected:
+   TTree* m_tree = 0;
+
+};
+
+#endif
+

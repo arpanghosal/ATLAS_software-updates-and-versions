@@ -1,0 +1,4 @@
+cd /eos/home-b/bmondal/physics_analysis/tty/ljet/mini-ntuple/v12/v1/ttgamma_prod/;
+hadd mc16a_TOPQ1_ttgamma_NLO_prod504554.1.root mc16a_TOPQ1_ttgamma_NLO_prod504554_ejets.1.root mc16a_TOPQ1_ttgamma_NLO_prod504554_mujets.1.root
+hadd mc16d_TOPQ1_ttgamma_NLO_prod504554.1.root mc16d_TOPQ1_ttgamma_NLO_prod504554_ejets.1.root mc16d_TOPQ1_ttgamma_NLO_prod504554_mujets.1.root
+hadd mc16e_TOPQ1_ttgamma_NLO_prod504554.1.root mc16e_TOPQ1_ttgamma_NLO_prod504554_ejets.1.root mc16e_TOPQ1_ttgamma_NLO_prod504554_mujets.1.root
