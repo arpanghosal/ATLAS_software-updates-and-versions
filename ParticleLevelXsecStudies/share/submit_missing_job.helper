@@ -1,0 +1,4 @@
+python ../scripts/submit_missing_jobs.py --path ~/eos/physics_analysis/tty/ljet/Unfolding_samples/v12/Unfolding_inputs_v12_v5/other_photons_CR/ --bash-filename submit_missing_jobs.sh --run-dir "run4" --submit True
+python ../scripts/submit_missing_jobs.py --path ~/eos/physics_analysis/tty/ljet/Unfolding_samples/v12/Unfolding_inputs_v12_v5/fakes_CR/ --bash-filename submit_missing_jobs.sh --run-dir "run3" --submit True
+ python ../scripts/submit_missing_jobs.py --path ~/eos/physics_analysis/tty/ljet/Unfolding_samples/v12/Unfolding_inputs_v12_v5/tty_CR/ --bash-filename submit_missing_jobs.sh --run-dir "run1" --submit True
+python ../scripts/submit_missing_jobs.py --path ~/eos/physics_analysis/tty/ljet/Unfolding_samples/v12/Unfolding_inputs_v12_v5/tty_dec_CR/ --bash-filename submit_corrupted_files.sh --run-dir "run2" --submit True
