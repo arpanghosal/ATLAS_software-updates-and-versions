@@ -93,7 +93,7 @@ if 'ATHENA_PROC_NUMBER' in os.environ:
 keyword=['SM','top', 'ttgammagamma', 'photon']
 evgenConfig.keywords += keyword
 evgenConfig.generators += ["aMcAtNlo", "Pythia8", "EvtGen"]
-evgenConfig.description = 'aMcAtNlo+Py8_ttgammagamma_nonallhad_GamFromProd'
+evgenConfig.description = 'aMcAtNlo+Py8_ttgammagamma_nonallhad_NLO_GamFromProd'
 evgenConfig.contact = ["amartya.rej@cern.ch","arpan.ghosal@cern.ch"]
 
 

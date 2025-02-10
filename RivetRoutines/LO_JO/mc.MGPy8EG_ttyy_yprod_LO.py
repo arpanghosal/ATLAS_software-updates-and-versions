@@ -104,7 +104,7 @@ if 'ATHENA_PROC_NUMBER' in os.environ:
 keyword=['SM','top', 'ttgammagamma', 'photon']
 evgenConfig.keywords += keyword
 evgenConfig.generators += ["MadGraph", "Pythia8", "EvtGen"]
-evgenConfig.description = 'MadGraph_ttgammagamma_nonallhad_GamFromDec'
+evgenConfig.description = 'MadGraph_ttgammagamma_nonallhad_LO_GamFromProd'
 evgenConfig.contact = ["arpan.ghosal@cern.ch"]
 
 runArgs.inputGeneratorFile=outputDS+".events"
