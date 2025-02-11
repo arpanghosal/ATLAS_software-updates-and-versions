@@ -25,8 +25,8 @@ namespace Rivet {
       // Set running mode (default is both channels)
       _mode = 1;
       if ( getOption("LMODE") == "SINGLE" )   _mode = 1;
-      if ( getOption("LMODE") == "DILEPTON" ) _mode = 2;
-      if ( getOption("LMODE") == "ALL" )      _mode = 3;
+//      if ( getOption("LMODE") == "DILEPTON" ) _mode = 2;
+//      if ( getOption("LMODE") == "ALL" )      _mode = 3;
 
       // Cuts
       Cut eta_full = Cuts::abseta < 5.0;
@@ -66,13 +66,13 @@ namespace Rivet {
       FastJets jets(vfs, FastJets::ANTIKT, 0.4, JetAlg::Muons::ALL, JetAlg::Invisibles::ALL);
       declare(jets, "Jets");
 
-      // Book histograms
-      dualbook("sldl_ph0_pt", {20,40,60,75,95,115,135,160,200,260,500});
-      dualbook("sldl_ph0_abseta", {0.0,0.2,0.4,0.6,0.8,1.0,1.2,1.7,2.37});
-      dualbook("sldl_ph1_pt", {20,40,60,75,95,115,135,160,200,260,500});
-      dualbook("sldl_ph1_abseta", {0.0,0.2,0.4,0.6,0.8,1.0,1.2,1.7,2.37});
 
-      if (_mode == 1 || _mode == 3) { // Single lepton channel
+      // Book histograms
+      book(_fidWeights,"_fidWeights");
+
+      // Book histograms
+
+      if (_mode == 1) { // Single lepton channel
         dualbook("sl_ph0_pt", {20,40,60,75,95,115,135,160,200,260,500});
         dualbook("sl_ph0_abseta", {0.0,0.2,0.4,0.6,0.8,1.0,1.2,1.7,2.37});
         dualbook("sl_ph0_l_dR", {0.4,0.8,1.2,1.6,2.0,2.4,2.8,3.4});
@@ -90,6 +90,7 @@ namespace Rivet {
 
     void analyze(const Event& event) {
 
+      //_totalWeights += event.weight();
       FourMomentum lepton(0.,0.,0.,0.);
 
       // Fetch objects
@@ -130,9 +131,12 @@ namespace Rivet {
 
       const Particle& photon0 = iso_photons[0];
       const Particle& photon1 = iso_photons[1];
-      // Apply cuts to isolated photon, after requiring exactly 1 photon
-      if (photon0.pT() <= 20*GeV || photon0.abseta() >= 2.37) vetoEvent;
-      if (photon1.pT() <= 20*GeV || photon1.abseta() >= 2.37) vetoEvent;
+
+      // Apply cuts to isolated photons, after requiring 2 photons
+      for (const Particle& photon : iso_photons) {
+         if (photon.pT() <= 20*GeV || photon.abseta() >= 2.37) vetoEvent;
+      }
+
 
       // Veto event if photon too close to a lepton
       if ( any(leptons, deltaRLess(photon0, 0.4)) )  vetoEvent;
@@ -141,7 +145,7 @@ namespace Rivet {
       if ( deltaR(photon0, photon1) < 0.4) vetoEvent;
 
       // Fill histos in single lepton channel, last bin contains overflow events
-      if (_mode == 1 || _mode == 3) {
+      if (_mode == 1) {
         if (jets.size() >= 4 && leptons.size() == 1 && vetoleptons.size() < 2) {
 
           double mindR_ph1_l = 1e3;
@@ -168,7 +172,6 @@ namespace Rivet {
             if (dr0 < mindR_ph0_bjet) mindR_ph0_bjet = dr0;
           }
           if (mindR_ph0_bjet >= 3.4) mindR_ph0_bjet = 3.;
-
 
           for (const Jet& bjet : bjets) {
             double dr1 = deltaR(bjet, photon1);
@@ -207,8 +210,13 @@ namespace Rivet {
           dualfill("sl_l_jet_dR",        mindR_l_jet);
           dualfill("sl_leading_jet_pt",  leading_jet_pt/GeV);
 
+        // Passed cuts, so get the weight
+        _fidWeights->fill();
         }
+      
       }
+
+
 
     }
 
@@ -216,12 +224,31 @@ namespace Rivet {
 
     void finalize() {
 
+
+      const double eff = (_fidWeights->val())/sumOfWeights();
+      const double err = sqrt(eff*(1-eff)/numEvents());
+
+      // Compute fiducial cross-section in fb
+      const double fidCrossSection = eff * crossSection()/femtobarn;
+      const double fidCrossSecError = err * crossSection()/femtobarn;
+      std::cout<<":::::::::::::::::::::FINALIZE:::::::::::::::::::::::::"<<std::endl;
+      // Print out result
+      MSG_INFO("==================================================");
+      MSG_INFO("==== Total cross-section: " << 1.*crossSection()/femtobarn<< " fb");
+      MSG_INFO("==== Fiducial cross-section: " << fidCrossSection << " fb");
+      MSG_INFO("==== selected weighted events: " <<  _fidWeights->val() << ", total weighted events: " << sumOfWeights());
+      MSG_INFO("==================================================");
+      MSG_INFO("==== Selection efficiency: " << eff << " +/- " << err << " (statistical error)");
+      MSG_INFO("==================================================");
+      MSG_INFO("==== Fiducial cross-section Error : " << fidCrossSecError << " fb");
+      MSG_INFO("==================================================");
+
+
       // Normalise histogram to absolute fiducial cross section or to unity
       scale(_h, crossSection() / femtobarn / sumOfWeights());
       normalize(_n, 1.0, true);
 
     }
-
 
     void dualbook(const string& name, const std::initializer_list<double>& edges) {
       book(_h["abs_"+name], "abs_"+name, edges);
@@ -239,6 +266,9 @@ namespace Rivet {
     map<string, Histo1DPtr> _h, _n;
 
     size_t _mode;
+    CounterPtr _fidWeights;
+
+
 
   };
 

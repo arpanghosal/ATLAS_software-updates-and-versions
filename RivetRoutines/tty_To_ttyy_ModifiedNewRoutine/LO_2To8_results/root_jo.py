@@ -1,5 +1,6 @@
-
+# coding=utf-8
 theApp.EvtMax = -1
+
 import os
 import glob
 from AthenaCommon.AppMgr import ServiceMgr as svcMgr
@@ -13,10 +14,11 @@ svcMgr.EventSelector.SkipBadFiles = True
 svcMgr.EventSelector.BackNavigation = True
 job = AlgSequence()
 
+InputFolder = "/afs/cern.ch/user/a/aghosal/eos/ttyy_samples/Jan2025_2To4_FidKFactorChecks/EVNT_2To8/MGPy8EG_ttyy_nonallhad_LO/"
 
-InputFolder = "/eos/home-a/aghosal/ttyy_samples/Jan2025_2To4_FidKFactorChecks/Updated_Fid_PS_DefinitionCheck/EVNT_NLO/" 
-OutputRoot  = "user.aghosal_000001.ttyy_AtNLO.EVNT.root"
-OutputYoda  = "user.aghosal_000001.ttyy_AtNLO.EVNT.yoda"
+OutputRoot  = "ttyy_2To8_LO.EVNT.root"
+OutputYoda  = "ttyy_2To8_LO.EVNT.yoda"
+
 FileList = os.listdir(InputFolder)
 for file in FileList:
     if not ".pool.root" in file and not "EVNT.root" in file:
@@ -27,12 +29,9 @@ for file in FileList:
 
 rivet = Rivet_i("Rivet")
 rivet.AnalysisPath = os.environ['PWD']
+
 rivet.Analyses += [ 'Ac_ttg_test' ]
-#rivet.HistoFile = OutputYoda
-#rivet.HistoFile = OutputRoot
-#rivet.DoRootHistos = True
-#0.0125*0.5531
-rivet.CrossSection = 0.0069
+rivet.CrossSection = 0.0281
 rivet.IgnoreBeamCheck = True
 job += rivet
 svcMgr += THistSvc()
