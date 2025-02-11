@@ -28,4 +28,4 @@ XSec from log files:
 Avg Xsec: 0.005865746906804
 0.555390412 - genfilteff average
 
-Total xsec LO: 0.00326 fb
+Total xsec LO: 0.00326 pb

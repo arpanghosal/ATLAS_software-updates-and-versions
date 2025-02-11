@@ -29,4 +29,4 @@ avg XSec = 0.012500040551816
 
 avg filt eff = .55309
 
-NLO XSec = 0.00691 fb
+NLO XSec = 0.00691 pb
