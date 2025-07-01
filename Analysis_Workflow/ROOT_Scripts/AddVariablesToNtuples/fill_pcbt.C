@@ -1,0 +1,85 @@
+
+#include <TFile.h>
+#include <TSystem.h>
+#include <TKey.h>
+#include <TTree.h>
+#include <TLorentzVector.h>
+#include <vector>
+#include "TROOT.h"
+
+void fill_pcbt() {
+    const char* directory = ".";   // Running from current directory as the ROOT files
+
+    // Open the directory using TSystem
+    void *dirp = gSystem->OpenDirectory(directory); 
+    const char *filename;
+    while ((filename = gSystem->GetDirEntry(dirp))) {
+        TString fname = TString(filename);
+        if (!fname.EndsWith(".root")) continue;
+        std::cout<<">>>|||||Processing File: "<< fname << "||||||||>>>"<< std::endl;
+        // Open the ROOT file
+        TFile *file = new TFile(fname, "UPDATE");
+        if (!file || file->IsZombie()) {
+            std::cerr << "Error opening file: " << fname << std::endl;
+            delete file;
+            continue;
+        }
+
+        // Iterate over all keys (objects) in the file
+        int count=0;            // Counter for each time it runs over TTrees, otherwise the script finds new instance of TTrees (nominal, 2 in root) and re-runs infinitely.
+        
+        TList& keys = *file->GetListOfKeys();
+         // Iterate over all keys (objects) in the file
+        int treeCount = file->GetNkeys(); 
+        
+        std::cout << "Total number of TTrees in the file: " << treeCount << std::endl;   // Used as check on number of TTrees
+
+        
+        for(TObject *obj: keys) {     // running TObject within for loop. Most recommended method for ROOT latest. 
+
+            std::cout<<"COUNT = "<< count++ <<std::endl;   // Keeping count of Trees
+            if (count > treeCount) break;                 // to check against total trees, not to run infinitely
+            auto key = (TKey*)obj;
+            
+            TClass *cl = gROOT->GetClass(key->GetClassName());    
+            if (!cl->InheritsFrom("TTree")) continue;
+ 
+            TTree *tree = (TTree*)key->ReadObj();
+
+
+            std::cout << "Processing TTree: " << tree->GetName() << std::endl;
+
+            // Setup branch to read the existing data
+            std::vector<int>* jetTags = 0;
+            tree->SetBranchAddress("jet_tagWeightBin_DL1r_Continuous", &jetTags);
+
+            // Prepare a new branch to store the maximum values
+            int maxJetTag = 0;
+            TBranch* newBranch = tree->Branch("jet_tagWeightBin_DL1r_Continuous_Max", &maxJetTag, "jet_tagWeightBin_DL1r_Continuous_Max/I");
+
+
+            // Loop over all entries in the tree
+            for (Long64_t i = 0; i < tree->GetEntries(); ++i) {
+                 tree->GetEntry(i);
+
+                 // Compute the maximum value in the vector for this entry
+                 maxJetTag = *max_element(jetTags->begin(), jetTags->end());
+
+                 // Fill the new branch with the maximum value
+                 newBranch->Fill();
+            }
+
+            // Write changes to the tree and file
+            tree->Write("", TObject::kOverwrite);                 // Important line to Overwrite the TTree; Commenting out this line won't do anything to the ROOT file, but execute the rest steps just fine, like calculation etc.
+            std::cout << "Finished processing TTree: " << tree->GetName() << std::endl;
+            //tree->Write();
+            
+        } 
+
+        // Close the file - Important
+        file->Close();    
+        delete file;
+        std::cout << "Closed and saved file: " << fname << std::endl;
+    }
+}
+

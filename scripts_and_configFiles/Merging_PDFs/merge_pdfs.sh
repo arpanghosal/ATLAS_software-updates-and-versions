@@ -1,9 +1,7 @@
-# Bash script to get names of folders from "symmetrisation_file" file and then add up all the pdf's from all these foldsers recursively, compiled into a single pdf file "output_pdf" 
-
 #!/bin/bash
 
 # Path to the symmetrisation.txt file
-symmetrisation_file="symmetrisation_nonExp.txt"
+symmetrisation_file="symmetrisation_nonExperimental.txt"
 
 # Output PDF file name
 output_pdf="merged_output_nonExp.pdf"

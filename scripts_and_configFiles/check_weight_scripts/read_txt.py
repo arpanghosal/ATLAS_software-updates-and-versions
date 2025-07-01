@@ -1,3 +1,5 @@
+# Produces sums_average.txt file as a more condensed file
+
 import os
 
 input_file_path = "weight_sum_averages.txt"  # Replace with the actual input file path

@@ -2,7 +2,6 @@
 
     #include<glob.h>
 
-
     vector<string> ReadFilesInFolder(string path, string wildcardname){
     vector<string> output;
     string str=path;str+=wildcardname;

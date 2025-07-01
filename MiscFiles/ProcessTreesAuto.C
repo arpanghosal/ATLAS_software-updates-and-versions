@@ -1,3 +1,6 @@
+// Binning the photon conversion type to 0 and 1 -> not sure where it was used, but okay
+
+
 #include <vector>
 #include <TFile.h>
 #include <TTree.h>
