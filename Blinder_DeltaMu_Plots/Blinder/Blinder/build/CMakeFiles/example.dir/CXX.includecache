@@ -1,0 +1,28 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+../Blinder/Blinder.h
+string
+-
+
+../Blinder/BlinderPlotter.h
+string
+-
+vector
+-
+
+/home/aghosal/eos/ljets_ntuples/Blinder/Blinder/util/example.cc
+Blinder/Blinder.h
+/home/aghosal/eos/ljets_ntuples/Blinder/Blinder/util/Blinder/Blinder.h
+Blinder/BlinderPlotter.h
+/home/aghosal/eos/ljets_ntuples/Blinder/Blinder/util/Blinder/BlinderPlotter.h
+iostream
+-
+string
+-
+

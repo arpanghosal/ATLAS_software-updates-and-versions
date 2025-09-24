@@ -1,0 +1,40 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+../Blinder/Blinder.h
+string
+-
+
+../Blinder/BlinderPlotter.h
+string
+-
+vector
+-
+
+/home/aghosal/eos/ljets_ntuples/Blinder/Blinder/Root/BlinderPlotter.cc
+Blinder/BlinderPlotter.h
+/home/aghosal/eos/ljets_ntuples/Blinder/Blinder/Root/Blinder/BlinderPlotter.h
+Blinder/Blinder.h
+/home/aghosal/eos/ljets_ntuples/Blinder/Blinder/Root/Blinder/Blinder.h
+TCanvas.h
+/home/aghosal/eos/ljets_ntuples/Blinder/Blinder/Root/TCanvas.h
+TGraphAsymmErrors.h
+/home/aghosal/eos/ljets_ntuples/Blinder/Blinder/Root/TGraphAsymmErrors.h
+TH2D.h
+/home/aghosal/eos/ljets_ntuples/Blinder/Blinder/Root/TH2D.h
+TLatex.h
+/home/aghosal/eos/ljets_ntuples/Blinder/Blinder/Root/TLatex.h
+TLegend.h
+/home/aghosal/eos/ljets_ntuples/Blinder/Blinder/Root/TLegend.h
+TStyle.h
+/home/aghosal/eos/ljets_ntuples/Blinder/Blinder/Root/TStyle.h
+algorithm
+-
+iostream
+-
+

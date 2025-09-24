@@ -1,0 +1,13 @@
+updated bdt:
+
+SigXsecOverSM  0.972505 +0.224842 -0.204919
+
+nominal bdt:
+
+SigXsecOverSM  0.808054 +0.216845 -0.197675
+
+ph conv type Leading:
+
+SigXsecOverSM  0.986288 +0.239047 -0.222234
+
+
