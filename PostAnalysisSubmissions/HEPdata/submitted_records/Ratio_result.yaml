@@ -1,0 +1,20 @@
+independent_variables:
+  - header:
+      name: Channel
+    values:
+      - value: Single-lepton channel
+dependent_variables:
+  - header: 
+      name: Ratio of production cross sections of $t\bar{t}\gamma\gamma$ to $t\bar{t}\gamma$ 
+    qualifiers:
+      - name: SQRT(s)
+        units: GeV
+        value: 13000
+      - name: LUMINOSITY
+        units: fb$^{-1}$
+        value: 140
+    values:
+    - value: 3.2980327e-3
+      errors:
+      - {label: stat, asymerror: {minus: -0.548634e-3, plus: 0.6254406e-3}} 
+      - {label: sys,  asymerror: {minus: -0.3393446e-3, plus: 0.321823e-3}} 

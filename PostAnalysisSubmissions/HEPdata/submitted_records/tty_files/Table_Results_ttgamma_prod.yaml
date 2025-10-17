@@ -1,0 +1,30 @@
+independent_variables:
+  - header:
+      name: Channel
+    values:
+      - value: Single-lepton channel
+      - value: Dilepton channel
+      - value: Combination
+dependent_variables:
+  - header: 
+      name: Cross section for $t\bar{t}\gamma$ production [fb]
+    qualifiers:
+      - name: SQRT(s)
+        units: GeV
+        value: 13000
+      - name: LUMINOSITY
+        units: fb$^{-1}$
+        value: 140
+    values:
+    - value: 288.028077087794
+      errors:
+      - {label: stat, symerror: 4.59619271948608} 
+      - {label: sys, asymerror: {minus: -18.5910803330021, plus: 20.1657137155407}} 
+    - value: 45.69147751606
+      errors:
+      - {label: stat, asymerror: {minus: -1.31014989293362, plus: 1.35109207708779}} 
+      - {label: sys, asymerror: {minus: -2.77713584501905, plus: 2.98372750706946}} 
+    - value: 319.396549607423
+      errors:
+      - {label: stat, symerror: 4.44429336188437} 
+      - {label: sys, asymerror: {minus: -14.4422439813669, plus: 14.7519598853105}} 

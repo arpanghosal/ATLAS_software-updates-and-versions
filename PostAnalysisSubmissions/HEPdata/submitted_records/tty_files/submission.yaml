@@ -1,0 +1,1589 @@
+---
+additional_resources:
+- {description: workspace for SL channel for tty from production measurement, location: workspace_ljets_2NF.json}
+- {description: workspace for SL channel for tty from production measurement in HS3 format, location: workspace_ljets_2NF_HS3.json}
+- {description: workspace for SL channel for tty measurement, location: workspace_ljets_1NF.json}
+- {description: workspace for SL channel for tty measurement in HS3 format, location: workspace_ljets_1NF_HS3.json}
+- {description: workspace for DL channel for tty from production measurement, location: workspace_dilep_2NF.json}
+- {description: workspace for DL channel for tty from production measurement in HS3 format, location: workspace_dilep_2NF_HS3.json}
+- {description: workspace for DL channel for tty measurement, location: workspace_dilep_1NF.json}
+- {description: workspace for DL channel for tty measurement in HS3 format, location: workspace_dilep_1NF_HS3.json}
+- {description: workspace for combination for tty from production measurement, location: workspace_combined_2NF.json}
+- {description: workspace for combination for tty from production measurement in HS3 format, location: workspace_combined_2NF_HS3.json}
+- {description: workspace for combination for tty measurement, location: workspace_combined_1NF.json}
+- {description: workspace for combination for tty measurement in HS3 format, location: workspace_combined_1NF_HS3.json}
+comment: "CERN-LHC-ATLAS. Inclusive and differential cross-sections are measured at particle level for the associated production of a top-quark pair and a photon ($t\\bar{t}\\gamma$). The analysis is performed using an integrated luminosity of 140 fb$^{−1}$ at a centre-of-mass energy of 13 TeV collected using the ATLAS detector. The measurements are performed in the single-lepton and dilepton top-quark pair decay channels focusing on $t\\bar{t}\\gamma$ topologies where the photon is radiated from an initial-state parton or one of the top quarks. The photon transverse momentum differential distribution is used to set limits on effective field theory parameters related to the electroweak dipole moments of the top quark. The combined limits using the photon and the $Z$-boson transverse momentum measured in $t\\bar{t}$ production in associations with a $Z$ boson are also set.\n\n The fiducial region in single-lepton (dilepton) channel is defined as:\n- Exactly one  (two) electron or muon with p$_{\\text{T}} > 25$ GeV and $|\\eta| < 2.5$ which do not originate from hadron decays. Events are rejected if there are additional leptons with $p_{\text{T}} > 7$ GeV.\n- Exactly one photon with E$_{\\text{T}} > 20$ GeV and $|\\eta| < 2.37$, and the sum of transverse momenta of all charged particles surrounding the photon within $\\Delta R = 0.2$ is less than 5% of its own p$_\\text{T}$.\n- $\\geq$ four (two) jets, which have p$_{\\text{T}} > 25$ GeV and $|\\eta| < 2.5$. Jets are clustered with the anti-$k_t$ algorithm with a radius parameter of $R = 0.4$. All stable particles are considered in the clustering, except for the selected electrons, muons and photons, and the neutrinos originating from the top quarks.\n- $\\geq$ 1 b-tagged jet. A jet is identified as a b-jet if a hadron with p$_T > 5$ GeV containing a b-quark is matched to the jet through a ghost-matching method.\n- Muons and electrons within $\\Delta R < 0.4$ from a jet are excluded. \n- Jets within $\\Delta R = 0.4$ of an isolated photon candidate are excluded. \n- Events must satisfy $\\Delta R(\\gamma,l) > 0.4$, where $l$ is the electron or muon.\n \n  The full likelihood is provided for both inclusive and differential cross-section measurements in pyhf [1] JSON format and HS3[2] JSON format.\n[1] pyhf format: https://github.com/scikit-hep/pyhf \n[2] HS3 format: https://github.com/hep-statistics-serialization-standard/hep-statistics-serialization-standard/tree/master \n\n"
+
+---
+## main body
+# contents
+
+data_file: TableOfContents.yaml
+description: All the entries of this HEP data record are listed. Figure and Table numbers are the same as in the paper.
+keywords:
+- name: cmenergies
+  values:
+  - 13000
+- name: reactions
+  values:
+  - P P --> TOP TOPBAR GAMMA
+location:  Table of Contents
+name: Table of Contents
+
+---
+data_file: Table_Results_ttgamma_prod.yaml
+description: Measured $t\bar{t}\gamma$ production fiducial inclusive cross-sections in both decay channels and in the combination.
+keywords:
+  - name: reactions
+    values: [P P --> TOP TOPBAR GAMMA]
+  - name: phrases
+    values: [Inclusive, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+location: Results shown in Section 9.1
+name: $t\bar{t}\gamma$ production cross-sections
+---
+data_file: Impact_SigXsecOverSM_2NF.yaml
+description: Summary of the impact of the systematic uncertainties on the $t\bar{t}\gamma$ production fiducial inclusive cross-section in the single-lepton and dilepton channels and their combination grouped into different categories. The quoted relative uncertainties are obtained by repeating the fit, fixing a set of nuisance parameters of the sources corresponding to each category to their post-fit values, and subtracting in quadrature the resulting uncertainty from the total uncertainty of the nominal fit. The total uncertainty is different from the sum in quadrature of the components due to correlations among nuisance parameters. 
+keywords:
+  - name: reactions
+    values: [P P --> TOP TOPBAR GAMMA]
+  - name: phrases
+    values: [Inclusive, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+location: Table 3 
+name: Table 3
+---
+data_file: Table_Results_ttgamma.yaml
+description: Measured total $t\bar{t}\gamma$ production and decay fiducial inclusive cross-sections in both decay channels and in the combination.
+keywords:
+  - name: reactions
+    values: [P P --> TOP TOPBAR GAMMA]
+  - name: phrases
+    values: [Inclusive, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+location: Results shown in Section 9.2
+name: Total $t\bar{t}\gamma$ production and decay cross-sections
+---
+data_file: Impact_SigXsecOverSM_1NF.yaml
+description: Summary of the impact of the systematic uncertainties on the $t\bar{t}\gamma$ fiducial inclusive cross-section in the single-lepton and dilepton channels and their combination grouped into different categories. The quoted relative uncertainties are obtained by repeating the fit, fixing a set of nuisance parameters of the sources corresponding to each category to their post-fit values, and subtracting in quadrature the resulting uncertainty from the total uncertainty of the nominal fit. The total uncertainty is different from the sum in quadrature of the components due to correlations among nuisance parameters. 
+keywords:
+  - name: reactions
+    values: [P P --> TOP TOPBAR GAMMA]
+  - name: phrases
+    values: [Inclusive, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+location: Table 10 
+name: Table 10
+---
+
+# Differential cross-section measurements
+
+---
+# tty prod SL
+# abs DR_min(y,b)
+name: Figure 8 (a)
+location: Figure 8
+description: Absolute $t\bar{t}\gamma$ production differential cross-sections measured in fiducial phase space in the single-lepton channel as a function of the $\Delta R(\gamma,b)_{min}$. The last bin of the distribution includes the overflow events.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [DSIG/DDR_GAMMAB]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+
+data_file: tty_prod_SL_unfolded_drphb.yaml
+additional_resources:
+- location: "workspace_tty_prod_SL_absolute_drphb.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_prod_SL_absolute_drphb.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_prod_SL_unfolded_drphb.png
+  description: Thumbnail image file
+
+---
+# tty prod SL
+# norm DR_min(y,b)
+name: Figure 8 (b)
+location: Figure 8
+description: Normalised $t\bar{t}\gamma$ production differential cross-sections measured in fiducial phase space in the single-lepton channel as a function of the $\Delta R(\gamma,b)_{min}$. The last bin of the distribution includes the overflow events.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [1/SIG*DSIG/DDR_GAMMAB]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: tty_prod_SL_unfolded_normalized_drphb.yaml
+additional_resources:
+- location: "workspace_tty_prod_SL_normalized_drphb.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_prod_SL_normalized_drphb.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_prod_SL_unfolded_normalized_drphb.png
+  description: Thumbnail image file
+
+---
+# tty prod SL
+# abs DR_min(y,l)
+name: Figure 8 (c)
+location: Figure 8
+description: Absolute $t\bar{t}\gamma$ production differential cross-sections measured in fiducial phase space in the single-lepton channel as a function of the $\Delta R(\gamma,l)$. The last bin of the distribution includes the overflow events.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [DSIG/DDR_GAMMALEPTON]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: tty_prod_SL_unfolded_drphl.yaml
+additional_resources:
+- location: "workspace_tty_prod_SL_absolute_drphl.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_prod_SL_absolute_drphl.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_prod_SL_unfolded_drphl.png
+  description: Thumbnail image file
+
+---
+# tty prod SL
+# norm DR_min(y,l)
+name: Figure 8 (d)
+location: Figure 8
+description: Normalised $t\bar{t}\gamma$ production differential cross-sections measured in fiducial phase space in the single-lepton channel as a function of the $\Delta R(\gamma,l)$. The last bin of the distribution includes the overflow events.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [1/SIG*DSIG/DDR_GAMMALEPTON]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: tty_prod_SL_unfolded_normalized_drphl.yaml
+additional_resources:
+- location: "workspace_tty_prod_SL_normalized_drphl.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_prod_SL_normalized_drphl.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_prod_SL_unfolded_normalized_drphl.png
+  description: Thumbnail image file
+
+---
+# tty prod SL
+# abs DR_min(lj)
+name: Figure 8 (e)
+location: Figure 8
+description: Absolute $t\bar{t}\gamma$ production differential cross-sections measured in fiducial phase space in the single-lepton channel as a function of the $\Delta R(l,j)_{min}$. The last bin of the distribution includes the overflow events.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [DSIG/DDR_LEPTONJET]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: tty_prod_SL_unfolded_drlj.yaml
+additional_resources:
+- location: "workspace_tty_prod_SL_absolute_drlj.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_prod_SL_absolute_drlj.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_prod_SL_unfolded_drlj.png
+  description: Thumbnail image file
+
+---
+# tty prod SL
+# norm DR_min(lj)
+name: Figure 8 (f)
+location: Figure 8
+description: Normalised $t\bar{t}\gamma$ production differential cross-sections measured in fiducial phase space in the single-lepton channel as a function of the $\Delta R(l,j)_{min}$. The last bin of the distribution includes the overflow events.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [1/SIG*DSIG/DDR_LEPTONJET]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: tty_prod_SL_unfolded_normalized_drlj.yaml
+additional_resources:
+- location: "workspace_tty_prod_SL_normalized_drlj.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_prod_SL_normalized_drlj.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_prod_SL_unfolded_normalized_drlj.png
+  description: Thumbnail image file
+
+---
+# tty prod DL
+# abs DR_min(y,b)
+name: Figure 9 (a)
+location: Figure 9
+description: Absolute $t\bar{t}\gamma$ production differential cross-sections measured in fiducial phase space in the dilepton channel as a function of the $\Delta R(\gamma,b)_{min}$. The last bin of the distribution includes the overflow events.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [DSIG/DDR_GAMMAB]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+
+data_file: tty_prod_DL_unfolded_drphb.yaml
+additional_resources:
+- location: "workspace_tty_prod_DL_absolute_drphb.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_prod_DL_absolute_drphb.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_prod_DL_unfolded_drphb.png
+  description: Thumbnail image file
+
+---
+# tty prod DL
+# norm DR_min(y,b)
+name: Figure 9 (b)
+location: Figure 9
+description: Normalised $t\bar{t}\gamma$ production differential cross-sections measured in fiducial phase space in the dilepton channel as a function of the $\Delta R(\gamma,b)_{min}$. The last bin of the distribution includes the overflow events.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [1/SIG*DSIG/DDR_GAMMAB]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: tty_prod_DL_unfolded_normalized_drphb.yaml
+additional_resources:
+- location: "workspace_tty_prod_DL_normalized_drphb.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_prod_DL_normalized_drphb.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_prod_DL_unfolded_normalized_drphb.png
+  description: Thumbnail image file
+
+---
+# tty prod DL
+# abs DR_min(y,l)
+name: Figure 9 (c)
+location: Figure 9
+description: Absolute $t\bar{t}\gamma$ production differential cross-sections measured in fiducial phase space in the dilepton channel as a function of the $\Delta R(\gamma,l)_{min}$. The last bin of the distribution includes the overflow events.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [DSIG/DDR_GAMMALEPTON]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: tty_prod_DL_unfolded_drphl.yaml
+additional_resources:
+- location: "workspace_tty_prod_DL_absolute_drphl.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_prod_DL_absolute_drphl.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_prod_DL_unfolded_drphl.png
+  description: Thumbnail image file
+
+---
+# tty prod DL
+# norm DR_min(y,l)
+name: Figure 9 (d)
+location: Figure 9
+description: Normalised $t\bar{t}\gamma$ production differential cross-sections measured in fiducial phase space in the dilepton channel as a function of the $\Delta R(\gamma,l)_{min}$. The last bin of the distribution includes the overflow events.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [1/SIG*DSIG/DDR_GAMMALEPTON]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: tty_prod_DL_unfolded_normalized_drphl.yaml
+additional_resources:
+- location: "workspace_tty_prod_DL_normalized_drphl.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_prod_DL_normalized_drphl.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_prod_DL_unfolded_normalized_drphl.png
+  description: Thumbnail image file
+
+---
+# tty prod DL
+# abs DR_min(lj)
+name: Figure 9 (e)
+location: Figure 9
+description: Absolute $t\bar{t}\gamma$ production differential cross-sections measured in fiducial phase space in the dilepton channel as a function of the $\Delta R(l,j)_{min}$. The last bin of the distribution includes the overflow events.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [DSIG/DDR_LEPTONJET]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: tty_prod_DL_unfolded_drlj.yaml
+additional_resources:
+- location: "workspace_tty_prod_DL_absolute_drlj.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_prod_DL_absolute_drlj.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_prod_DL_unfolded_drlj.png
+  description: Thumbnail image file
+
+---
+# tty prod DL
+# norm DR_min(lj)
+name: Figure 9 (f)
+location: Figure 9
+description: Normalised $t\bar{t}\gamma$ production differential cross-sections measured in fiducial phase space in the dilepton channel as a function of the $\Delta R(l,j)_{min}$. The last bin of the distribution includes the overflow events.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [1/SIG*DSIG/DDR_LEPTONJET]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: tty_prod_DL_unfolded_normalized_drlj.yaml
+additional_resources:
+- location: "workspace_tty_prod_DL_normalized_drlj.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_prod_DL_normalized_drlj.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_prod_DL_unfolded_normalized_drlj.png
+  description: Thumbnail image file
+
+---
+# Abs pT(gamma) SLDL
+name: Figure 10 (a)
+location: Figure 10
+description: Absolute $t\bar{t}\gamma$ production differential cross-sections measured in the combined fiducial phase space of the single-lepton and dilepton channels as a function of the photon $p_T$. The last bin of the distributions includes the overflow events.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [DSIG/DPT_GAMMA]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: tty_prod_SLDL_unfolded_pt.yaml
+additional_resources:
+- location: "workspace_tty_prod_SLDL_absolute_pt.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_prod_SLDL_absolute_pt.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_prod_SLDL_unfolded_pt.png
+  description: Thumbnail image file
+
+
+---
+# Norm pT(gamma) SLDL
+name: Figure 10 (b) 
+location: Figure 10 
+description: Normalised $t\bar{t}\gamma$ production differential cross-sections measured in the combined fiducial phase space of the single-lepton and dilepton channels as a function of the photon $p_T$. The last bin of the distributions includes the overflow events.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [1/SIG*DSIG/DPT_GAMMA]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+
+data_file: tty_prod_SLDL_unfolded_normalized_pt.yaml
+additional_resources:
+- location: "workspace_tty_prod_SLDL_normalized_pt.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_prod_SLDL_normalized_pt.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_prod_SLDL_unfolded_normalized_pt.png
+  description: Thumbnail image file
+
+
+---
+# Abs eta(gamma) SLDL
+name: Figure 10 (c)
+location: Figure 10 
+description: Absolute $t\bar{t}\gamma$ production differential cross-sections measured in the combined fiducial phase space of the single-lepton and dilepton channels as a function of the photon $|\eta|$. 
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [DSIG/DETARAP_GAMMA]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+
+data_file: tty_prod_SLDL_unfolded_eta.yaml 
+additional_resources:
+- location: "workspace_tty_prod_SLDL_absolute_eta.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_prod_SLDL_absolute_eta.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_prod_SLDL_unfolded_eta.png
+  description: Thumbnail image file
+
+---
+# Norm eta(gamma) SLDL
+name: Figure 10 (d)
+location: Figure 10
+description: Normalised $t\bar{t}\gamma$ production differential cross-sections measured in the combined fiducial phase space of the single-lepton and dilepton channels as a function of the photon $|\eta|$. 
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [1/SIG*DSIG/DETARAP_GAMMA]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+
+data_file: tty_prod_SLDL_unfolded_normalized_eta.yaml 
+additional_resources:
+- location: "workspace_tty_prod_SLDL_normalized_eta.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_prod_SLDL_normalized_eta.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_prod_SLDL_unfolded_normalized_eta.png
+  description: Thumbnail image file
+
+---
+# tty total SL
+# abs pt(y)
+name: Figure 12 (a)
+location: Figure 12 
+description: Absolute differential cross-section of the total $t\bar{t}\gamma$ production and decay measured in fiducial phase space in the single-lepton channel as a function of the $p_T(\gamma)$. The last bin of the distribution includes the overflow events.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [DSIG/DPT_GAMMA]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: tty_total_SL_unfolded_pt.yaml
+additional_resources:
+- location: "workspace_tty_total_SL_absolute_pt.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_total_SL_absolute_pt.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_total_SL_unfolded_pt.png
+  description: Thumbnail image file
+
+---
+# tty total SL
+# norm pt(y)
+name: Figure 12 (b)
+location: Figure 12 
+description: Normalised differential cross-section of the total $t\bar{t}\gamma$ production and decay measured in fiducial phase space in the single-lepton channel as a function of the $p_T(\gamma)$. The last bin of the distribution includes the overflow events.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [1/SIG*DSIG/DPT_GAMMA]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: tty_total_SL_unfolded_normalized_pt.yaml
+additional_resources:
+- location: "workspace_tty_total_SL_normalized_pt.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_total_SL_normalized_pt.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_total_SL_unfolded_normalized_pt.png
+  description: Thumbnail image file
+
+---
+# tty total SL
+# abs eta(y)
+name: Figure 12 (c)
+location: Figure 12 
+description: Absolute differential cross-section of the total $t\bar{t}\gamma$ production and decay measured in fiducial phase space in the single-lepton channel as a function of the $|\eta(\gamma)|$.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [DSIG/DETARAP_GAMMA]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: tty_total_SL_unfolded_eta.yaml
+additional_resources:
+- location: "workspace_tty_total_SL_absolute_eta.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_total_SL_absolute_eta.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_total_SL_unfolded_eta.png
+  description: Thumbnail image file
+
+---
+# tty total SL
+# norm eta(y)
+name: Figure 12 (d)
+location: Figure 12 
+description: Normalised differential cross-section of the total $t\bar{t}\gamma$ production and decay measured in fiducial phase space in the single-lepton channel as a function of the $|\eta(\gamma)|$.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [1/SIG*DSIG/DETARAP_GAMMA]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: tty_total_SL_unfolded_normalized_eta.yaml
+additional_resources:
+- location: "workspace_tty_total_SL_normalized_eta.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_total_SL_normalized_eta.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_total_SL_unfolded_normalized_eta.png
+  description: Thumbnail image file
+
+---
+# tty total SL
+# abs pt(j1)
+name: Figure 12 (e)
+location: Figure 12 
+description: Absolute differential cross-section of the total $t\bar{t}\gamma$ production and decay measured in fiducial phase space in the single-lepton channel as a function of the $p_T(j_1)$. The last bin of the distribution includes the overflow events.
+
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [DSIG/DPT_JET1]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: tty_total_SL_unfolded_ptj1.yaml
+additional_resources:
+- location: "workspace_tty_total_SL_absolute_ptj1.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_total_SL_absolute_ptj1.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_total_SL_unfolded_ptj1.png
+  description: Thumbnail image file
+
+---
+# tty total SL
+# norm pt(j1)
+name: Figure 12 (f)
+location: Figure 12 
+description: Normalised differential cross-section of the total $t\bar{t}\gamma$ production and decay measured in fiducial phase space in the single-lepton channel as a function of the $p_T(j_1)$. The last bin of the distribution includes the overflow events.
+
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [1/SIG*DSIG/DPT_JET1]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: tty_total_SL_unfolded_normalized_ptj1.yaml
+additional_resources:
+- location: "workspace_tty_total_SL_normalized_ptj1.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_total_SL_normalized_ptj1.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_total_SL_unfolded_normalized_ptj1.png
+  description: Thumbnail image file
+
+---
+# tty total SL
+# abs drphb
+name: Figure 13 (a)
+location: Figure 13 
+description: Absolute differential cross-section of the total $t\bar{t}\gamma$ production and decay measured in fiducial phase space in the single-lepton channel as a function of the $\Delta R(\gamma,b)_{min}$. The last bin of the distribution includes the overflow events.
+
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [DSIG/DDR_GAMMAB]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: tty_total_SL_unfolded_drphb.yaml
+additional_resources:
+- location: "workspace_tty_total_SL_absolute_drphb.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_total_SL_absolute_drphb.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_total_SL_unfolded_drphb.png
+  description: Thumbnail image file
+
+---
+# tty total SL
+# norm drphb
+name: Figure 13 (b)
+location: Figure 13 
+description: Normalised differential cross-section of the total $t\bar{t}\gamma$ production and decay measured in fiducial phase space in the single-lepton channel as a function of the $\Delta R(\gamma,b)_{min}$. The last bin of the distribution includes the overflow events.
+
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [1/SIG*DSIG/DDR_GAMMAB]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: tty_total_SL_unfolded_normalized_drphb.yaml
+additional_resources:
+- location: "workspace_tty_total_SL_normalized_drphb.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_total_SL_normalized_drphb.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_total_SL_unfolded_normalized_drphb.png
+  description: Thumbnail image file
+
+---
+# tty total SL
+# abs drphl
+name: Figure 13 (c)
+location: Figure 13 
+description: Absolute differential cross-section of the total $t\bar{t}\gamma$ production and decay measured in fiducial phase space in the single-lepton channel as a function of the $\Delta R(\gamma,l)$. The last bin of the distribution includes the overflow events.
+
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [DSIG/DDR_GAMMALEPTON]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: tty_total_SL_unfolded_drphl.yaml
+additional_resources:
+- location: "workspace_tty_total_SL_absolute_drphl.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_total_SL_absolute_drphl.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_total_SL_unfolded_drphl.png
+  description: Thumbnail image file
+
+---
+# tty total SL
+# norm drphl
+name: Figure 13 (d)
+location: Figure 13 
+description: Normalised differential cross-section of the total $t\bar{t}\gamma$ production and decay measured in fiducial phase space in the single-lepton channel as a function of the $\Delta R(\gamma,l)$. The last bin of the distribution includes the overflow events.
+
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [1/SIG*DSIG/DDR_GAMMALEPTON]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: tty_total_SL_unfolded_normalized_drphl.yaml
+additional_resources:
+- location: "workspace_tty_total_SL_normalized_drphl.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_total_SL_normalized_drphl.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_total_SL_unfolded_normalized_drphl.png
+  description: Thumbnail image file
+
+---
+# tty total SL
+# abs drlj
+name: Figure 13 (e)
+location: Figure 13 
+description: Absolute differential cross-section of the total $t\bar{t}\gamma$ production and decay measured in fiducial phase space in the single-lepton channel as a function of the $\Delta R(l,j)_{min}$. The last bin of the distribution includes the overflow events.
+
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [DSIG/DDR_LEPTONJET]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: tty_total_SL_unfolded_drlj.yaml
+additional_resources:
+- location: "workspace_tty_total_SL_absolute_drlj.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_total_SL_absolute_drlj.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_total_SL_unfolded_drlj.png
+  description: Thumbnail image file
+
+---
+# tty total SL
+# norm drlj
+name: Figure 13 (f)
+location: Figure 13 
+description: Normalised differential cross-section of the total $t\bar{t}\gamma$ production and decay measured in fiducial phase space in the single-lepton channel as a function of the $\Delta R(l,j)_{min}$. The last bin of the distribution includes the overflow events.
+
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [1/SIG*DSIG/DDR_LEPTONJET]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: tty_total_SL_unfolded_normalized_drlj.yaml
+additional_resources:
+- location: "workspace_tty_total_SL_normalized_drlj.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_total_SL_normalized_drlj.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_total_SL_unfolded_normalized_drlj.png
+  description: Thumbnail image file
+
+---
+# tty total DL
+# abs deta(ll)
+name: Figure 14 (a)
+location: Figure 14 
+description: Absolute differential cross-section of the total $t\bar{t}\gamma$ production and decay measured in fiducial phase space in the dilepton channel as a function of the $|\Delta \eta(l,l)|$ . The last bin of the distribution includes the overflow events.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [DSIG/DDETARAP_LEPTONLEPTON]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: tty_total_DL_unfolded_detall.yaml
+additional_resources:
+- location: "workspace_tty_total_DL_absolute_detall.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_total_DL_absolute_detall.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_total_DL_unfolded_detall.png
+  description: Thumbnail image file
+
+---
+# tty total DL
+# norm deta(ll)
+name: Figure 14 (b)
+location: Figure 14 
+description: Normalised differential cross-section of the total $t\bar{t}\gamma$ production and decay measured in fiducial phase space in the dilepton channel as a function of the $|\Delta \eta(l,l)|$ . The last bin of the distribution includes the overflow events.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [1/SIG*DSIG/DDETARAP_LEPTONLEPTON]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: tty_total_DL_unfolded_normalized_detall.yaml
+additional_resources:
+- location: "workspace_tty_total_DL_normalized_detall.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_total_DL_normalized_detall.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_total_DL_unfolded_normalized_detall.png
+  description: Thumbnail image file
+
+---
+# tty total DL
+# abs dphi(ll)
+name: Figure 14 (c)
+location: Figure 14 
+description: Absolute differential cross-section of the total $t\bar{t}\gamma$ production and decay measured in fiducial phase space in the dilepton channel as a function of the $\Delta \phi(l,l)$ . The last bin of the distribution includes the overflow events.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [DSIG/DDPHI_LEPTONLEPTON]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: tty_total_DL_unfolded_dphill.yaml
+additional_resources:
+- location: "workspace_tty_total_DL_absolute_dphill.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_total_DL_absolute_dphill.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_total_DL_unfolded_dphill.png
+  description: Thumbnail image file
+
+---
+# tty total DL
+# norm dphi(ll)
+name: Figure 14 (d)
+location: Figure 14 
+description: Normalised differential cross-section of the total $t\bar{t}\gamma$ production and decay measured in fiducial phase space in the dilepton channel as a function of the $\Delta \phi(l,l)$ . The last bin of the distribution includes the overflow events.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [1/SIG*DSIG/DDPHI_LEPTONLEPTON]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: tty_total_DL_unfolded_normalized_dphill.yaml
+additional_resources:
+- location: "workspace_tty_total_DL_normalized_dphill.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_total_DL_normalized_dphill.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_total_DL_unfolded_normalized_dphill.png
+  description: Thumbnail image file
+
+---
+# tty total DL
+# abs pt(ll)
+name: Figure 14 (e)
+location: Figure 14 
+description: Absolute differential cross-section of the total $t\bar{t}\gamma$ production and decay measured in fiducial phase space in the dilepton channel as a function of the $p_T(l,l)$. The last bin of the distribution includes the overflow events.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [DSIG/DPT_LEPTONLEPTON]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: tty_total_DL_unfolded_ptll.yaml
+additional_resources:
+- location: "workspace_tty_total_DL_absolute_ptll.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_total_DL_absolute_ptll.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_total_DL_unfolded_ptll.png
+  description: Thumbnail image file
+
+---
+# tty total DL
+# norm pt(ll)
+name: Figure 14 (f)
+location: Figure 14 
+description: Normalised differential cross-section of the total $t\bar{t}\gamma$ production and decay measured in fiducial phase space in the dilepton channel as a function of the $p_T(l,l)$. The last bin of the distribution includes the overflow events.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [1/SIG*DSIG/DPT_LEPTONLEPTON]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: tty_total_DL_unfolded_normalized_ptll.yaml
+additional_resources:
+- location: "workspace_tty_total_DL_normalized_ptll.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_total_DL_normalized_ptll.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_total_DL_unfolded_normalized_ptll.png
+  description: Thumbnail image file
+
+---
+# tty total DL
+# abs dr(y,l1)
+name: Figure 15 (a)
+location: Figure 15 
+description: Absolute differential cross-section of the total $t\bar{t}\gamma$ production and decay measured in fiducial phase space in the dilepton channel as a function of the $\Delta R(\gamma,l_1)$. The last bin of the distribution includes the overflow events.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [DSIG/DDR_GAMMALEPTON1]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: tty_total_DL_unfolded_drphl1.yaml
+additional_resources:
+- location: "workspace_tty_total_DL_absolute_drphl1.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_total_DL_absolute_drphl1.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_total_DL_unfolded_drphl1.png
+  description: Thumbnail image file
+
+---
+# norm dr(y,l1)
+name: Figure 15 (b)
+location: Figure 15 
+description: Normalised differential cross-section of the total $t\bar{t}\gamma$ production and decay measured in fiducial phase space in the dilepton channel as a function of the $\Delta R(\gamma,l_1)$. The last bin of the distribution includes the overflow events.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [1/SIG*DSIG/DDR_GAMMALEPTON1]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: tty_total_DL_unfolded_normalized_drphl1.yaml
+additional_resources:
+- location: "workspace_tty_total_DL_normalized_drphl1.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_total_DL_normalized_drphl1.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_total_DL_unfolded_normalized_drphl1.png
+  description: Thumbnail image file
+
+
+---
+# tty total DL
+# abs dr(y,l2)
+name: Figure 15 (c)
+location: Figure 15 
+description: Absolute differential cross-section of the total $t\bar{t}\gamma$ production and decay measured in fiducial phase space in the dilepton channel as a function of the $\Delta R(\gamma,l_2)$. The last bin of the distribution includes the overflow events.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [DSIG/DDR_GAMMALEPTON2]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: tty_total_DL_unfolded_drphl2.yaml
+additional_resources:
+- location: "workspace_tty_total_DL_absolute_drphl2.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_total_DL_absolute_drphl2.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_total_DL_unfolded_drphl2.png
+  description: Thumbnail image file
+
+---
+# tty total DL
+# norm dr(y,l2)
+name: Figure 15 (d)
+location: Figure 15 
+description: Normalised differential cross-section of the total $t\bar{t}\gamma$ production and decay measured in fiducial phase space in the dilepton channel as a function of the $\Delta R(\gamma,l_2)$. The last bin of the distribution includes the overflow events.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [1/SIG*DSIG/DDR_GAMMALEPTON2]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: tty_total_DL_unfolded_normalized_drphl2.yaml
+additional_resources:
+- location: "workspace_tty_total_DL_normalized_drphl2.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_total_DL_normalized_drphl2.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_total_DL_unfolded_normalized_drphl2.png
+  description: Thumbnail image file
+
+
+---
+# tty prod SL
+# abs pt(y)
+name: Figure 22 (a)
+location: Figure 22 
+description: Absolute $t\bar{t}\gamma$ production differential cross-sections measured in fiducial phase space in the single-lepton channel as a function of the $p_T(\gamma)$. The last bin of the distribution includes the overflow events.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [DSIG/DPT_GAMMA]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+
+data_file: tty_prod_SL_unfolded_pt.yaml
+additional_resources:
+- location: "workspace_tty_prod_SL_absolute_pt.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_prod_SL_absolute_pt.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_prod_SL_unfolded_pt.png
+  description: Thumbnail image file
+
+---
+# tty prod SL
+# norm pt(y)
+name: Figure 22 (b)
+location: Figure 22 
+description: Normalised $t\bar{t}\gamma$ production differential cross-sections measured in fiducial phase space in the single-lepton channel as a function of the $p_T(\gamma)$. The last bin of the distribution includes the overflow events.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [1/SIG*DSIG/DPT_GAMMA]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+
+data_file: tty_prod_SL_unfolded_normalized_pt.yaml
+additional_resources:
+- location: "workspace_tty_prod_SL_normalized_pt.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_prod_SL_normalized_pt.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_prod_SL_unfolded_normalized_pt.png
+  description: Thumbnail image file
+
+---
+# tty prod SL
+# abs eta(y)
+name: Figure 22 (c)
+location: Figure 22 
+description: Absolute $t\bar{t}\gamma$ production differential cross-sections measured in fiducial phase space in the single-lepton channel as a function of the $|\eta(\gamma)|$. 
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [DSIG/DETARAP_GAMMA]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+
+data_file: tty_prod_SL_unfolded_eta.yaml
+additional_resources:
+- location: "workspace_tty_prod_SL_absolute_eta.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_prod_SL_absolute_eta.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_prod_SL_unfolded_eta.png
+  description: Thumbnail image file
+
+---
+# tty prod SL
+# norm eta(y)
+name: Figure 22 (d)
+location: Figure 22 
+description: Normalised $t\bar{t}\gamma$ production differential cross-sections measured in fiducial phase space in the single-lepton channel as a function of the $|\eta(\gamma)|$. 
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [1/SIG*DSIG/DETARAP_GAMMA]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+
+data_file: tty_prod_SL_unfolded_normalized_eta.yaml
+additional_resources:
+- location: "workspace_tty_prod_SL_normalized_eta.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_prod_SL_normalized_eta.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_prod_SL_unfolded_normalized_eta.png
+  description: Thumbnail image file
+
+---
+# tty prod SL
+# abs pt(j1)
+name: Figure 22 (e)
+location: Figure 22 
+description: Absolute $t\bar{t}\gamma$ production differential cross-sections measured in fiducial phase space in the single-lepton channel as a function of the $p_T(j_1)$. The last bin of the distribution includes the overflow events.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [DSIG/DPT_JET1]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+
+data_file: tty_prod_SL_unfolded_ptj1.yaml
+additional_resources:
+- location: "workspace_tty_prod_SL_absolute_ptj1.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_prod_SL_absolute_ptj1.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_prod_SL_unfolded_ptj1.png
+  description: Thumbnail image file
+
+---
+# tty prod SL
+# norm pt(j1)
+name: Figure 22 (f)
+location: Figure 22 
+description: Normalised $t\bar{t}\gamma$ production differential cross-sections measured in fiducial phase space in the single-lepton channel as a function of the $p_T(j_1)$. The last bin of the distribution includes the overflow events.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [1/SIG*DSIG/DPT_JET1]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+
+data_file: tty_prod_SL_unfolded_normalized_ptj1.yaml
+additional_resources:
+- location: "workspace_tty_prod_SL_normalized_ptj1.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_prod_SL_normalized_ptj1.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_prod_SL_unfolded_normalized_ptj1.png
+  description: Thumbnail image file
+
+---
+# tty prod DL
+# abs pt(y)
+name: Figure 23 (a)
+location: Figure 23 
+description: Absolute $t\bar{t}\gamma$ production differential cross-sections measured in fiducial phase space in the dilepton channel as a function of the $p_T(\gamma)$. The last bin of the distribution includes the overflow events.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [DSIG/DPT_GAMMA]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+
+data_file: tty_prod_DL_unfolded_pt.yaml
+additional_resources:
+- location: "workspace_tty_prod_DL_absolute_pt.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_prod_DL_absolute_pt.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_prod_DL_unfolded_pt.png
+  description: Thumbnail image file
+
+---
+# tty prod DL
+# norm pt(y)
+name: Figure 23 (b)
+location: Figure 23 
+description: Normalised $t\bar{t}\gamma$ production differential cross-sections measured in fiducial phase space in the dilepton channel as a function of the $p_T(\gamma)$. The last bin of the distribution includes the overflow events.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [1/SIG*DSIG/DPT_GAMMA]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+
+data_file: tty_prod_DL_unfolded_normalized_pt.yaml
+additional_resources:
+- location: "workspace_tty_prod_DL_normalized_pt.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_prod_DL_normalized_pt.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_prod_DL_unfolded_normalized_pt.png
+  description: Thumbnail image file
+
+---
+# tty prod DL
+# abs eta(y)
+name: Figure 23 (c)
+location: Figure 23 
+description: Absolute $t\bar{t}\gamma$ production differential cross-sections measured in fiducial phase space in the dilepton channel as a function of the $|\eta(\gamma)|$. 
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [DSIG/DETARAP_GAMMA]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+
+data_file: tty_prod_DL_unfolded_eta.yaml
+additional_resources:
+- location: "workspace_tty_prod_DL_absolute_eta.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_prod_DL_absolute_eta.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_prod_DL_unfolded_eta.png
+  description: Thumbnail image file
+
+---
+# tty prod DL
+# norm eta(y)
+name: Figure 23 (d)
+location: Figure 23 
+description: Normalised $t\bar{t}\gamma$ production differential cross-sections measured in fiducial phase space in the dilepton channel as a function of the $|\eta(\gamma)|$. 
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [1/SIG*DSIG/DETARAP_GAMMA]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: tty_prod_DL_unfolded_normalized_eta.yaml
+additional_resources:
+- location: "workspace_tty_prod_DL_normalized_eta.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_prod_DL_normalized_eta.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_prod_DL_unfolded_normalized_eta.png
+  description: Thumbnail image file
+
+---
+# tty prod DL
+# abs pt(j1)
+name: Figure 23 (e)
+location: Figure 23 
+description: Absolute $t\bar{t}\gamma$ production differential cross-sections measured in fiducial phase space in the dilepton channel as a function of the $p_T(j_1)$. The last bin of the distribution includes the overflow events.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [DSIG/DPT_JET1]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+
+data_file: tty_prod_DL_unfolded_ptj1.yaml
+additional_resources:
+- location: "workspace_tty_prod_DL_absolute_ptj1.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_prod_DL_absolute_ptj1.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_prod_DL_unfolded_ptj1.png
+  description: Thumbnail image file
+
+---
+# tty prod DL
+# norm pt(j1)
+name: Figure 23 (f)
+location: Figure 23 
+description: Normalised $t\bar{t}\gamma$ production differential cross-sections measured in fiducial phase space in the dilepton channel as a function of the $p_T(j_1)$. The last bin of the distribution includes the overflow events.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [1/SIG*DSIG/DPT_JET1]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+
+data_file: tty_prod_DL_unfolded_normalized_ptj1.yaml
+additional_resources:
+- location: "workspace_tty_prod_DL_normalized_ptj1.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_prod_DL_normalized_ptj1.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_prod_DL_unfolded_normalized_ptj1.png
+  description: Thumbnail image file
+
+---
+# tty total DL
+# abs pt(y)
+name: Figure 24 (a)
+location: Figure 24 
+description: Absolute differential cross-section of the total $t\bar{t}\gamma$ production and decay measured in fiducial phase space in the dilepton channel as a function of the $p_T(\gamma)$. The last bin of the distribution includes the overflow events.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [DSIG/DPT_GAMMA]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: tty_total_DL_unfolded_pt.yaml
+additional_resources:
+- location: "workspace_tty_total_DL_absolute_pt.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_total_DL_absolute_pt.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_total_DL_unfolded_pt.png
+  description: Thumbnail image file
+
+---
+# tty total DL
+# norm pt(y)
+name: Figure 24 (b)
+location: Figure 24 
+description: Normalised differential cross-section of the total $t\bar{t}\gamma$ production and decay measured in fiducial phase space in the dilepton channel as a function of the $p_T(\gamma)$. The last bin of the distribution includes the overflow events.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [1/SIG*DSIG/DPT_GAMMA]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: tty_total_DL_unfolded_normalized_pt.yaml
+additional_resources:
+- location: "workspace_tty_total_DL_normalized_pt.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_total_DL_normalized_pt.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_total_DL_unfolded_normalized_pt.png
+  description: Thumbnail image file
+
+---
+# tty total DL
+# abs eta(y)
+name: Figure 24 (c)
+location: Figure 24 
+description: Absolute differential cross-section of the total $t\bar{t}\gamma$ production and decay measured in fiducial phase space in the dilepton channel as a function of the $|\eta(\gamma)|$.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [DSIG/DETARAP_GAMMA]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: tty_total_DL_unfolded_eta.yaml
+additional_resources:
+- location: "workspace_tty_total_DL_absolute_eta.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_total_DL_absolute_eta.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_total_DL_unfolded_eta.png
+  description: Thumbnail image file
+
+---
+# tty total DL
+# norm eta(y)
+name: Figure 24 (d)
+location: Figure 24 
+description: Normalised differential cross-section of the total $t\bar{t}\gamma$ production and decay measured in fiducial phase space in the dilepton channel as a function of the $|\eta(\gamma)|$.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [1/SIG*DSIG/DETARAP_GAMMA]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: tty_total_DL_unfolded_normalized_eta.yaml
+additional_resources:
+- location: "workspace_tty_total_DL_normalized_eta.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_total_DL_normalized_eta.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_total_DL_unfolded_normalized_eta.png
+  description: Thumbnail image file
+
+---
+# tty total DL
+# abs pt(j1)
+name: Figure 24 (e)
+location: Figure 24 
+description: Absolute differential cross-section of the total $t\bar{t}\gamma$ production and decay measured in fiducial phase space in the dilepton channel as a function of the $p_T(j_1)$. The last bin of the distribution includes the overflow events.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [DSIG/DPT_JET1]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: tty_total_DL_unfolded_ptj1.yaml
+additional_resources:
+- location: "workspace_tty_total_DL_absolute_ptj1.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_total_DL_absolute_ptj1.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_total_DL_unfolded_ptj1.png
+  description: Thumbnail image file
+
+---
+# tty total DL
+# norm pt(j1)
+name: Figure 24 (f)
+location: Figure 24 
+description: Normalised differential cross-section of the total $t\bar{t}\gamma$ production and decay measured in fiducial phase space in the single-lepton channel as a function of the $p_T(j_1)$. The last bin of the distribution includes the overflow events.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [1/SIG*DSIG/DPT_JET1]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: tty_total_DL_unfolded_normalized_ptj1.yaml
+additional_resources:
+- location: "workspace_tty_total_DL_normalized_ptj1.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_total_DL_normalized_ptj1.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_total_DL_unfolded_normalized_ptj1.png
+  description: Thumbnail image file
+
+---
+# tty total DL
+# abs drphb
+name: Figure 25 (a)
+location: Figure 25 
+description: Absolute differential cross-section of the total $t\bar{t}\gamma$ production and decay measured in fiducial phase space in the dilepton channel as a function of the $\Delta R(\gamma,b)_{min}$. The last bin of the distribution includes the overflow events.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [DSIG/DDR_GAMMAB]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: tty_total_DL_unfolded_drphb.yaml
+additional_resources:
+- location: "workspace_tty_total_DL_absolute_drphb.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_total_DL_absolute_drphb.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_total_DL_unfolded_drphb.png
+  description: Thumbnail image file
+
+---
+# tty total DL
+# norm drphb
+name: Figure 25 (b)
+location: Figure 25 
+description: Normalised differential cross-section of the total $t\bar{t}\gamma$ production and decay measured in fiducial phase space in the dilepton channel as a function of the $\Delta R(\gamma,b)_{min}$. The last bin of the distribution includes the overflow events.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [1/SIG*DSIG/DDR_GAMMAB]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: tty_total_DL_unfolded_normalized_drphb.yaml
+additional_resources:
+- location: "workspace_tty_total_DL_normalized_drphb.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_total_DL_normalized_drphb.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_total_DL_unfolded_normalized_drphb.png
+  description: Thumbnail image file
+
+---
+# tty total DL
+# abs drphl
+name: Figure 25 (c)
+location: Figure 25 
+description: Absolute differential cross-section of the total $t\bar{t}\gamma$ production and decay measured in fiducial phase space in the dilepton channel as a function of the $\Delta R(\gamma,l)_{min}$. The last bin of the distribution includes the overflow events.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [DSIG/DDR_GAMMALEPTON]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: tty_total_DL_unfolded_drphl.yaml
+additional_resources:
+- location: "workspace_tty_total_DL_absolute_drphl.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_total_DL_absolute_drphl.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_total_DL_unfolded_drphl.png
+  description: Thumbnail image file
+
+---
+# tty total DL
+# norm drphl
+name: Figure 25 (d)
+location: Figure 25 
+description: Normalised differential cross-section of the total $t\bar{t}\gamma$ production and decay measured in fiducial phase space in the dilepton channel as a function of the $\Delta R(\gamma,l)_{min}$. The last bin of the distribution includes the overflow events.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [1/SIG*DSIG/DDR_GAMMALEPTON]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: tty_total_DL_unfolded_normalized_drphl.yaml
+additional_resources:
+- location: "workspace_tty_total_DL_normalized_drphl.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_total_DL_normalized_drphl.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_total_DL_unfolded_normalized_drphl.png
+  description: Thumbnail image file
+
+---
+# tty total DL
+# abs drlj
+name: Figure 25 (e)
+location: Figure 25 
+description: Absolute differential cross-section of the total $t\bar{t}\gamma$ production and decay measured in fiducial phase space in the dilepton channel as a function of the $\Delta R(l,j)_{min}$. The last bin of the distribution includes the overflow events.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [DSIG/DDR_LEPTONJET]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: tty_total_DL_unfolded_drlj.yaml
+additional_resources:
+- location: "workspace_tty_total_DL_absolute_drlj.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_total_DL_absolute_drlj.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_total_DL_unfolded_drlj.png
+  description: Thumbnail image file
+
+---
+# tty total SL
+# norm drlj
+name: Figure 25 (f)
+location: Figure 25 
+description: Normalised differential cross-section of the total $t\bar{t}\gamma$ production and decay measured in fiducial phase space in the dilepton channel as a function of the $\Delta R(l,j)_{min}$. The last bin of the distribution includes the overflow events.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - {name: observables, values: [1/SIG*DSIG/DDR_LEPTONJET]}
+  - name: phrases
+    values: [Differential, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: tty_total_DL_unfolded_normalized_drlj.yaml
+additional_resources:
+- location: "workspace_tty_total_DL_normalized_drlj.json"
+  description: Archive of full likelihoods in the HistFactory JSON format.
+- location: "workspace_hs3_tty_total_DL_normalized_drlj.json"
+  description: Archive of full likelihoods in HS3 JSON format.
+- location: tty_total_DL_unfolded_normalized_drlj.png
+  description: Thumbnail image file
+
+
+---
+# Table 7
+name: Table 7
+location: Table 7 
+description: Observed and expected 68% and 95% credible intervals on $C/\Lambda^2\ [\text{TeV}^{-2} ]$ for the $C_{tW}$ operators and $C_{tB}$ obtained from the $t\bar{t}\gamma$ measurement, comparing the results obtained from the marginalised quadratic fit (‘marg.’) and the independent quadratic fits (‘indep.’). Also shown are the best-fit values (global mode) for each operator. 
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - name: phrases
+    values: [EFT, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: hepdataTable7.yaml
+
+---
+# Table 8
+name: Table 8
+location: Table 8 
+description: Observed and expected 68% and 95% credible intervals on $C/\Lambda^2\ [\text{TeV}^{-2} ]$ for the $C_{tW}$ operators and $C_{tB}$ obtained from a combined $t\bar{t}Z$ and $t\bar{t}\gamma$ measurements comparing the results obtained from the marginalised global quadratic fit (‘marg.’) and the independent quadratic fits (‘indep.’). Also shown are the best-fit values (global mode) for each operator. 
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - name: phrases
+    values: [EFT, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: hepdataTable8.yaml
+
+---
+#  Grouped impact test
+name: Figure 11 (a) 
+location: Figure 11 
+description: Contributions of the systematic uncertainties grouped in categories in each bin of the measurement of the absolute $t\bar{t}\gamma$ production differential cross-sections measured in the combined fiducial phase space of the single-lepton and dilepton channels as a function of the photon $p_T$. The relative uncertainties quoted are obtained by repeating the fit, fixing the set of nuisance parameters of the sources corresponding to each category to their post-fit values, and subtracting in quadrature the resulting uncertainty from the total uncertainty of the nominal fit.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - name: phrases
+    values: [systematic, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: combined_grouped_impact_pt.yaml
+
+---
+#  Grouped impact test
+name: Figure 11 (b) 
+location: Figure 11 
+description: Contributions of the systematic uncertainties grouped in categories in each bin of the measurement of the absolute $t\bar{t}\gamma$ production differential cross-sections measured in the combined fiducial phase space of the single-lepton and dilepton channels as a function of the photon $\eta$. The relative uncertainties quoted are obtained by repeating the fit, fixing the set of nuisance parameters of the sources corresponding to each category to their post-fit values, and subtracting in quadrature the resulting uncertainty from the total uncertainty of the nominal fit.
+keywords:
+  - name: reactions 
+    values: [P P --> TOP TOPBAR GAMMA]
+  - name: phrases
+    values: [systematic, Cross Section, Top Production, Top Pair Production, Proton-Proton]
+  - name: cmenergies
+    values: [13000]
+data_file: combined_grouped_impact_eta.yaml
