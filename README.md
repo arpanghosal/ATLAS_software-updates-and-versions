@@ -1,16 +1,20 @@
 # Software Updates and Versions
-Code and script  dumps.
 
-CERN account: arpan.ghosal@cern.ch 
+Code and script dumps.
 
-### Tree overview:
- 
-Analysis Workflow folders - 
-ttyy_config, AddVariablesToNtuples , Analysis_Workflow , BDT_work, Fit_Runs, ParticleLevelXsecStudies, PostAnalysisSubmissions, RivetRoutines, event_generation
-SW Checks, Test runs, Studies - DDM, Blinder, Tutorials, Yields_checks_perProcess
-scripts_and_configFiles - 
+**CERN account:** arpan.ghosal@cern.ch
 
-Tree Strucure ( // To do ) 
+## Tree overview
+
+- **Analysis workflow folders:** `ttyy_config`, `AddVariablesToNtuples`, `Analysis_Workflow`, `BDT_work`, `Fit_Runs`, `ParticleLevelXsecStudies`, `PostAnalysisSubmissions`, `RivetRoutines`, `event_generation`
+- **SW checks, test runs, studies:** `DDM`, `Blinder`, `Tutorials`, `Yields_checks_perProcess`
+- **Scripts and config files:** `scripts_and_configFiles`
+
+## Tree structure
+
+> TODO
+
+```text
 .
 |-- AddVariablesToNtuples
 |   |-- calculateDeltaR.C
@@ -479,3 +483,4 @@ Tree Strucure ( // To do )
         `-- model6_trial2_withExtrapolatedJets.config
 
 123 directories, 355 files
+```
